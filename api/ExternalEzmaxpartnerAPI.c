@@ -60,6 +60,14 @@ ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1(apiClient_t *apiClient, ezmaxpar
     //if (apiClient->response_code == 200) {
     //    printf("%s\n","Successful response");
     //}
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 403) {
+    //    printf("%s\n","The request is not allowed to be executed. Look for detail about the error in the body.");
+    //}
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 422) {
+    //    printf("%s\n","The request was syntactically valid but failed because of an interdependance condition. Look for detail about the error in the body.");
+    //}
     //nonprimitive not container
     ezmaxpartner_subscribe_v1_response_t *elementToReturn = NULL;
     if(apiClient->response_code >= 200 && apiClient->response_code < 300) {

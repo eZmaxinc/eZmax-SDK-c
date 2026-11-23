@@ -5,6 +5,7 @@
 #include "../external/cJSON.h"
 #include "../include/keyValuePair.h"
 #include "../include/binary.h"
+#include "../model/common_response_error.h"
 #include "../model/ezmaxpartner_subscribe_v1_request.h"
 #include "../model/ezmaxpartner_subscribe_v1_response.h"
 

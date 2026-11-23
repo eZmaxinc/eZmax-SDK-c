@@ -1,0 +1,39 @@
+/*
+ * ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload.h
+ *
+ * Response for GET /1/object/ezmaxpartnerproductstage/{pkiEzmaxpartnerproductstageID}/getEzmaxpartnerproductstagepermissions
+ */
+
+#ifndef _ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_H_
+#define _ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_H_
+
+#include <string.h>
+#include "../external/cJSON.h"
+#include "../include/list.h"
+#include "../include/keyValuePair.h"
+#include "../include/binary.h"
+
+typedef struct ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t;
+
+#include "custom_modulegroup_partner_response_compound.h"
+
+
+
+typedef struct ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t {
+    list_t *a_obj_modulegroup; //nonprimitive container
+
+    int _library_owned; // Is the library responsible for freeing this object?
+} ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t;
+
+__attribute__((deprecated)) ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t *ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_create(
+    list_t *a_obj_modulegroup
+);
+
+void ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_free(ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t *ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload);
+
+ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t *ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_parseFromJSON(cJSON *ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payloadJSON);
+
+cJSON *ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_convertToJSON(ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t *ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload);
+
+#endif /* _ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_H_ */
+

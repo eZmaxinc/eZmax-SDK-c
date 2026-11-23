@@ -228,6 +228,7 @@ Category | Method | HTTP request | Description
 *ObjectDiscussionAPI* | [**ObjectDiscussionAPI_discussionCreateObjectV1**](docs/ObjectDiscussionAPI.md#ObjectDiscussionAPI_discussionCreateObjectV1) | **POST** /1/object/discussion | Create a new Discussion
 *ObjectDiscussionAPI* | [**ObjectDiscussionAPI_discussionDeleteObjectV1**](docs/ObjectDiscussionAPI.md#ObjectDiscussionAPI_discussionDeleteObjectV1) | **DELETE** /1/object/discussion/{pkiDiscussionID} | Delete an existing Discussion
 *ObjectDiscussionAPI* | [**ObjectDiscussionAPI_discussionGetObjectV2**](docs/ObjectDiscussionAPI.md#ObjectDiscussionAPI_discussionGetObjectV2) | **GET** /2/object/discussion/{pkiDiscussionID} | Retrieve an existing Discussion
+*ObjectDiscussionAPI* | [**ObjectDiscussionAPI_discussionImproveMessageV1**](docs/ObjectDiscussionAPI.md#ObjectDiscussionAPI_discussionImproveMessageV1) | **POST** /1/object/discussion/improveMessage | Improve a message using the AI
 *ObjectDiscussionAPI* | [**ObjectDiscussionAPI_discussionPatchObjectV1**](docs/ObjectDiscussionAPI.md#ObjectDiscussionAPI_discussionPatchObjectV1) | **PATCH** /1/object/discussion/{pkiDiscussionID} | Patch an existing Discussion
 *ObjectDiscussionAPI* | [**ObjectDiscussionAPI_discussionUpdateDiscussionreadstatusV1**](docs/ObjectDiscussionAPI.md#ObjectDiscussionAPI_discussionUpdateDiscussionreadstatusV1) | **POST** /1/object/discussion/{pkiDiscussionID}/updateDiscussionreadstatus | Update the read status of the discussion
 *ObjectDiscussionmembershipAPI* | [**ObjectDiscussionmembershipAPI_discussionmembershipCreateObjectV1**](docs/ObjectDiscussionmembershipAPI.md#ObjectDiscussionmembershipAPI_discussionmembershipCreateObjectV1) | **POST** /1/object/discussionmembership | Create a new Discussionmembership
@@ -289,6 +290,12 @@ Category | Method | HTTP request | Description
 *ObjectEzmaxmaillinglistAPI* | [**ObjectEzmaxmaillinglistAPI_ezmaxmaillinglistGetListV1**](docs/ObjectEzmaxmaillinglistAPI.md#ObjectEzmaxmaillinglistAPI_ezmaxmaillinglistGetListV1) | **GET** /1/object/ezmaxmaillinglist/getList | Retrieve Ezmaxmaillinglist list
 *ObjectEzmaxpartnerAPI* | [**ObjectEzmaxpartnerAPI_ezmaxpartnerGetCustomDeveloppersV1**](docs/ObjectEzmaxpartnerAPI.md#ObjectEzmaxpartnerAPI_ezmaxpartnerGetCustomDeveloppersV1) | **GET** /1/object/ezmaxpartner/getCustomDeveloppers | Retrieve Ezmaxpartner custom developpers list
 *ObjectEzmaxpartnerAPI* | [**ObjectEzmaxpartnerAPI_ezmaxpartnerGetObjectV2**](docs/ObjectEzmaxpartnerAPI.md#ObjectEzmaxpartnerAPI_ezmaxpartnerGetObjectV2) | **GET** /2/object/ezmaxpartner/{pkiEzmaxpartnerID} | Retrieve an existing Ezmaxpartner
+*ObjectEzmaxpartnerproductstageAPI* | [**ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetEzmaxpartnerproductstagepermissionsV1**](docs/ObjectEzmaxpartnerproductstageAPI.md#ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetEzmaxpartnerproductstagepermissionsV1) | **GET** /1/object/ezmaxpartnerproductstage/{pkiEzmaxpartnerproductstageID}/getEzmaxpartnerproductstagepermissions | Retrieve an existing Ezmaxpartnerproductstage's Ezmaxpartnerproductstagepermissions
+*ObjectEzmaxpartnerproductstageAPI* | [**ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetEzmaxpartnerproductstagewebhooksV1**](docs/ObjectEzmaxpartnerproductstageAPI.md#ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetEzmaxpartnerproductstagewebhooksV1) | **GET** /1/object/ezmaxpartnerproductstage/{pkiEzmaxpartnerproductstageID}/getEzmaxpartnerproductstagewebhooks | Retrieve an existing Ezmaxpartnerproductstage's Ezmaxpartnerproductstagewebhooks
+*ObjectEzmaxpartnerproductstageAPI* | [**ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetListV1**](docs/ObjectEzmaxpartnerproductstageAPI.md#ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetListV1) | **GET** /1/object/ezmaxpartnerproductstage/getList | Retrieve Ezmaxpartnerproductstage list
+*ObjectEzmaxpartnerproductstageAPI* | [**ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetObjectV2**](docs/ObjectEzmaxpartnerproductstageAPI.md#ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageGetObjectV2) | **GET** /2/object/ezmaxpartnerproductstage/{pkiEzmaxpartnerproductstageID} | Retrieve an existing Ezmaxpartnerproductstage
+*ObjectEzmaxpartnerproductstageAPI* | [**ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageSubscribeV1**](docs/ObjectEzmaxpartnerproductstageAPI.md#ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageSubscribeV1) | **POST** /1/object/ezmaxpartnerproductstage/{pkiEzmaxpartnerproductstageID}/subscribe | Subscribe to the Ezmaxpartnerproductstage
+*ObjectEzmaxpartnerproductstageAPI* | [**ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageUnsubscribeV1**](docs/ObjectEzmaxpartnerproductstageAPI.md#ObjectEzmaxpartnerproductstageAPI_ezmaxpartnerproductstageUnsubscribeV1) | **POST** /1/object/ezmaxpartnerproductstage/{pkiEzmaxpartnerproductstageID}/unsubscribe | Unsubscribe to the Ezmaxpartnerproductstage
 *ObjectEzmaxproductAPI* | [**ObjectEzmaxproductAPI_ezmaxproductGetAutocompleteV2**](docs/ObjectEzmaxproductAPI.md#ObjectEzmaxproductAPI_ezmaxproductGetAutocompleteV2) | **GET** /2/object/ezmaxproduct/getAutocomplete/{sSelector} | Retrieve Ezmaxproducts and IDs
 *ObjectEzsignannotationAPI* | [**ObjectEzsignannotationAPI_ezsignannotationCreateObjectV1**](docs/ObjectEzsignannotationAPI.md#ObjectEzsignannotationAPI_ezsignannotationCreateObjectV1) | **POST** /1/object/ezsignannotation | Create a new Ezsignannotation
 *ObjectEzsignannotationAPI* | [**ObjectEzsignannotationAPI_ezsignannotationDeleteObjectV1**](docs/ObjectEzsignannotationAPI.md#ObjectEzsignannotationAPI_ezsignannotationDeleteObjectV1) | **DELETE** /1/object/ezsignannotation/{pkiEzsignannotationID} | Delete an existing Ezsignannotation
@@ -1287,6 +1294,9 @@ Category | Method | HTTP request | Description
  - [custom_import_ezsigntemplatepackage_relation_request_t](docs/custom_import_ezsigntemplatepackage_relation_request.md)
  - [custom_inscription_t](docs/custom_inscription.md)
  - [custom_inscriptionnotauthenticatedcondition_request_t](docs/custom_inscriptionnotauthenticatedcondition_request.md)
+ - [custom_module_partner_response_compound_t](docs/custom_module_partner_response_compound.md)
+ - [custom_modulegroup_partner_response_compound_t](docs/custom_modulegroup_partner_response_compound.md)
+ - [custom_modulesection_partner_response_compound_t](docs/custom_modulesection_partner_response_compound.md)
  - [custom_notificationsubsectiongetnotificationtests_response_t](docs/custom_notificationsubsectiongetnotificationtests_response.md)
  - [custom_notificationtestgetelements_response_t](docs/custom_notificationtestgetelements_response.md)
  - [custom_notificationtestgetnotificationtests_response_t](docs/custom_notificationtestgetnotificationtests_response.md)
@@ -1380,6 +1390,9 @@ Category | Method | HTTP request | Description
  - [discussion_delete_object_v1_response_t](docs/discussion_delete_object_v1_response.md)
  - [discussion_get_object_v2_response_t](docs/discussion_get_object_v2_response.md)
  - [discussion_get_object_v2_response_m_payload_t](docs/discussion_get_object_v2_response_m_payload.md)
+ - [discussion_improve_message_v1_request_t](docs/discussion_improve_message_v1_request.md)
+ - [discussion_improve_message_v1_response_t](docs/discussion_improve_message_v1_response.md)
+ - [discussion_improve_message_v1_response_m_payload_t](docs/discussion_improve_message_v1_response_m_payload.md)
  - [discussion_patch_object_v1_request_t](docs/discussion_patch_object_v1_request.md)
  - [discussion_patch_object_v1_response_t](docs/discussion_patch_object_v1_response.md)
  - [discussion_request_t](docs/discussion_request.md)
@@ -1581,6 +1594,22 @@ Category | Method | HTTP request | Description
  - [ezmaxpartner_response_compound_t](docs/ezmaxpartner_response_compound.md)
  - [ezmaxpartner_subscribe_v1_request_t](docs/ezmaxpartner_subscribe_v1_request.md)
  - [ezmaxpartner_subscribe_v1_response_t](docs/ezmaxpartner_subscribe_v1_response.md)
+ - [ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_t](docs/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response.md)
+ - [ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload_t](docs/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload.md)
+ - [ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response_t](docs/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response.md)
+ - [ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response_m_payload_t](docs/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response_m_payload.md)
+ - [ezmaxpartnerproductstage_get_list_v1_response_t](docs/ezmaxpartnerproductstage_get_list_v1_response.md)
+ - [ezmaxpartnerproductstage_get_list_v1_response_m_payload_t](docs/ezmaxpartnerproductstage_get_list_v1_response_m_payload.md)
+ - [ezmaxpartnerproductstage_get_object_v2_response_t](docs/ezmaxpartnerproductstage_get_object_v2_response.md)
+ - [ezmaxpartnerproductstage_get_object_v2_response_m_payload_t](docs/ezmaxpartnerproductstage_get_object_v2_response_m_payload.md)
+ - [ezmaxpartnerproductstage_list_element_t](docs/ezmaxpartnerproductstage_list_element.md)
+ - [ezmaxpartnerproductstage_response_t](docs/ezmaxpartnerproductstage_response.md)
+ - [ezmaxpartnerproductstage_response_compound_t](docs/ezmaxpartnerproductstage_response_compound.md)
+ - [ezmaxpartnerproductstage_subscribe_v1_response_t](docs/ezmaxpartnerproductstage_subscribe_v1_response.md)
+ - [ezmaxpartnerproductstage_unsubscribe_v1_response_t](docs/ezmaxpartnerproductstage_unsubscribe_v1_response.md)
+ - [ezmaxpartnerproductstagesubscription_response_t](docs/ezmaxpartnerproductstagesubscription_response.md)
+ - [ezmaxpartnerproductstagewebhook_response_t](docs/ezmaxpartnerproductstagewebhook_response.md)
+ - [ezmaxpartnerproductstagewebhook_response_compound_t](docs/ezmaxpartnerproductstagewebhook_response_compound.md)
  - [ezmaxproduct_autocomplete_element_response_t](docs/ezmaxproduct_autocomplete_element_response.md)
  - [ezmaxproduct_get_autocomplete_v2_response_t](docs/ezmaxproduct_get_autocomplete_v2_response.md)
  - [ezmaxproduct_get_autocomplete_v2_response_m_payload_t](docs/ezmaxproduct_get_autocomplete_v2_response_m_payload.md)
@@ -2447,6 +2476,13 @@ Category | Method | HTTP request | Description
  - [field_e_ezmaxinvoicingcontract_paymenttype_t](docs/field_e_ezmaxinvoicingcontract_paymenttype.md)
  - [field_e_ezmaxinvoicinguser_variationezsign_t](docs/field_e_ezmaxinvoicinguser_variationezsign.md)
  - [field_e_ezmaxpartner_customdevelopment_t](docs/field_e_ezmaxpartner_customdevelopment.md)
+ - [field_e_ezmaxpartnerproductstage_code_t](docs/field_e_ezmaxpartnerproductstage_code.md)
+ - [field_e_ezmaxpartnerproductstage_installationtype_t](docs/field_e_ezmaxpartnerproductstage_installationtype.md)
+ - [field_e_ezmaxpartnerproductstagewebhook_ezmaxpartnerevent_t](docs/field_e_ezmaxpartnerproductstagewebhook_ezmaxpartnerevent.md)
+ - [field_e_ezmaxpartnerproductstagewebhook_ezsignevent_t](docs/field_e_ezmaxpartnerproductstagewebhook_ezsignevent.md)
+ - [field_e_ezmaxpartnerproductstagewebhook_managementevent_t](docs/field_e_ezmaxpartnerproductstagewebhook_managementevent.md)
+ - [field_e_ezmaxpartnerproductstagewebhook_module_t](docs/field_e_ezmaxpartnerproductstagewebhook_module.md)
+ - [field_e_ezmaxpartnerproductstagewebhook_realestateevent_t](docs/field_e_ezmaxpartnerproductstagewebhook_realestateevent.md)
  - [field_e_ezsignannotation_type_t](docs/field_e_ezsignannotation_type.md)
  - [field_e_ezsignbulksend_ezsignformfieldorder_t](docs/field_e_ezsignbulksend_ezsignformfieldorder.md)
  - [field_e_ezsignbulksendsignermapping_role_t](docs/field_e_ezsignbulksendsignermapping_role.md)

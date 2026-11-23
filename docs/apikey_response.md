@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **obj_apikey_description** | [**multilingual_apikey_description_t**](multilingual_apikey_description.md) \* |  | 
 **obj_contact_name** | [**custom_contact_name_response_t**](custom_contact_name_response.md) \* |  | 
 **s_apikey_apikey** | **char \*** | The Apikey for the API key.  This will be hidden if we are not creating or regenerating the Apikey. | [optional] 
-**s_apikey_secret** | **char \*** | The Secret for the API key.  This will be hidden if we are not creating or regenerating the Apikey. | [optional] 
+**s_apikey_secret** | **char \*** | The secret of the Apikey | [optional] 
 **b_apikey_isactive** | **int** | Whether the apikey is active or not | 
 **b_apikey_issigned** | **int** | Whether the apikey is signed or not | [optional] 
 **obj_audit** | [**common_audit_t**](common_audit.md) \* |  | 

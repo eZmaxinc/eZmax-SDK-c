@@ -506,6 +506,9 @@ set(SRCS
     model/custom_import_ezsigntemplatepackage_relation_request.c
     model/custom_inscription.c
     model/custom_inscriptionnotauthenticatedcondition_request.c
+    model/custom_module_partner_response_compound.c
+    model/custom_modulegroup_partner_response_compound.c
+    model/custom_modulesection_partner_response_compound.c
     model/custom_notificationsubsectiongetnotificationtests_response.c
     model/custom_notificationtestgetelements_response.c
     model/custom_notificationtestgetnotificationtests_response.c
@@ -599,6 +602,9 @@ set(SRCS
     model/discussion_delete_object_v1_response.c
     model/discussion_get_object_v2_response.c
     model/discussion_get_object_v2_response_m_payload.c
+    model/discussion_improve_message_v1_request.c
+    model/discussion_improve_message_v1_response.c
+    model/discussion_improve_message_v1_response_m_payload.c
     model/discussion_patch_object_v1_request.c
     model/discussion_patch_object_v1_response.c
     model/discussion_request.c
@@ -800,6 +806,22 @@ set(SRCS
     model/ezmaxpartner_response_compound.c
     model/ezmaxpartner_subscribe_v1_request.c
     model/ezmaxpartner_subscribe_v1_response.c
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response.c
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload.c
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response.c
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response_m_payload.c
+    model/ezmaxpartnerproductstage_get_list_v1_response.c
+    model/ezmaxpartnerproductstage_get_list_v1_response_m_payload.c
+    model/ezmaxpartnerproductstage_get_object_v2_response.c
+    model/ezmaxpartnerproductstage_get_object_v2_response_m_payload.c
+    model/ezmaxpartnerproductstage_list_element.c
+    model/ezmaxpartnerproductstage_response.c
+    model/ezmaxpartnerproductstage_response_compound.c
+    model/ezmaxpartnerproductstage_subscribe_v1_response.c
+    model/ezmaxpartnerproductstage_unsubscribe_v1_response.c
+    model/ezmaxpartnerproductstagesubscription_response.c
+    model/ezmaxpartnerproductstagewebhook_response.c
+    model/ezmaxpartnerproductstagewebhook_response_compound.c
     model/ezmaxproduct_autocomplete_element_response.c
     model/ezmaxproduct_get_autocomplete_v2_response.c
     model/ezmaxproduct_get_autocomplete_v2_response_m_payload.c
@@ -1666,6 +1688,13 @@ set(SRCS
     model/field_e_ezmaxinvoicingcontract_paymenttype.c
     model/field_e_ezmaxinvoicinguser_variationezsign.c
     model/field_e_ezmaxpartner_customdevelopment.c
+    model/field_e_ezmaxpartnerproductstage_code.c
+    model/field_e_ezmaxpartnerproductstage_installationtype.c
+    model/field_e_ezmaxpartnerproductstagewebhook_ezmaxpartnerevent.c
+    model/field_e_ezmaxpartnerproductstagewebhook_ezsignevent.c
+    model/field_e_ezmaxpartnerproductstagewebhook_managementevent.c
+    model/field_e_ezmaxpartnerproductstagewebhook_module.c
+    model/field_e_ezmaxpartnerproductstagewebhook_realestateevent.c
     model/field_e_ezsignannotation_type.c
     model/field_e_ezsignbulksend_ezsignformfieldorder.c
     model/field_e_ezsignbulksendsignermapping_role.c
@@ -2588,6 +2617,7 @@ set(SRCS
     api/ObjectEzmaxinvoicingAPI.c
     api/ObjectEzmaxmaillinglistAPI.c
     api/ObjectEzmaxpartnerAPI.c
+    api/ObjectEzmaxpartnerproductstageAPI.c
     api/ObjectEzmaxproductAPI.c
     api/ObjectEzsignannotationAPI.c
     api/ObjectEzsignbulksendAPI.c
@@ -3156,6 +3186,9 @@ set(HDRS
     model/custom_import_ezsigntemplatepackage_relation_request.h
     model/custom_inscription.h
     model/custom_inscriptionnotauthenticatedcondition_request.h
+    model/custom_module_partner_response_compound.h
+    model/custom_modulegroup_partner_response_compound.h
+    model/custom_modulesection_partner_response_compound.h
     model/custom_notificationsubsectiongetnotificationtests_response.h
     model/custom_notificationtestgetelements_response.h
     model/custom_notificationtestgetnotificationtests_response.h
@@ -3249,6 +3282,9 @@ set(HDRS
     model/discussion_delete_object_v1_response.h
     model/discussion_get_object_v2_response.h
     model/discussion_get_object_v2_response_m_payload.h
+    model/discussion_improve_message_v1_request.h
+    model/discussion_improve_message_v1_response.h
+    model/discussion_improve_message_v1_response_m_payload.h
     model/discussion_patch_object_v1_request.h
     model/discussion_patch_object_v1_response.h
     model/discussion_request.h
@@ -3450,6 +3486,22 @@ set(HDRS
     model/ezmaxpartner_response_compound.h
     model/ezmaxpartner_subscribe_v1_request.h
     model/ezmaxpartner_subscribe_v1_response.h
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response.h
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagepermissions_v1_response_m_payload.h
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response.h
+    model/ezmaxpartnerproductstage_get_ezmaxpartnerproductstagewebhooks_v1_response_m_payload.h
+    model/ezmaxpartnerproductstage_get_list_v1_response.h
+    model/ezmaxpartnerproductstage_get_list_v1_response_m_payload.h
+    model/ezmaxpartnerproductstage_get_object_v2_response.h
+    model/ezmaxpartnerproductstage_get_object_v2_response_m_payload.h
+    model/ezmaxpartnerproductstage_list_element.h
+    model/ezmaxpartnerproductstage_response.h
+    model/ezmaxpartnerproductstage_response_compound.h
+    model/ezmaxpartnerproductstage_subscribe_v1_response.h
+    model/ezmaxpartnerproductstage_unsubscribe_v1_response.h
+    model/ezmaxpartnerproductstagesubscription_response.h
+    model/ezmaxpartnerproductstagewebhook_response.h
+    model/ezmaxpartnerproductstagewebhook_response_compound.h
     model/ezmaxproduct_autocomplete_element_response.h
     model/ezmaxproduct_get_autocomplete_v2_response.h
     model/ezmaxproduct_get_autocomplete_v2_response_m_payload.h
@@ -4316,6 +4368,13 @@ set(HDRS
     model/field_e_ezmaxinvoicingcontract_paymenttype.h
     model/field_e_ezmaxinvoicinguser_variationezsign.h
     model/field_e_ezmaxpartner_customdevelopment.h
+    model/field_e_ezmaxpartnerproductstage_code.h
+    model/field_e_ezmaxpartnerproductstage_installationtype.h
+    model/field_e_ezmaxpartnerproductstagewebhook_ezmaxpartnerevent.h
+    model/field_e_ezmaxpartnerproductstagewebhook_ezsignevent.h
+    model/field_e_ezmaxpartnerproductstagewebhook_managementevent.h
+    model/field_e_ezmaxpartnerproductstagewebhook_module.h
+    model/field_e_ezmaxpartnerproductstagewebhook_realestateevent.h
     model/field_e_ezsignannotation_type.h
     model/field_e_ezsignbulksend_ezsignformfieldorder.h
     model/field_e_ezsignbulksendsignermapping_role.h
@@ -5238,6 +5297,7 @@ set(HDRS
     api/ObjectEzmaxinvoicingAPI.h
     api/ObjectEzmaxmaillinglistAPI.h
     api/ObjectEzmaxpartnerAPI.h
+    api/ObjectEzmaxpartnerproductstageAPI.h
     api/ObjectEzmaxproductAPI.h
     api/ObjectEzsignannotationAPI.h
     api/ObjectEzsignbulksendAPI.h
@@ -5480,6 +5540,7 @@ set(HDRS "")
 #    unit-tests/manual-ObjectEzmaxinvoicingAPI.c
 #    unit-tests/manual-ObjectEzmaxmaillinglistAPI.c
 #    unit-tests/manual-ObjectEzmaxpartnerAPI.c
+#    unit-tests/manual-ObjectEzmaxpartnerproductstageAPI.c
 #    unit-tests/manual-ObjectEzmaxproductAPI.c
 #    unit-tests/manual-ObjectEzsignannotationAPI.c
 #    unit-tests/manual-ObjectEzsignbulksendAPI.c

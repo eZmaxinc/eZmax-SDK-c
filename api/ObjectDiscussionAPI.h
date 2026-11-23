@@ -12,6 +12,8 @@
 #include "../model/discussion_create_object_v1_response.h"
 #include "../model/discussion_delete_object_v1_response.h"
 #include "../model/discussion_get_object_v2_response.h"
+#include "../model/discussion_improve_message_v1_request.h"
+#include "../model/discussion_improve_message_v1_response.h"
 #include "../model/discussion_patch_object_v1_request.h"
 #include "../model/discussion_patch_object_v1_response.h"
 #include "../model/discussion_update_discussionreadstatus_v1_request.h"
@@ -48,6 +50,14 @@ ObjectDiscussionAPI_discussionDeleteObjectV1(apiClient_t *apiClient, int *pkiDis
 //
 discussion_get_object_v2_response_t*
 ObjectDiscussionAPI_discussionGetObjectV2(apiClient_t *apiClient, int *pkiDiscussionID);
+
+
+// Improve a message using the AI
+//
+// Improve a message using the AI.
+//
+discussion_improve_message_v1_response_t*
+ObjectDiscussionAPI_discussionImproveMessageV1(apiClient_t *apiClient, discussion_improve_message_v1_request_t *discussion_improve_message_v1_request);
 
 
 // Patch an existing Discussion

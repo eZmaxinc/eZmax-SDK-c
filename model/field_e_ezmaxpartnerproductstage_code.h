@@ -1,0 +1,32 @@
+/*
+ * field_e_ezmaxpartnerproductstage_code.h
+ *
+ * The code of the Ezmaxpartnerproductstage
+ */
+
+#ifndef _field_e_ezmaxpartnerproductstage_code_H_
+#define _field_e_ezmaxpartnerproductstage_code_H_
+
+#include <string.h>
+#include "../external/cJSON.h"
+#include "../include/list.h"
+#include "../include/keyValuePair.h"
+#include "../include/binary.h"
+
+typedef struct field_e_ezmaxpartnerproductstage_code_t field_e_ezmaxpartnerproductstage_code_t;
+
+
+// Enum  for field_e_ezmaxpartnerproductstage_code
+
+typedef enum { ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__NULL = 0, ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__Beta, ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__Production } ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__e;
+
+char* field_e_ezmaxpartnerproductstage_code_field_e_ezmaxpartnerproductstage_code_ToString(ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__e field_e_ezmaxpartnerproductstage_code);
+
+ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__e field_e_ezmaxpartnerproductstage_code_field_e_ezmaxpartnerproductstage_code_FromString(char* field_e_ezmaxpartnerproductstage_code);
+
+cJSON *field_e_ezmaxpartnerproductstage_code_convertToJSON(ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__e field_e_ezmaxpartnerproductstage_code);
+
+ezmax_api_definition__full_field_e_ezmaxpartnerproductstage_code__e field_e_ezmaxpartnerproductstage_code_parseFromJSON(cJSON *field_e_ezmaxpartnerproductstage_codeJSON);
+
+#endif /* _field_e_ezmaxpartnerproductstage_code_H_ */
+
