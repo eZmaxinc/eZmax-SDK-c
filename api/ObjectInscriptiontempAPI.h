@@ -13,12 +13,9 @@
 #include "../model/inscriptiontemp_get_communication_list_v1_response.h"
 #include "../model/inscriptiontemp_get_communicationrecipients_v1_response.h"
 #include "../model/inscriptiontemp_get_communicationsenders_v1_response.h"
-#include "../model/inscriptiontemp_get_documenttypechecklist_v1_response.h"
 #include "../model/inscriptiontemp_get_list_v1_response.h"
 #include "../model/inscriptiontemp_import_into_edm_v1_request.h"
 #include "../model/inscriptiontemp_import_into_edm_v1_response.h"
-#include "../model/inscriptiontemp_sync_documenttypechecklist_v1_response.h"
-#include "../model/object.h"
 
 // Enum EORDERBY for ObjectInscriptiontempAPI_inscriptiontempGetListV1
 typedef enum  { ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_NULL = 0, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_pkiInscriptiontempID_ASC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_pkiInscriptiontempID_DESC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_eInscriptiontempStatus_ASC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_eInscriptiontempStatus_DESC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_sInscriptiontempMLS_ASC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_sInscriptiontempMLS_DESC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_sInscriptiontempDescription_ASC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_sInscriptiontempDescription_DESC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_bInscriptiontempIsactive_ASC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_bInscriptiontempIsactive_DESC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_dtCreatedDate_ASC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_dtCreatedDate_DESC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_dtModifiedDate_ASC, ezmax_api_definition__full_inscriptiontempGetListV1_EORDERBY_dtModifiedDate_DESC } ezmax_api_definition__full_inscriptiontempGetListV1_eOrderBy_e;
@@ -71,12 +68,6 @@ inscriptiontemp_get_communicationsenders_v1_response_t*
 ObjectInscriptiontempAPI_inscriptiontempGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiInscriptiontempID);
 
 
-// Retrieve Document type checklist
-//
-inscriptiontemp_get_documenttypechecklist_v1_response_t*
-ObjectInscriptiontempAPI_inscriptiontempGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptiontempID);
-
-
 // Retrieve Inscriptiontemp list
 //
 // Enum values that can be filtered in query parameter *sFilter*:  | Variable | Valid values | |---|---| | eInscriptiontempStatus | Imported<br>Processed<br>Modified |
@@ -91,11 +82,5 @@ ObjectInscriptiontempAPI_inscriptiontempGetListV1(apiClient_t *apiClient, ezmax_
 //
 inscriptiontemp_import_into_edm_v1_response_t*
 ObjectInscriptiontempAPI_inscriptiontempImportIntoEDMV1(apiClient_t *apiClient, int *pkiInscriptiontempID, inscriptiontemp_import_into_edm_v1_request_t *inscriptiontemp_import_into_edm_v1_request);
-
-
-// Synchronize Document type checklist
-//
-inscriptiontemp_sync_documenttypechecklist_v1_response_t*
-ObjectInscriptiontempAPI_inscriptiontempSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptiontempID, object_t *body);
 
 

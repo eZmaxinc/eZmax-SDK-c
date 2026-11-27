@@ -10,10 +10,8 @@ Method | HTTP request | Description
 [**ObjectSalaryAPI_salaryGetCommunicationListV1**](ObjectSalaryAPI.md#ObjectSalaryAPI_salaryGetCommunicationListV1) | **GET** /1/object/salary/{pkiSalaryID}/getCommunicationList | Retrieve Communication list
 [**ObjectSalaryAPI_salaryGetCommunicationrecipientsV1**](ObjectSalaryAPI.md#ObjectSalaryAPI_salaryGetCommunicationrecipientsV1) | **GET** /1/object/salary/{pkiSalaryID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectSalaryAPI_salaryGetCommunicationsendersV1**](ObjectSalaryAPI.md#ObjectSalaryAPI_salaryGetCommunicationsendersV1) | **GET** /1/object/salary/{pkiSalaryID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectSalaryAPI_salaryGetDocumenttypechecklistV1**](ObjectSalaryAPI.md#ObjectSalaryAPI_salaryGetDocumenttypechecklistV1) | **GET** /1/object/salary/{pkiSalaryID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectSalaryAPI_salaryGetListV1**](ObjectSalaryAPI.md#ObjectSalaryAPI_salaryGetListV1) | **GET** /1/object/salary/getList | Retrieve Salary list
 [**ObjectSalaryAPI_salaryImportIntoEDMV1**](ObjectSalaryAPI.md#ObjectSalaryAPI_salaryImportIntoEDMV1) | **POST** /1/object/salary/{pkiSalaryID}/importIntoEDM | Import attachments into the Salary
-[**ObjectSalaryAPI_salarySyncDocumenttypechecklistV1**](ObjectSalaryAPI.md#ObjectSalaryAPI_salarySyncDocumenttypechecklistV1) | **POST** /1/object/salary/{pkiSalaryID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectSalaryAPI_salaryBatchDownloadV1**
@@ -192,35 +190,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectSalaryAPI_salaryGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-salary_get_documenttypechecklist_v1_response_t* ObjectSalaryAPI_salaryGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiSalaryID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiSalaryID** | **int \*** |  | 
-
-### Return type
-
-[salary_get_documenttypechecklist_v1_response_t](salary_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectSalaryAPI_salaryGetListV1**
 ```c
 // Retrieve Salary list
@@ -273,36 +242,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [salary_import_into_edm_v1_response_t](salary_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectSalaryAPI_salarySyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-salary_sync_documenttypechecklist_v1_response_t* ObjectSalaryAPI_salarySyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiSalaryID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiSalaryID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[salary_sync_documenttypechecklist_v1_response_t](salary_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

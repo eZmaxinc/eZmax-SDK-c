@@ -11,12 +11,10 @@ Method | HTTP request | Description
 [**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetCommunicationListV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetCommunicationListV1) | **GET** /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/getCommunicationList | Retrieve Communication list
 [**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetCommunicationrecipientsV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetCommunicationrecipientsV1) | **GET** /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/getCommunicationrecipients | Retrieve Inscriptionnotauthenticated&#39;s Communicationrecipient
 [**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetCommunicationsendersV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetCommunicationsendersV1) | **GET** /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/getCommunicationsenders | Retrieve Inscriptionnotauthenticated&#39;s Communicationsender
-[**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetDocumenttypechecklistV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetDocumenttypechecklistV1) | **GET** /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetInscriptionnotauthenticatedconditionsV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetInscriptionnotauthenticatedconditionsV1) | **GET** /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/getInscriptionnotauthenticatedconditions | Retrieve Inscriptionnotauthenticated conditions
 [**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetListV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetListV1) | **GET** /1/object/inscriptionnotauthenticated/getList | Retrieve Inscriptionnotauthenticated list
 [**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetObjectV2**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetObjectV2) | **GET** /2/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID} | Retrieve an existing Inscriptionnotauthenticated
 [**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedImportIntoEDMV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedImportIntoEDMV1) | **POST** /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/importIntoEDM | Import attachments into the Inscriptionnotauthenticated
-[**ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedSyncDocumenttypechecklistV1**](ObjectInscriptionnotauthenticatedAPI.md#ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedSyncDocumenttypechecklistV1) | **POST** /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedBatchDownloadV1**
@@ -235,35 +233,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-inscriptionnotauthenticated_get_documenttypechecklist_v1_response_t* ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptionnotauthenticatedID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiInscriptionnotauthenticatedID** | **int \*** |  | 
-
-### Return type
-
-[inscriptionnotauthenticated_get_documenttypechecklist_v1_response_t](inscriptionnotauthenticated_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedGetInscriptionnotauthenticatedconditionsV1**
 ```c
 // Retrieve Inscriptionnotauthenticated conditions
@@ -380,36 +349,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [inscriptionnotauthenticated_import_into_edm_v1_response_t](inscriptionnotauthenticated_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_t* ObjectInscriptionnotauthenticatedAPI_inscriptionnotauthenticatedSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptionnotauthenticatedID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiInscriptionnotauthenticatedID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_t](inscriptionnotauthenticated_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

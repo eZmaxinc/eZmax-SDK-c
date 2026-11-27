@@ -11,10 +11,8 @@ Method | HTTP request | Description
 [**ObjectCustomerAPI_customerGetCommunicationListV1**](ObjectCustomerAPI.md#ObjectCustomerAPI_customerGetCommunicationListV1) | **GET** /1/object/customer/{pkiCustomerID}/getCommunicationList | Retrieve Communication list
 [**ObjectCustomerAPI_customerGetCommunicationrecipientsV1**](ObjectCustomerAPI.md#ObjectCustomerAPI_customerGetCommunicationrecipientsV1) | **GET** /1/object/customer/{pkiCustomerID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectCustomerAPI_customerGetCommunicationsendersV1**](ObjectCustomerAPI.md#ObjectCustomerAPI_customerGetCommunicationsendersV1) | **GET** /1/object/customer/{pkiCustomerID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectCustomerAPI_customerGetDocumenttypechecklistV1**](ObjectCustomerAPI.md#ObjectCustomerAPI_customerGetDocumenttypechecklistV1) | **GET** /1/object/customer/{pkiCustomerID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectCustomerAPI_customerGetObjectV2**](ObjectCustomerAPI.md#ObjectCustomerAPI_customerGetObjectV2) | **GET** /2/object/customer/{pkiCustomerID} | Retrieve an existing Customer
 [**ObjectCustomerAPI_customerImportIntoEDMV1**](ObjectCustomerAPI.md#ObjectCustomerAPI_customerImportIntoEDMV1) | **POST** /1/object/customer/{pkiCustomerID}/importIntoEDM | Import attachments into the Customer
-[**ObjectCustomerAPI_customerSyncDocumenttypechecklistV1**](ObjectCustomerAPI.md#ObjectCustomerAPI_customerSyncDocumenttypechecklistV1) | **POST** /1/object/customer/{pkiCustomerID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectCustomerAPI_customerBatchDownloadV1**
@@ -227,35 +225,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectCustomerAPI_customerGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-customer_get_documenttypechecklist_v1_response_t* ObjectCustomerAPI_customerGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiCustomerID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiCustomerID** | **int \*** |  | 
-
-### Return type
-
-[customer_get_documenttypechecklist_v1_response_t](customer_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectCustomerAPI_customerGetObjectV2**
 ```c
 // Retrieve an existing Customer
@@ -306,36 +275,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [customer_import_into_edm_v1_response_t](customer_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectCustomerAPI_customerSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-customer_sync_documenttypechecklist_v1_response_t* ObjectCustomerAPI_customerSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiCustomerID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiCustomerID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[customer_sync_documenttypechecklist_v1_response_t](customer_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

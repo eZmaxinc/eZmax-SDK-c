@@ -10,10 +10,8 @@ Method | HTTP request | Description
 [**ObjectBuyercontractAPI_buyercontractGetCommunicationListV1**](ObjectBuyercontractAPI.md#ObjectBuyercontractAPI_buyercontractGetCommunicationListV1) | **GET** /1/object/buyercontract/{pkiBuyercontractID}/getCommunicationList | Retrieve Communication list
 [**ObjectBuyercontractAPI_buyercontractGetCommunicationrecipientsV1**](ObjectBuyercontractAPI.md#ObjectBuyercontractAPI_buyercontractGetCommunicationrecipientsV1) | **GET** /1/object/buyercontract/{pkiBuyercontractID}/getCommunicationrecipients | Retrieve Buyercontract&#39;s Communicationrecipient
 [**ObjectBuyercontractAPI_buyercontractGetCommunicationsendersV1**](ObjectBuyercontractAPI.md#ObjectBuyercontractAPI_buyercontractGetCommunicationsendersV1) | **GET** /1/object/buyercontract/{pkiBuyercontractID}/getCommunicationsenders | Retrieve Buyercontract&#39;s Communicationsender
-[**ObjectBuyercontractAPI_buyercontractGetDocumenttypechecklistV1**](ObjectBuyercontractAPI.md#ObjectBuyercontractAPI_buyercontractGetDocumenttypechecklistV1) | **GET** /1/object/buyercontract/{pkiBuyercontractID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectBuyercontractAPI_buyercontractGetListV1**](ObjectBuyercontractAPI.md#ObjectBuyercontractAPI_buyercontractGetListV1) | **GET** /1/object/buyercontract/getList | Retrieve Buyercontract list
 [**ObjectBuyercontractAPI_buyercontractImportIntoEDMV1**](ObjectBuyercontractAPI.md#ObjectBuyercontractAPI_buyercontractImportIntoEDMV1) | **POST** /1/object/buyercontract/{pkiBuyercontractID}/importIntoEDM | Import attachments into the Buyercontract
-[**ObjectBuyercontractAPI_buyercontractSyncDocumenttypechecklistV1**](ObjectBuyercontractAPI.md#ObjectBuyercontractAPI_buyercontractSyncDocumenttypechecklistV1) | **POST** /1/object/buyercontract/{pkiBuyercontractID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectBuyercontractAPI_buyercontractBatchDownloadV1**
@@ -200,35 +198,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectBuyercontractAPI_buyercontractGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-buyercontract_get_documenttypechecklist_v1_response_t* ObjectBuyercontractAPI_buyercontractGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBuyercontractID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiBuyercontractID** | **int \*** |  | 
-
-### Return type
-
-[buyercontract_get_documenttypechecklist_v1_response_t](buyercontract_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectBuyercontractAPI_buyercontractGetListV1**
 ```c
 // Retrieve Buyercontract list
@@ -283,36 +252,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [buyercontract_import_into_edm_v1_response_t](buyercontract_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectBuyercontractAPI_buyercontractSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-buyercontract_sync_documenttypechecklist_v1_response_t* ObjectBuyercontractAPI_buyercontractSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBuyercontractID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiBuyercontractID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[buyercontract_sync_documenttypechecklist_v1_response_t](buyercontract_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

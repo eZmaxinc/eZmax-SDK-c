@@ -10,10 +10,8 @@ Method | HTTP request | Description
 [**ObjectOfficetaxreportAPI_officetaxreportGetCommunicationListV1**](ObjectOfficetaxreportAPI.md#ObjectOfficetaxreportAPI_officetaxreportGetCommunicationListV1) | **GET** /1/object/officetaxreport/{pkiOfficetaxreportID}/getCommunicationList | Retrieve Communication list
 [**ObjectOfficetaxreportAPI_officetaxreportGetCommunicationrecipientsV1**](ObjectOfficetaxreportAPI.md#ObjectOfficetaxreportAPI_officetaxreportGetCommunicationrecipientsV1) | **GET** /1/object/officetaxreport/{pkiOfficetaxreportID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectOfficetaxreportAPI_officetaxreportGetCommunicationsendersV1**](ObjectOfficetaxreportAPI.md#ObjectOfficetaxreportAPI_officetaxreportGetCommunicationsendersV1) | **GET** /1/object/officetaxreport/{pkiOfficetaxreportID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectOfficetaxreportAPI_officetaxreportGetDocumenttypechecklistV1**](ObjectOfficetaxreportAPI.md#ObjectOfficetaxreportAPI_officetaxreportGetDocumenttypechecklistV1) | **GET** /1/object/officetaxreport/{pkiOfficetaxreportID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectOfficetaxreportAPI_officetaxreportGetListV1**](ObjectOfficetaxreportAPI.md#ObjectOfficetaxreportAPI_officetaxreportGetListV1) | **GET** /1/object/officetaxreport/getList | Retrieve Officetaxreport list
 [**ObjectOfficetaxreportAPI_officetaxreportImportIntoEDMV1**](ObjectOfficetaxreportAPI.md#ObjectOfficetaxreportAPI_officetaxreportImportIntoEDMV1) | **POST** /1/object/officetaxreport/{pkiOfficetaxreportID}/importIntoEDM | Import attachments into the Officetaxreport
-[**ObjectOfficetaxreportAPI_officetaxreportSyncDocumenttypechecklistV1**](ObjectOfficetaxreportAPI.md#ObjectOfficetaxreportAPI_officetaxreportSyncDocumenttypechecklistV1) | **POST** /1/object/officetaxreport/{pkiOfficetaxreportID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectOfficetaxreportAPI_officetaxreportBatchDownloadV1**
@@ -192,35 +190,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectOfficetaxreportAPI_officetaxreportGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-officetaxreport_get_documenttypechecklist_v1_response_t* ObjectOfficetaxreportAPI_officetaxreportGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiOfficetaxreportID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiOfficetaxreportID** | **int \*** |  | 
-
-### Return type
-
-[officetaxreport_get_documenttypechecklist_v1_response_t](officetaxreport_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectOfficetaxreportAPI_officetaxreportGetListV1**
 ```c
 // Retrieve Officetaxreport list
@@ -273,36 +242,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [officetaxreport_import_into_edm_v1_response_t](officetaxreport_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectOfficetaxreportAPI_officetaxreportSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-officetaxreport_sync_documenttypechecklist_v1_response_t* ObjectOfficetaxreportAPI_officetaxreportSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiOfficetaxreportID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiOfficetaxreportID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[officetaxreport_sync_documenttypechecklist_v1_response_t](officetaxreport_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

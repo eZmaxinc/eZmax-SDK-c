@@ -12,14 +12,11 @@
 #include "../model/agent_get_communication_list_v1_response.h"
 #include "../model/agent_get_communicationrecipients_v1_response.h"
 #include "../model/agent_get_communicationsenders_v1_response.h"
-#include "../model/agent_get_documenttypechecklist_v1_response.h"
 #include "../model/agent_get_list_v1_response.h"
 #include "../model/agent_import_into_edm_v1_request.h"
 #include "../model/agent_import_into_edm_v1_response.h"
-#include "../model/agent_sync_documenttypechecklist_v1_response.h"
 #include "../model/common_response_error.h"
 #include "../model/header_accept_language.h"
-#include "../model/object.h"
 
 // Enum SSELECTOR for ObjectAgentAPI_agentGetAutocompleteV2
 typedef enum  { ezmax_api_definition__full_agentGetAutocompleteV2_SSELECTOR_NULL = 0, ezmax_api_definition__full_agentGetAutocompleteV2_SSELECTOR_All } ezmax_api_definition__full_agentGetAutocompleteV2_sSelector_e;
@@ -81,12 +78,6 @@ agent_get_communicationsenders_v1_response_t*
 ObjectAgentAPI_agentGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiAgentID);
 
 
-// Retrieve Document type checklist
-//
-agent_get_documenttypechecklist_v1_response_t*
-ObjectAgentAPI_agentGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiAgentID);
-
-
 // Retrieve Agent list
 //
 // 
@@ -101,11 +92,5 @@ ObjectAgentAPI_agentGetListV1(apiClient_t *apiClient, ezmax_api_definition__full
 //
 agent_import_into_edm_v1_response_t*
 ObjectAgentAPI_agentImportIntoEDMV1(apiClient_t *apiClient, int *pkiAgentID, agent_import_into_edm_v1_request_t *agent_import_into_edm_v1_request);
-
-
-// Synchronize Document type checklist
-//
-agent_sync_documenttypechecklist_v1_response_t*
-ObjectAgentAPI_agentSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiAgentID, object_t *body);
 
 

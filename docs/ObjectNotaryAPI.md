@@ -10,10 +10,8 @@ Method | HTTP request | Description
 [**ObjectNotaryAPI_notaryGetCommunicationListV1**](ObjectNotaryAPI.md#ObjectNotaryAPI_notaryGetCommunicationListV1) | **GET** /1/object/notary/{pkiNotaryID}/getCommunicationList | Retrieve Communication list
 [**ObjectNotaryAPI_notaryGetCommunicationrecipientsV1**](ObjectNotaryAPI.md#ObjectNotaryAPI_notaryGetCommunicationrecipientsV1) | **GET** /1/object/notary/{pkiNotaryID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectNotaryAPI_notaryGetCommunicationsendersV1**](ObjectNotaryAPI.md#ObjectNotaryAPI_notaryGetCommunicationsendersV1) | **GET** /1/object/notary/{pkiNotaryID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectNotaryAPI_notaryGetDocumenttypechecklistV1**](ObjectNotaryAPI.md#ObjectNotaryAPI_notaryGetDocumenttypechecklistV1) | **GET** /1/object/notary/{pkiNotaryID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectNotaryAPI_notaryGetListV1**](ObjectNotaryAPI.md#ObjectNotaryAPI_notaryGetListV1) | **GET** /1/object/notary/getList | Retrieve Notary list
 [**ObjectNotaryAPI_notaryImportIntoEDMV1**](ObjectNotaryAPI.md#ObjectNotaryAPI_notaryImportIntoEDMV1) | **POST** /1/object/notary/{pkiNotaryID}/importIntoEDM | Import attachments into the Notary
-[**ObjectNotaryAPI_notarySyncDocumenttypechecklistV1**](ObjectNotaryAPI.md#ObjectNotaryAPI_notarySyncDocumenttypechecklistV1) | **POST** /1/object/notary/{pkiNotaryID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectNotaryAPI_notaryBatchDownloadV1**
@@ -192,35 +190,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectNotaryAPI_notaryGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-notary_get_documenttypechecklist_v1_response_t* ObjectNotaryAPI_notaryGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiNotaryID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiNotaryID** | **int \*** |  | 
-
-### Return type
-
-[notary_get_documenttypechecklist_v1_response_t](notary_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectNotaryAPI_notaryGetListV1**
 ```c
 // Retrieve Notary list
@@ -273,36 +242,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [notary_import_into_edm_v1_response_t](notary_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectNotaryAPI_notarySyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-notary_sync_documenttypechecklist_v1_response_t* ObjectNotaryAPI_notarySyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiNotaryID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiNotaryID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[notary_sync_documenttypechecklist_v1_response_t](notary_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

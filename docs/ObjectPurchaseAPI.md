@@ -10,10 +10,8 @@ Method | HTTP request | Description
 [**ObjectPurchaseAPI_purchaseGetCommunicationListV1**](ObjectPurchaseAPI.md#ObjectPurchaseAPI_purchaseGetCommunicationListV1) | **GET** /1/object/purchase/{pkiPurchaseID}/getCommunicationList | Retrieve Communication list
 [**ObjectPurchaseAPI_purchaseGetCommunicationrecipientsV1**](ObjectPurchaseAPI.md#ObjectPurchaseAPI_purchaseGetCommunicationrecipientsV1) | **GET** /1/object/purchase/{pkiPurchaseID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectPurchaseAPI_purchaseGetCommunicationsendersV1**](ObjectPurchaseAPI.md#ObjectPurchaseAPI_purchaseGetCommunicationsendersV1) | **GET** /1/object/purchase/{pkiPurchaseID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectPurchaseAPI_purchaseGetDocumenttypechecklistV1**](ObjectPurchaseAPI.md#ObjectPurchaseAPI_purchaseGetDocumenttypechecklistV1) | **GET** /1/object/purchase/{pkiPurchaseID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectPurchaseAPI_purchaseGetListV1**](ObjectPurchaseAPI.md#ObjectPurchaseAPI_purchaseGetListV1) | **GET** /1/object/purchase/getList | Retrieve Purchase list
 [**ObjectPurchaseAPI_purchaseImportIntoEDMV1**](ObjectPurchaseAPI.md#ObjectPurchaseAPI_purchaseImportIntoEDMV1) | **POST** /1/object/purchase/{pkiPurchaseID}/importIntoEDM | Import attachments into the Purchase
-[**ObjectPurchaseAPI_purchaseSyncDocumenttypechecklistV1**](ObjectPurchaseAPI.md#ObjectPurchaseAPI_purchaseSyncDocumenttypechecklistV1) | **POST** /1/object/purchase/{pkiPurchaseID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectPurchaseAPI_purchaseBatchDownloadV1**
@@ -192,35 +190,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectPurchaseAPI_purchaseGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-purchase_get_documenttypechecklist_v1_response_t* ObjectPurchaseAPI_purchaseGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiPurchaseID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiPurchaseID** | **int \*** |  | 
-
-### Return type
-
-[purchase_get_documenttypechecklist_v1_response_t](purchase_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectPurchaseAPI_purchaseGetListV1**
 ```c
 // Retrieve Purchase list
@@ -273,36 +242,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [purchase_import_into_edm_v1_response_t](purchase_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectPurchaseAPI_purchaseSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-purchase_sync_documenttypechecklist_v1_response_t* ObjectPurchaseAPI_purchaseSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiPurchaseID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiPurchaseID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[purchase_sync_documenttypechecklist_v1_response_t](purchase_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

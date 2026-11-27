@@ -25,7 +25,6 @@ Method | HTTP request | Description
 [**ObjectEzsignfolderAPI_ezsignfolderGetCommunicationListV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderGetCommunicationListV1) | **GET** /1/object/ezsignfolder/{pkiEzsignfolderID}/getCommunicationList | Retrieve Communication list
 [**ObjectEzsignfolderAPI_ezsignfolderGetCommunicationrecipientsV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderGetCommunicationrecipientsV1) | **GET** /1/object/ezsignfolder/{pkiEzsignfolderID}/getCommunicationrecipients | Retrieve Ezsignfolder&#39;s Communicationrecipient
 [**ObjectEzsignfolderAPI_ezsignfolderGetCommunicationsendersV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderGetCommunicationsendersV1) | **GET** /1/object/ezsignfolder/{pkiEzsignfolderID}/getCommunicationsenders | Retrieve Ezsignfolder&#39;s Communicationsender
-[**ObjectEzsignfolderAPI_ezsignfolderGetDocumenttypechecklistV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderGetDocumenttypechecklistV1) | **GET** /1/object/ezsignfolder/{pkiEzsignfolderID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectEzsignfolderAPI_ezsignfolderGetEzsignannotationsV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderGetEzsignannotationsV1) | **GET** /1/object/ezsignfolder/{pkiEzsignfolderID}/getEzsignannotations | Retrieve an existing Ezsignfolder&#39;s Ezsignannotations
 [**ObjectEzsignfolderAPI_ezsignfolderGetEzsigndocumentsV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderGetEzsigndocumentsV1) | **GET** /1/object/ezsignfolder/{pkiEzsignfolderID}/getEzsigndocuments | Retrieve an existing Ezsignfolder&#39;s Ezsigndocuments
 [**ObjectEzsignfolderAPI_ezsignfolderGetEzsigndocumentsV2**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderGetEzsigndocumentsV2) | **GET** /2/object/ezsignfolder/{pkiEzsignfolderID}/getEzsigndocuments | Retrieve an existing Ezsignfolder&#39;s Ezsigndocuments
@@ -46,7 +45,6 @@ Method | HTTP request | Description
 [**ObjectEzsignfolderAPI_ezsignfolderReorderV2**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderReorderV2) | **POST** /2/object/ezsignfolder/{pkiEzsignfolderID}/reorder | Reorder Ezsigndocuments in the Ezsignfolder
 [**ObjectEzsignfolderAPI_ezsignfolderSendV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderSendV1) | **POST** /1/object/ezsignfolder/{pkiEzsignfolderID}/send | Send the Ezsignfolder to the signatories for signature
 [**ObjectEzsignfolderAPI_ezsignfolderSendV3**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderSendV3) | **POST** /3/object/ezsignfolder/{pkiEzsignfolderID}/send | Send the Ezsignfolder to the signatories for signature
-[**ObjectEzsignfolderAPI_ezsignfolderSyncDocumenttypechecklistV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderSyncDocumenttypechecklistV1) | **POST** /1/object/ezsignfolder/{pkiEzsignfolderID}/syncDocumenttypechecklist | Synchronize Document type checklist
 [**ObjectEzsignfolderAPI_ezsignfolderUnsendV1**](ObjectEzsignfolderAPI.md#ObjectEzsignfolderAPI_ezsignfolderUnsendV1) | **POST** /1/object/ezsignfolder/{pkiEzsignfolderID}/unsend | Unsend the Ezsignfolder
 
 
@@ -707,35 +705,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectEzsignfolderAPI_ezsignfolderGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-ezsignfolder_get_documenttypechecklist_v1_response_t* ObjectEzsignfolderAPI_ezsignfolderGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiEzsignfolderID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiEzsignfolderID** | **int \*** |  | 
-
-### Return type
-
-[ezsignfolder_get_documenttypechecklist_v1_response_t](ezsignfolder_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectEzsignfolderAPI_ezsignfolderGetEzsignannotationsV1**
 ```c
 // Retrieve an existing Ezsignfolder's Ezsignannotations
@@ -1350,36 +1319,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [ezsignfolder_send_v3_response_t](ezsignfolder_send_v3_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectEzsignfolderAPI_ezsignfolderSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-ezsignfolder_sync_documenttypechecklist_v1_response_t* ObjectEzsignfolderAPI_ezsignfolderSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiEzsignfolderID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiEzsignfolderID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[ezsignfolder_sync_documenttypechecklist_v1_response_t](ezsignfolder_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

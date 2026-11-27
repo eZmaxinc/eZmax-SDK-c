@@ -77,16 +77,12 @@ set(SRCS
     model/adjustment_get_communicationrecipients_v1_response_m_payload.c
     model/adjustment_get_communicationsenders_v1_response.c
     model/adjustment_get_communicationsenders_v1_response_m_payload.c
-    model/adjustment_get_documenttypechecklist_v1_response.c
-    model/adjustment_get_documenttypechecklist_v1_response_m_payload.c
     model/adjustment_get_list_v1_response.c
     model/adjustment_get_list_v1_response_m_payload.c
     model/adjustment_import_into_edm_v1_request.c
     model/adjustment_import_into_edm_v1_response.c
     model/adjustment_import_into_edm_v1_response_m_payload.c
     model/adjustment_list_element.c
-    model/adjustment_sync_documenttypechecklist_v1_response.c
-    model/adjustment_sync_documenttypechecklist_v1_response_m_payload.c
     model/adjustmentreminder_get_list_v1_response.c
     model/adjustmentreminder_get_list_v1_response_m_payload.c
     model/adjustmentreminder_list_element.c
@@ -104,16 +100,12 @@ set(SRCS
     model/agent_get_communicationrecipients_v1_response_m_payload.c
     model/agent_get_communicationsenders_v1_response.c
     model/agent_get_communicationsenders_v1_response_m_payload.c
-    model/agent_get_documenttypechecklist_v1_response.c
-    model/agent_get_documenttypechecklist_v1_response_m_payload.c
     model/agent_get_list_v1_response.c
     model/agent_get_list_v1_response_m_payload.c
     model/agent_import_into_edm_v1_request.c
     model/agent_import_into_edm_v1_response.c
     model/agent_import_into_edm_v1_response_m_payload.c
     model/agent_list_element.c
-    model/agent_sync_documenttypechecklist_v1_response.c
-    model/agent_sync_documenttypechecklist_v1_response_m_payload.c
     model/agenttype_autocomplete_element_response.c
     model/agenttype_get_autocomplete_v2_response.c
     model/agenttype_get_autocomplete_v2_response_m_payload.c
@@ -207,16 +199,12 @@ set(SRCS
     model/bankaccount_get_communicationrecipients_v1_response_m_payload.c
     model/bankaccount_get_communicationsenders_v1_response.c
     model/bankaccount_get_communicationsenders_v1_response_m_payload.c
-    model/bankaccount_get_documenttypechecklist_v1_response.c
-    model/bankaccount_get_documenttypechecklist_v1_response_m_payload.c
     model/bankaccount_get_list_v1_response.c
     model/bankaccount_get_list_v1_response_m_payload.c
     model/bankaccount_import_into_edm_v1_request.c
     model/bankaccount_import_into_edm_v1_response.c
     model/bankaccount_import_into_edm_v1_response_m_payload.c
     model/bankaccount_list_element.c
-    model/bankaccount_sync_documenttypechecklist_v1_response.c
-    model/bankaccount_sync_documenttypechecklist_v1_response_m_payload.c
     model/billingentityexternal_autocomplete_element_response.c
     model/billingentityexternal_generate_federation_token_v1_request.c
     model/billingentityexternal_generate_federation_token_v1_response.c
@@ -275,16 +263,12 @@ set(SRCS
     model/broker_get_communicationrecipients_v1_response_m_payload.c
     model/broker_get_communicationsenders_v1_response.c
     model/broker_get_communicationsenders_v1_response_m_payload.c
-    model/broker_get_documenttypechecklist_v1_response.c
-    model/broker_get_documenttypechecklist_v1_response_m_payload.c
     model/broker_get_list_v1_response.c
     model/broker_get_list_v1_response_m_payload.c
     model/broker_import_into_edm_v1_request.c
     model/broker_import_into_edm_v1_response.c
     model/broker_import_into_edm_v1_response_m_payload.c
     model/broker_list_element.c
-    model/broker_sync_documenttypechecklist_v1_response.c
-    model/broker_sync_documenttypechecklist_v1_response_m_payload.c
     model/brokertype_autocomplete_element_response.c
     model/brokertype_get_autocomplete_v2_response.c
     model/brokertype_get_autocomplete_v2_response_m_payload.c
@@ -299,8 +283,6 @@ set(SRCS
     model/buyercontract_get_communicationrecipients_v1_response_m_payload.c
     model/buyercontract_get_communicationsenders_v1_response.c
     model/buyercontract_get_communicationsenders_v1_response_m_payload.c
-    model/buyercontract_get_documenttypechecklist_v1_response.c
-    model/buyercontract_get_documenttypechecklist_v1_response_m_payload.c
     model/buyercontract_get_list_v1_response.c
     model/buyercontract_get_list_v1_response_m_payload.c
     model/buyercontract_import_into_edm_v1_request.c
@@ -308,8 +290,6 @@ set(SRCS
     model/buyercontract_import_into_edm_v1_response_m_payload.c
     model/buyercontract_list_element.c
     model/buyercontract_response.c
-    model/buyercontract_sync_documenttypechecklist_v1_response.c
-    model/buyercontract_sync_documenttypechecklist_v1_response_m_payload.c
     model/clonehistory_get_list_v1_response.c
     model/clonehistory_get_list_v1_response_m_payload.c
     model/clonehistory_list_element.c
@@ -328,13 +308,9 @@ set(SRCS
     model/commissionadvance_get_communicationrecipients_v1_response_m_payload.c
     model/commissionadvance_get_communicationsenders_v1_response.c
     model/commissionadvance_get_communicationsenders_v1_response_m_payload.c
-    model/commissionadvance_get_documenttypechecklist_v1_response.c
-    model/commissionadvance_get_documenttypechecklist_v1_response_m_payload.c
     model/commissionadvance_import_into_edm_v1_request.c
     model/commissionadvance_import_into_edm_v1_response.c
     model/commissionadvance_import_into_edm_v1_response_m_payload.c
-    model/commissionadvance_sync_documenttypechecklist_v1_response.c
-    model/commissionadvance_sync_documenttypechecklist_v1_response_m_payload.c
     model/common_audit.c
     model/common_auditdetail.c
     model/common_file.c
@@ -368,15 +344,11 @@ set(SRCS
     model/common_response_redirect_s_secretquestion_text_x.c
     model/common_response_warning.c
     model/common_webhook.c
-    model/communication_get_documenttypechecklist_v1_response.c
-    model/communication_get_documenttypechecklist_v1_response_m_payload.c
     model/communication_request.c
     model/communication_request_compound.c
     model/communication_send_v1_request.c
     model/communication_send_v1_response.c
     model/communication_send_v1_response_m_payload.c
-    model/communication_sync_documenttypechecklist_v1_response.c
-    model/communication_sync_documenttypechecklist_v1_response_m_payload.c
     model/communicationattachment_request.c
     model/communicationattachment_request_compound.c
     model/communicationexternalrecipient_request.c
@@ -488,7 +460,6 @@ set(SRCS
     model/custom_creditcardtransactionresponse_response.c
     model/custom_discussionconfiguration_response.c
     model/custom_dnsrecord_response.c
-    model/custom_documenttypechecklist_response.c
     model/custom_dropdown_element_request.c
     model/custom_dropdown_element_request_compound.c
     model/custom_dropdown_element_response.c
@@ -562,8 +533,6 @@ set(SRCS
     model/customer_get_communicationrecipients_v1_response_m_payload.c
     model/customer_get_communicationsenders_v1_response.c
     model/customer_get_communicationsenders_v1_response_m_payload.c
-    model/customer_get_documenttypechecklist_v1_response.c
-    model/customer_get_documenttypechecklist_v1_response_m_payload.c
     model/customer_get_object_v2_response.c
     model/customer_get_object_v2_response_m_payload.c
     model/customer_import_into_edm_v1_request.c
@@ -571,12 +540,6 @@ set(SRCS
     model/customer_import_into_edm_v1_response_m_payload.c
     model/customer_response.c
     model/customer_response_compound.c
-    model/customer_sync_documenttypechecklist_v1_response.c
-    model/customer_sync_documenttypechecklist_v1_response_m_payload.c
-    model/customertemplate_get_documenttypechecklist_v1_response.c
-    model/customertemplate_get_documenttypechecklist_v1_response_m_payload.c
-    model/customertemplate_sync_documenttypechecklist_v1_response.c
-    model/customertemplate_sync_documenttypechecklist_v1_response_m_payload.c
     model/department_autocomplete_element_response.c
     model/department_get_autocomplete_v2_response.c
     model/department_get_autocomplete_v2_response_m_payload.c
@@ -591,16 +554,12 @@ set(SRCS
     model/deposit_get_communicationrecipients_v1_response_m_payload.c
     model/deposit_get_communicationsenders_v1_response.c
     model/deposit_get_communicationsenders_v1_response_m_payload.c
-    model/deposit_get_documenttypechecklist_v1_response.c
-    model/deposit_get_documenttypechecklist_v1_response_m_payload.c
     model/deposit_get_list_v1_response.c
     model/deposit_get_list_v1_response_m_payload.c
     model/deposit_import_into_edm_v1_request.c
     model/deposit_import_into_edm_v1_response.c
     model/deposit_import_into_edm_v1_response_m_payload.c
     model/deposit_list_element.c
-    model/deposit_sync_documenttypechecklist_v1_response.c
-    model/deposit_sync_documenttypechecklist_v1_response_m_payload.c
     model/deposittransitcheque_batch_download_v1_request.c
     model/deposittransitcheque_get_attachments_v1_response.c
     model/deposittransitcheque_get_attachments_v1_response_m_payload.c
@@ -612,16 +571,12 @@ set(SRCS
     model/deposittransitcheque_get_communicationrecipients_v1_response_m_payload.c
     model/deposittransitcheque_get_communicationsenders_v1_response.c
     model/deposittransitcheque_get_communicationsenders_v1_response_m_payload.c
-    model/deposittransitcheque_get_documenttypechecklist_v1_response.c
-    model/deposittransitcheque_get_documenttypechecklist_v1_response_m_payload.c
     model/deposittransitcheque_get_list_v1_response.c
     model/deposittransitcheque_get_list_v1_response_m_payload.c
     model/deposittransitcheque_import_into_edm_v1_request.c
     model/deposittransitcheque_import_into_edm_v1_response.c
     model/deposittransitcheque_import_into_edm_v1_response_m_payload.c
     model/deposittransitcheque_list_element.c
-    model/deposittransitcheque_sync_documenttypechecklist_v1_response.c
-    model/deposittransitcheque_sync_documenttypechecklist_v1_response_m_payload.c
     model/disclosure_batch_download_v1_request.c
     model/disclosure_get_attachments_v1_response.c
     model/disclosure_get_attachments_v1_response_m_payload.c
@@ -633,16 +588,12 @@ set(SRCS
     model/disclosure_get_communicationrecipients_v1_response_m_payload.c
     model/disclosure_get_communicationsenders_v1_response.c
     model/disclosure_get_communicationsenders_v1_response_m_payload.c
-    model/disclosure_get_documenttypechecklist_v1_response.c
-    model/disclosure_get_documenttypechecklist_v1_response_m_payload.c
     model/disclosure_get_list_v1_response.c
     model/disclosure_get_list_v1_response_m_payload.c
     model/disclosure_import_into_edm_v1_request.c
     model/disclosure_import_into_edm_v1_response.c
     model/disclosure_import_into_edm_v1_response_m_payload.c
     model/disclosure_list_element.c
-    model/disclosure_sync_documenttypechecklist_v1_response.c
-    model/disclosure_sync_documenttypechecklist_v1_response_m_payload.c
     model/discussion_chat_v1_200_response.c
     model/discussion_chat_v1_request.c
     model/discussion_create_object_v1_request.c
@@ -651,9 +602,6 @@ set(SRCS
     model/discussion_delete_object_v1_response.c
     model/discussion_get_object_v2_response.c
     model/discussion_get_object_v2_response_m_payload.c
-    model/discussion_improve_message_v1_request.c
-    model/discussion_improve_message_v1_response.c
-    model/discussion_improve_message_v1_response_m_payload.c
     model/discussion_patch_object_v1_request.c
     model/discussion_patch_object_v1_response.c
     model/discussion_request.c
@@ -730,16 +678,12 @@ set(SRCS
     model/electronicfundstransfer_get_communicationrecipients_v1_response_m_payload.c
     model/electronicfundstransfer_get_communicationsenders_v1_response.c
     model/electronicfundstransfer_get_communicationsenders_v1_response_m_payload.c
-    model/electronicfundstransfer_get_documenttypechecklist_v1_response.c
-    model/electronicfundstransfer_get_documenttypechecklist_v1_response_m_payload.c
     model/electronicfundstransfer_get_list_v1_response.c
     model/electronicfundstransfer_get_list_v1_response_m_payload.c
     model/electronicfundstransfer_import_into_edm_v1_request.c
     model/electronicfundstransfer_import_into_edm_v1_response.c
     model/electronicfundstransfer_import_into_edm_v1_response_m_payload.c
     model/electronicfundstransfer_list_element.c
-    model/electronicfundstransfer_sync_documenttypechecklist_v1_response.c
-    model/electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload.c
     model/electronicfundstransfertransaction_get_list_v1_response.c
     model/electronicfundstransfertransaction_get_list_v1_response_m_payload.c
     model/electronicfundstransfertransaction_list_element.c
@@ -761,16 +705,12 @@ set(SRCS
     model/employee_get_communicationrecipients_v1_response_m_payload.c
     model/employee_get_communicationsenders_v1_response.c
     model/employee_get_communicationsenders_v1_response_m_payload.c
-    model/employee_get_documenttypechecklist_v1_response.c
-    model/employee_get_documenttypechecklist_v1_response_m_payload.c
     model/employee_get_list_v1_response.c
     model/employee_get_list_v1_response_m_payload.c
     model/employee_import_into_edm_v1_request.c
     model/employee_import_into_edm_v1_response.c
     model/employee_import_into_edm_v1_response_m_payload.c
     model/employee_list_element.c
-    model/employee_sync_documenttypechecklist_v1_response.c
-    model/employee_sync_documenttypechecklist_v1_response_m_payload.c
     model/enum_fontunderline.c
     model/enum_fontweight.c
     model/enum_horizontalalignment.c
@@ -788,13 +728,9 @@ set(SRCS
     model/externalbroker_get_communicationrecipients_v1_response_m_payload.c
     model/externalbroker_get_communicationsenders_v1_response.c
     model/externalbroker_get_communicationsenders_v1_response_m_payload.c
-    model/externalbroker_get_documenttypechecklist_v1_response.c
-    model/externalbroker_get_documenttypechecklist_v1_response_m_payload.c
     model/externalbroker_import_into_edm_v1_request.c
     model/externalbroker_import_into_edm_v1_response.c
     model/externalbroker_import_into_edm_v1_response_m_payload.c
-    model/externalbroker_sync_documenttypechecklist_v1_response.c
-    model/externalbroker_sync_documenttypechecklist_v1_response_m_payload.c
     model/ezdoctemplatedocument_autocomplete_element_response.c
     model/ezdoctemplatedocument_create_object_v1_request.c
     model/ezdoctemplatedocument_create_object_v1_response.c
@@ -1145,8 +1081,6 @@ set(SRCS
     model/ezsignfolder_get_communicationrecipients_v1_response_m_payload.c
     model/ezsignfolder_get_communicationsenders_v1_response.c
     model/ezsignfolder_get_communicationsenders_v1_response_m_payload.c
-    model/ezsignfolder_get_documenttypechecklist_v1_response.c
-    model/ezsignfolder_get_documenttypechecklist_v1_response_m_payload.c
     model/ezsignfolder_get_ezsignannotations_v1_response.c
     model/ezsignfolder_get_ezsignannotations_v1_response_m_payload.c
     model/ezsignfolder_get_ezsigndocuments_v1_response.c
@@ -1200,8 +1134,6 @@ set(SRCS
     model/ezsignfolder_send_v1_response.c
     model/ezsignfolder_send_v3_request.c
     model/ezsignfolder_send_v3_response.c
-    model/ezsignfolder_sync_documenttypechecklist_v1_response.c
-    model/ezsignfolder_sync_documenttypechecklist_v1_response_m_payload.c
     model/ezsignfolder_unsend_v1_response.c
     model/ezsignfoldersignerassociation_create_embedded_url_v1_request.c
     model/ezsignfoldersignerassociation_create_embedded_url_v1_response.c
@@ -1886,13 +1818,9 @@ set(SRCS
     model/folder_get_communicationrecipients_v1_response_m_payload.c
     model/folder_get_communicationsenders_v1_response.c
     model/folder_get_communicationsenders_v1_response_m_payload.c
-    model/folder_get_documenttypechecklist_v1_response.c
-    model/folder_get_documenttypechecklist_v1_response_m_payload.c
     model/folder_import_into_edm_v1_request.c
     model/folder_import_into_edm_v1_response.c
     model/folder_import_into_edm_v1_response_m_payload.c
-    model/folder_sync_documenttypechecklist_v1_response.c
-    model/folder_sync_documenttypechecklist_v1_response_m_payload.c
     model/font_autocomplete_element_response.c
     model/font_get_autocomplete_v2_response.c
     model/font_get_autocomplete_v2_response_m_payload.c
@@ -1931,8 +1859,6 @@ set(SRCS
     model/inscription_get_communicationrecipients_v1_response_m_payload.c
     model/inscription_get_communicationsenders_v1_response.c
     model/inscription_get_communicationsenders_v1_response_m_payload.c
-    model/inscription_get_documenttypechecklist_v1_response.c
-    model/inscription_get_documenttypechecklist_v1_response_m_payload.c
     model/inscription_get_inscriptionnotauthenticateds_v1_response.c
     model/inscription_get_inscriptionnotauthenticateds_v1_response_m_payload.c
     model/inscription_get_list_v1_response.c
@@ -1948,8 +1874,6 @@ set(SRCS
     model/inscription_prepare_files_transfer_v1_response_m_payload.c
     model/inscription_response.c
     model/inscription_response_compound.c
-    model/inscription_sync_documenttypechecklist_v1_response.c
-    model/inscription_sync_documenttypechecklist_v1_response_m_payload.c
     model/inscription_synchronization_documenttype_v1_response.c
     model/inscriptionchecklist_autocomplete_element_response.c
     model/inscriptionchecklist_get_autocomplete_v3_response.c
@@ -1967,8 +1891,6 @@ set(SRCS
     model/inscriptionnotauthenticated_get_communicationrecipients_v1_response_m_payload.c
     model/inscriptionnotauthenticated_get_communicationsenders_v1_response.c
     model/inscriptionnotauthenticated_get_communicationsenders_v1_response_m_payload.c
-    model/inscriptionnotauthenticated_get_documenttypechecklist_v1_response.c
-    model/inscriptionnotauthenticated_get_documenttypechecklist_v1_response_m_payload.c
     model/inscriptionnotauthenticated_get_inscriptionnotauthenticatedconditions_v1_response.c
     model/inscriptionnotauthenticated_get_inscriptionnotauthenticatedconditions_v1_response_m_payload.c
     model/inscriptionnotauthenticated_get_list_v1_response.c
@@ -1981,8 +1903,6 @@ set(SRCS
     model/inscriptionnotauthenticated_list_element.c
     model/inscriptionnotauthenticated_response.c
     model/inscriptionnotauthenticated_response_compound.c
-    model/inscriptionnotauthenticated_sync_documenttypechecklist_v1_response.c
-    model/inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload.c
     model/inscriptionnotauthenticatedcondition_response.c
     model/inscriptionnotauthenticatedcondition_response_compound.c
     model/inscriptiontemp_batch_download_v1_request.c
@@ -1996,16 +1916,12 @@ set(SRCS
     model/inscriptiontemp_get_communicationrecipients_v1_response_m_payload.c
     model/inscriptiontemp_get_communicationsenders_v1_response.c
     model/inscriptiontemp_get_communicationsenders_v1_response_m_payload.c
-    model/inscriptiontemp_get_documenttypechecklist_v1_response.c
-    model/inscriptiontemp_get_documenttypechecklist_v1_response_m_payload.c
     model/inscriptiontemp_get_list_v1_response.c
     model/inscriptiontemp_get_list_v1_response_m_payload.c
     model/inscriptiontemp_import_into_edm_v1_request.c
     model/inscriptiontemp_import_into_edm_v1_response.c
     model/inscriptiontemp_import_into_edm_v1_response_m_payload.c
     model/inscriptiontemp_list_element.c
-    model/inscriptiontemp_sync_documenttypechecklist_v1_response.c
-    model/inscriptiontemp_sync_documenttypechecklist_v1_response_m_payload.c
     model/inscriptiontype_autocomplete_element_response.c
     model/inscriptiontype_get_autocomplete_v2_response.c
     model/inscriptiontype_get_autocomplete_v2_response_m_payload.c
@@ -2020,16 +1936,12 @@ set(SRCS
     model/invoice_get_communicationrecipients_v1_response_m_payload.c
     model/invoice_get_communicationsenders_v1_response.c
     model/invoice_get_communicationsenders_v1_response_m_payload.c
-    model/invoice_get_documenttypechecklist_v1_response.c
-    model/invoice_get_documenttypechecklist_v1_response_m_payload.c
     model/invoice_get_list_v1_response.c
     model/invoice_get_list_v1_response_m_payload.c
     model/invoice_import_into_edm_v1_request.c
     model/invoice_import_into_edm_v1_response.c
     model/invoice_import_into_edm_v1_response_m_payload.c
     model/invoice_list_element.c
-    model/invoice_sync_documenttypechecklist_v1_response.c
-    model/invoice_sync_documenttypechecklist_v1_response_m_payload.c
     model/language_autocomplete_element_response.c
     model/language_get_autocomplete_v2_response.c
     model/language_get_autocomplete_v2_response_m_payload.c
@@ -2044,16 +1956,12 @@ set(SRCS
     model/lead_get_communicationrecipients_v1_response_m_payload.c
     model/lead_get_communicationsenders_v1_response.c
     model/lead_get_communicationsenders_v1_response_m_payload.c
-    model/lead_get_documenttypechecklist_v1_response.c
-    model/lead_get_documenttypechecklist_v1_response_m_payload.c
     model/lead_get_list_v1_response.c
     model/lead_get_list_v1_response_m_payload.c
     model/lead_import_into_edm_v1_request.c
     model/lead_import_into_edm_v1_response.c
     model/lead_import_into_edm_v1_response_m_payload.c
     model/lead_list_element.c
-    model/lead_sync_documenttypechecklist_v1_response.c
-    model/lead_sync_documenttypechecklist_v1_response_m_payload.c
     model/leadsource_autocomplete_element_response.c
     model/leadsource_get_autocomplete_v2_response.c
     model/leadsource_get_autocomplete_v2_response_m_payload.c
@@ -2109,16 +2017,12 @@ set(SRCS
     model/notary_get_communicationrecipients_v1_response_m_payload.c
     model/notary_get_communicationsenders_v1_response.c
     model/notary_get_communicationsenders_v1_response_m_payload.c
-    model/notary_get_documenttypechecklist_v1_response.c
-    model/notary_get_documenttypechecklist_v1_response_m_payload.c
     model/notary_get_list_v1_response.c
     model/notary_get_list_v1_response_m_payload.c
     model/notary_import_into_edm_v1_request.c
     model/notary_import_into_edm_v1_response.c
     model/notary_import_into_edm_v1_response_m_payload.c
     model/notary_list_element.c
-    model/notary_sync_documenttypechecklist_v1_response.c
-    model/notary_sync_documenttypechecklist_v1_response_m_payload.c
     model/notificationsection_get_notificationtests_v1_response.c
     model/notificationsection_get_notificationtests_v1_response_m_payload.c
     model/notificationsubsection_response.c
@@ -2136,16 +2040,12 @@ set(SRCS
     model/officetaxreport_get_communicationrecipients_v1_response_m_payload.c
     model/officetaxreport_get_communicationsenders_v1_response.c
     model/officetaxreport_get_communicationsenders_v1_response_m_payload.c
-    model/officetaxreport_get_documenttypechecklist_v1_response.c
-    model/officetaxreport_get_documenttypechecklist_v1_response_m_payload.c
     model/officetaxreport_get_list_v1_response.c
     model/officetaxreport_get_list_v1_response_m_payload.c
     model/officetaxreport_import_into_edm_v1_request.c
     model/officetaxreport_import_into_edm_v1_response.c
     model/officetaxreport_import_into_edm_v1_response_m_payload.c
     model/officetaxreport_list_element.c
-    model/officetaxreport_sync_documenttypechecklist_v1_response.c
-    model/officetaxreport_sync_documenttypechecklist_v1_response_m_payload.c
     model/otherincome_batch_download_v1_request.c
     model/otherincome_get_attachments_v1_response.c
     model/otherincome_get_attachments_v1_response_m_payload.c
@@ -2157,16 +2057,12 @@ set(SRCS
     model/otherincome_get_communicationrecipients_v1_response_m_payload.c
     model/otherincome_get_communicationsenders_v1_response.c
     model/otherincome_get_communicationsenders_v1_response_m_payload.c
-    model/otherincome_get_documenttypechecklist_v1_response.c
-    model/otherincome_get_documenttypechecklist_v1_response_m_payload.c
     model/otherincome_get_list_v1_response.c
     model/otherincome_get_list_v1_response_m_payload.c
     model/otherincome_import_into_edm_v1_request.c
     model/otherincome_import_into_edm_v1_response.c
     model/otherincome_import_into_edm_v1_response_m_payload.c
     model/otherincome_list_element.c
-    model/otherincome_sync_documenttypechecklist_v1_response.c
-    model/otherincome_sync_documenttypechecklist_v1_response_m_payload.c
     model/otherincometype_autocomplete_element_response.c
     model/otherincometype_get_autocomplete_v2_response.c
     model/otherincometype_get_autocomplete_v2_response_m_payload.c
@@ -2201,13 +2097,9 @@ set(SRCS
     model/paymentpreparation_get_communicationrecipients_v1_response_m_payload.c
     model/paymentpreparation_get_communicationsenders_v1_response.c
     model/paymentpreparation_get_communicationsenders_v1_response_m_payload.c
-    model/paymentpreparation_get_documenttypechecklist_v1_response.c
-    model/paymentpreparation_get_documenttypechecklist_v1_response_m_payload.c
     model/paymentpreparation_import_into_edm_v1_request.c
     model/paymentpreparation_import_into_edm_v1_response.c
     model/paymentpreparation_import_into_edm_v1_response_m_payload.c
-    model/paymentpreparation_sync_documenttypechecklist_v1_response.c
-    model/paymentpreparation_sync_documenttypechecklist_v1_response_m_payload.c
     model/paymentterm_autocomplete_element_response.c
     model/paymentterm_create_object_v1_request.c
     model/paymentterm_create_object_v1_response.c
@@ -2266,16 +2158,12 @@ set(SRCS
     model/purchase_get_communicationrecipients_v1_response_m_payload.c
     model/purchase_get_communicationsenders_v1_response.c
     model/purchase_get_communicationsenders_v1_response_m_payload.c
-    model/purchase_get_documenttypechecklist_v1_response.c
-    model/purchase_get_documenttypechecklist_v1_response_m_payload.c
     model/purchase_get_list_v1_response.c
     model/purchase_get_list_v1_response_m_payload.c
     model/purchase_import_into_edm_v1_request.c
     model/purchase_import_into_edm_v1_response.c
     model/purchase_import_into_edm_v1_response_m_payload.c
     model/purchase_list_element.c
-    model/purchase_sync_documenttypechecklist_v1_response.c
-    model/purchase_sync_documenttypechecklist_v1_response_m_payload.c
     model/realestateassociation_autocomplete_element_response.c
     model/realestateassociation_get_autocomplete_v2_response.c
     model/realestateassociation_get_autocomplete_v2_response_m_payload.c
@@ -2293,13 +2181,9 @@ set(SRCS
     model/reconciliation_get_communicationrecipients_v1_response_m_payload.c
     model/reconciliation_get_communicationsenders_v1_response.c
     model/reconciliation_get_communicationsenders_v1_response_m_payload.c
-    model/reconciliation_get_documenttypechecklist_v1_response.c
-    model/reconciliation_get_documenttypechecklist_v1_response_m_payload.c
     model/reconciliation_import_into_edm_v1_request.c
     model/reconciliation_import_into_edm_v1_response.c
     model/reconciliation_import_into_edm_v1_response_m_payload.c
-    model/reconciliation_sync_documenttypechecklist_v1_response.c
-    model/reconciliation_sync_documenttypechecklist_v1_response_m_payload.c
     model/rejectedoffertopurchase_batch_download_v1_request.c
     model/rejectedoffertopurchase_get_attachments_v1_response.c
     model/rejectedoffertopurchase_get_attachments_v1_response_m_payload.c
@@ -2311,16 +2195,12 @@ set(SRCS
     model/rejectedoffertopurchase_get_communicationrecipients_v1_response_m_payload.c
     model/rejectedoffertopurchase_get_communicationsenders_v1_response.c
     model/rejectedoffertopurchase_get_communicationsenders_v1_response_m_payload.c
-    model/rejectedoffertopurchase_get_documenttypechecklist_v1_response.c
-    model/rejectedoffertopurchase_get_documenttypechecklist_v1_response_m_payload.c
     model/rejectedoffertopurchase_get_list_v1_response.c
     model/rejectedoffertopurchase_get_list_v1_response_m_payload.c
     model/rejectedoffertopurchase_import_into_edm_v1_request.c
     model/rejectedoffertopurchase_import_into_edm_v1_response.c
     model/rejectedoffertopurchase_import_into_edm_v1_response_m_payload.c
     model/rejectedoffertopurchase_list_element.c
-    model/rejectedoffertopurchase_sync_documenttypechecklist_v1_response.c
-    model/rejectedoffertopurchase_sync_documenttypechecklist_v1_response_m_payload.c
     model/salary_batch_download_v1_request.c
     model/salary_get_attachments_v1_response.c
     model/salary_get_attachments_v1_response_m_payload.c
@@ -2332,16 +2212,12 @@ set(SRCS
     model/salary_get_communicationrecipients_v1_response_m_payload.c
     model/salary_get_communicationsenders_v1_response.c
     model/salary_get_communicationsenders_v1_response_m_payload.c
-    model/salary_get_documenttypechecklist_v1_response.c
-    model/salary_get_documenttypechecklist_v1_response_m_payload.c
     model/salary_get_list_v1_response.c
     model/salary_get_list_v1_response_m_payload.c
     model/salary_import_into_edm_v1_request.c
     model/salary_import_into_edm_v1_response.c
     model/salary_import_into_edm_v1_response_m_payload.c
     model/salary_list_element.c
-    model/salary_sync_documenttypechecklist_v1_response.c
-    model/salary_sync_documenttypechecklist_v1_response_m_payload.c
     model/scim_authentication_scheme.c
     model/scim_email.c
     model/scim_group.c
@@ -2398,16 +2274,12 @@ set(SRCS
     model/supplier_get_communicationrecipients_v1_response_m_payload.c
     model/supplier_get_communicationsenders_v1_response.c
     model/supplier_get_communicationsenders_v1_response_m_payload.c
-    model/supplier_get_documenttypechecklist_v1_response.c
-    model/supplier_get_documenttypechecklist_v1_response_m_payload.c
     model/supplier_get_list_v1_response.c
     model/supplier_get_list_v1_response_m_payload.c
     model/supplier_import_into_edm_v1_request.c
     model/supplier_import_into_edm_v1_response.c
     model/supplier_import_into_edm_v1_response_m_payload.c
     model/supplier_list_element.c
-    model/supplier_sync_documenttypechecklist_v1_response.c
-    model/supplier_sync_documenttypechecklist_v1_response_m_payload.c
     model/supply_autocomplete_element_response.c
     model/supply_create_object_v1_request.c
     model/supply_create_object_v1_response.c
@@ -2455,13 +2327,9 @@ set(SRCS
     model/tranqcontract_get_communicationrecipients_v1_response_m_payload.c
     model/tranqcontract_get_communicationsenders_v1_response.c
     model/tranqcontract_get_communicationsenders_v1_response_m_payload.c
-    model/tranqcontract_get_documenttypechecklist_v1_response.c
-    model/tranqcontract_get_documenttypechecklist_v1_response_m_payload.c
     model/tranqcontract_import_into_edm_v1_request.c
     model/tranqcontract_import_into_edm_v1_response.c
     model/tranqcontract_import_into_edm_v1_response_m_payload.c
-    model/tranqcontract_sync_documenttypechecklist_v1_response.c
-    model/tranqcontract_sync_documenttypechecklist_v1_response_m_payload.c
     model/user_autocomplete_element_response.c
     model/user_create_ezsignuser_v1_request.c
     model/user_create_ezsignuser_v1_response.c
@@ -2723,7 +2591,6 @@ set(SRCS
     api/ObjectCreditcardtypeAPI.c
     api/ObjectCurrencyAPI.c
     api/ObjectCustomerAPI.c
-    api/ObjectCustomertemplateAPI.c
     api/ObjectDepartmentAPI.c
     api/ObjectDepositAPI.c
     api/ObjectDeposittransitchequeAPI.c
@@ -2887,16 +2754,12 @@ set(HDRS
     model/adjustment_get_communicationrecipients_v1_response_m_payload.h
     model/adjustment_get_communicationsenders_v1_response.h
     model/adjustment_get_communicationsenders_v1_response_m_payload.h
-    model/adjustment_get_documenttypechecklist_v1_response.h
-    model/adjustment_get_documenttypechecklist_v1_response_m_payload.h
     model/adjustment_get_list_v1_response.h
     model/adjustment_get_list_v1_response_m_payload.h
     model/adjustment_import_into_edm_v1_request.h
     model/adjustment_import_into_edm_v1_response.h
     model/adjustment_import_into_edm_v1_response_m_payload.h
     model/adjustment_list_element.h
-    model/adjustment_sync_documenttypechecklist_v1_response.h
-    model/adjustment_sync_documenttypechecklist_v1_response_m_payload.h
     model/adjustmentreminder_get_list_v1_response.h
     model/adjustmentreminder_get_list_v1_response_m_payload.h
     model/adjustmentreminder_list_element.h
@@ -2914,16 +2777,12 @@ set(HDRS
     model/agent_get_communicationrecipients_v1_response_m_payload.h
     model/agent_get_communicationsenders_v1_response.h
     model/agent_get_communicationsenders_v1_response_m_payload.h
-    model/agent_get_documenttypechecklist_v1_response.h
-    model/agent_get_documenttypechecklist_v1_response_m_payload.h
     model/agent_get_list_v1_response.h
     model/agent_get_list_v1_response_m_payload.h
     model/agent_import_into_edm_v1_request.h
     model/agent_import_into_edm_v1_response.h
     model/agent_import_into_edm_v1_response_m_payload.h
     model/agent_list_element.h
-    model/agent_sync_documenttypechecklist_v1_response.h
-    model/agent_sync_documenttypechecklist_v1_response_m_payload.h
     model/agenttype_autocomplete_element_response.h
     model/agenttype_get_autocomplete_v2_response.h
     model/agenttype_get_autocomplete_v2_response_m_payload.h
@@ -3017,16 +2876,12 @@ set(HDRS
     model/bankaccount_get_communicationrecipients_v1_response_m_payload.h
     model/bankaccount_get_communicationsenders_v1_response.h
     model/bankaccount_get_communicationsenders_v1_response_m_payload.h
-    model/bankaccount_get_documenttypechecklist_v1_response.h
-    model/bankaccount_get_documenttypechecklist_v1_response_m_payload.h
     model/bankaccount_get_list_v1_response.h
     model/bankaccount_get_list_v1_response_m_payload.h
     model/bankaccount_import_into_edm_v1_request.h
     model/bankaccount_import_into_edm_v1_response.h
     model/bankaccount_import_into_edm_v1_response_m_payload.h
     model/bankaccount_list_element.h
-    model/bankaccount_sync_documenttypechecklist_v1_response.h
-    model/bankaccount_sync_documenttypechecklist_v1_response_m_payload.h
     model/billingentityexternal_autocomplete_element_response.h
     model/billingentityexternal_generate_federation_token_v1_request.h
     model/billingentityexternal_generate_federation_token_v1_response.h
@@ -3085,16 +2940,12 @@ set(HDRS
     model/broker_get_communicationrecipients_v1_response_m_payload.h
     model/broker_get_communicationsenders_v1_response.h
     model/broker_get_communicationsenders_v1_response_m_payload.h
-    model/broker_get_documenttypechecklist_v1_response.h
-    model/broker_get_documenttypechecklist_v1_response_m_payload.h
     model/broker_get_list_v1_response.h
     model/broker_get_list_v1_response_m_payload.h
     model/broker_import_into_edm_v1_request.h
     model/broker_import_into_edm_v1_response.h
     model/broker_import_into_edm_v1_response_m_payload.h
     model/broker_list_element.h
-    model/broker_sync_documenttypechecklist_v1_response.h
-    model/broker_sync_documenttypechecklist_v1_response_m_payload.h
     model/brokertype_autocomplete_element_response.h
     model/brokertype_get_autocomplete_v2_response.h
     model/brokertype_get_autocomplete_v2_response_m_payload.h
@@ -3109,8 +2960,6 @@ set(HDRS
     model/buyercontract_get_communicationrecipients_v1_response_m_payload.h
     model/buyercontract_get_communicationsenders_v1_response.h
     model/buyercontract_get_communicationsenders_v1_response_m_payload.h
-    model/buyercontract_get_documenttypechecklist_v1_response.h
-    model/buyercontract_get_documenttypechecklist_v1_response_m_payload.h
     model/buyercontract_get_list_v1_response.h
     model/buyercontract_get_list_v1_response_m_payload.h
     model/buyercontract_import_into_edm_v1_request.h
@@ -3118,8 +2967,6 @@ set(HDRS
     model/buyercontract_import_into_edm_v1_response_m_payload.h
     model/buyercontract_list_element.h
     model/buyercontract_response.h
-    model/buyercontract_sync_documenttypechecklist_v1_response.h
-    model/buyercontract_sync_documenttypechecklist_v1_response_m_payload.h
     model/clonehistory_get_list_v1_response.h
     model/clonehistory_get_list_v1_response_m_payload.h
     model/clonehistory_list_element.h
@@ -3138,13 +2985,9 @@ set(HDRS
     model/commissionadvance_get_communicationrecipients_v1_response_m_payload.h
     model/commissionadvance_get_communicationsenders_v1_response.h
     model/commissionadvance_get_communicationsenders_v1_response_m_payload.h
-    model/commissionadvance_get_documenttypechecklist_v1_response.h
-    model/commissionadvance_get_documenttypechecklist_v1_response_m_payload.h
     model/commissionadvance_import_into_edm_v1_request.h
     model/commissionadvance_import_into_edm_v1_response.h
     model/commissionadvance_import_into_edm_v1_response_m_payload.h
-    model/commissionadvance_sync_documenttypechecklist_v1_response.h
-    model/commissionadvance_sync_documenttypechecklist_v1_response_m_payload.h
     model/common_audit.h
     model/common_auditdetail.h
     model/common_file.h
@@ -3178,15 +3021,11 @@ set(HDRS
     model/common_response_redirect_s_secretquestion_text_x.h
     model/common_response_warning.h
     model/common_webhook.h
-    model/communication_get_documenttypechecklist_v1_response.h
-    model/communication_get_documenttypechecklist_v1_response_m_payload.h
     model/communication_request.h
     model/communication_request_compound.h
     model/communication_send_v1_request.h
     model/communication_send_v1_response.h
     model/communication_send_v1_response_m_payload.h
-    model/communication_sync_documenttypechecklist_v1_response.h
-    model/communication_sync_documenttypechecklist_v1_response_m_payload.h
     model/communicationattachment_request.h
     model/communicationattachment_request_compound.h
     model/communicationexternalrecipient_request.h
@@ -3298,7 +3137,6 @@ set(HDRS
     model/custom_creditcardtransactionresponse_response.h
     model/custom_discussionconfiguration_response.h
     model/custom_dnsrecord_response.h
-    model/custom_documenttypechecklist_response.h
     model/custom_dropdown_element_request.h
     model/custom_dropdown_element_request_compound.h
     model/custom_dropdown_element_response.h
@@ -3372,8 +3210,6 @@ set(HDRS
     model/customer_get_communicationrecipients_v1_response_m_payload.h
     model/customer_get_communicationsenders_v1_response.h
     model/customer_get_communicationsenders_v1_response_m_payload.h
-    model/customer_get_documenttypechecklist_v1_response.h
-    model/customer_get_documenttypechecklist_v1_response_m_payload.h
     model/customer_get_object_v2_response.h
     model/customer_get_object_v2_response_m_payload.h
     model/customer_import_into_edm_v1_request.h
@@ -3381,12 +3217,6 @@ set(HDRS
     model/customer_import_into_edm_v1_response_m_payload.h
     model/customer_response.h
     model/customer_response_compound.h
-    model/customer_sync_documenttypechecklist_v1_response.h
-    model/customer_sync_documenttypechecklist_v1_response_m_payload.h
-    model/customertemplate_get_documenttypechecklist_v1_response.h
-    model/customertemplate_get_documenttypechecklist_v1_response_m_payload.h
-    model/customertemplate_sync_documenttypechecklist_v1_response.h
-    model/customertemplate_sync_documenttypechecklist_v1_response_m_payload.h
     model/department_autocomplete_element_response.h
     model/department_get_autocomplete_v2_response.h
     model/department_get_autocomplete_v2_response_m_payload.h
@@ -3401,16 +3231,12 @@ set(HDRS
     model/deposit_get_communicationrecipients_v1_response_m_payload.h
     model/deposit_get_communicationsenders_v1_response.h
     model/deposit_get_communicationsenders_v1_response_m_payload.h
-    model/deposit_get_documenttypechecklist_v1_response.h
-    model/deposit_get_documenttypechecklist_v1_response_m_payload.h
     model/deposit_get_list_v1_response.h
     model/deposit_get_list_v1_response_m_payload.h
     model/deposit_import_into_edm_v1_request.h
     model/deposit_import_into_edm_v1_response.h
     model/deposit_import_into_edm_v1_response_m_payload.h
     model/deposit_list_element.h
-    model/deposit_sync_documenttypechecklist_v1_response.h
-    model/deposit_sync_documenttypechecklist_v1_response_m_payload.h
     model/deposittransitcheque_batch_download_v1_request.h
     model/deposittransitcheque_get_attachments_v1_response.h
     model/deposittransitcheque_get_attachments_v1_response_m_payload.h
@@ -3422,16 +3248,12 @@ set(HDRS
     model/deposittransitcheque_get_communicationrecipients_v1_response_m_payload.h
     model/deposittransitcheque_get_communicationsenders_v1_response.h
     model/deposittransitcheque_get_communicationsenders_v1_response_m_payload.h
-    model/deposittransitcheque_get_documenttypechecklist_v1_response.h
-    model/deposittransitcheque_get_documenttypechecklist_v1_response_m_payload.h
     model/deposittransitcheque_get_list_v1_response.h
     model/deposittransitcheque_get_list_v1_response_m_payload.h
     model/deposittransitcheque_import_into_edm_v1_request.h
     model/deposittransitcheque_import_into_edm_v1_response.h
     model/deposittransitcheque_import_into_edm_v1_response_m_payload.h
     model/deposittransitcheque_list_element.h
-    model/deposittransitcheque_sync_documenttypechecklist_v1_response.h
-    model/deposittransitcheque_sync_documenttypechecklist_v1_response_m_payload.h
     model/disclosure_batch_download_v1_request.h
     model/disclosure_get_attachments_v1_response.h
     model/disclosure_get_attachments_v1_response_m_payload.h
@@ -3443,16 +3265,12 @@ set(HDRS
     model/disclosure_get_communicationrecipients_v1_response_m_payload.h
     model/disclosure_get_communicationsenders_v1_response.h
     model/disclosure_get_communicationsenders_v1_response_m_payload.h
-    model/disclosure_get_documenttypechecklist_v1_response.h
-    model/disclosure_get_documenttypechecklist_v1_response_m_payload.h
     model/disclosure_get_list_v1_response.h
     model/disclosure_get_list_v1_response_m_payload.h
     model/disclosure_import_into_edm_v1_request.h
     model/disclosure_import_into_edm_v1_response.h
     model/disclosure_import_into_edm_v1_response_m_payload.h
     model/disclosure_list_element.h
-    model/disclosure_sync_documenttypechecklist_v1_response.h
-    model/disclosure_sync_documenttypechecklist_v1_response_m_payload.h
     model/discussion_chat_v1_200_response.h
     model/discussion_chat_v1_request.h
     model/discussion_create_object_v1_request.h
@@ -3461,9 +3279,6 @@ set(HDRS
     model/discussion_delete_object_v1_response.h
     model/discussion_get_object_v2_response.h
     model/discussion_get_object_v2_response_m_payload.h
-    model/discussion_improve_message_v1_request.h
-    model/discussion_improve_message_v1_response.h
-    model/discussion_improve_message_v1_response_m_payload.h
     model/discussion_patch_object_v1_request.h
     model/discussion_patch_object_v1_response.h
     model/discussion_request.h
@@ -3540,16 +3355,12 @@ set(HDRS
     model/electronicfundstransfer_get_communicationrecipients_v1_response_m_payload.h
     model/electronicfundstransfer_get_communicationsenders_v1_response.h
     model/electronicfundstransfer_get_communicationsenders_v1_response_m_payload.h
-    model/electronicfundstransfer_get_documenttypechecklist_v1_response.h
-    model/electronicfundstransfer_get_documenttypechecklist_v1_response_m_payload.h
     model/electronicfundstransfer_get_list_v1_response.h
     model/electronicfundstransfer_get_list_v1_response_m_payload.h
     model/electronicfundstransfer_import_into_edm_v1_request.h
     model/electronicfundstransfer_import_into_edm_v1_response.h
     model/electronicfundstransfer_import_into_edm_v1_response_m_payload.h
     model/electronicfundstransfer_list_element.h
-    model/electronicfundstransfer_sync_documenttypechecklist_v1_response.h
-    model/electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload.h
     model/electronicfundstransfertransaction_get_list_v1_response.h
     model/electronicfundstransfertransaction_get_list_v1_response_m_payload.h
     model/electronicfundstransfertransaction_list_element.h
@@ -3571,16 +3382,12 @@ set(HDRS
     model/employee_get_communicationrecipients_v1_response_m_payload.h
     model/employee_get_communicationsenders_v1_response.h
     model/employee_get_communicationsenders_v1_response_m_payload.h
-    model/employee_get_documenttypechecklist_v1_response.h
-    model/employee_get_documenttypechecklist_v1_response_m_payload.h
     model/employee_get_list_v1_response.h
     model/employee_get_list_v1_response_m_payload.h
     model/employee_import_into_edm_v1_request.h
     model/employee_import_into_edm_v1_response.h
     model/employee_import_into_edm_v1_response_m_payload.h
     model/employee_list_element.h
-    model/employee_sync_documenttypechecklist_v1_response.h
-    model/employee_sync_documenttypechecklist_v1_response_m_payload.h
     model/enum_fontunderline.h
     model/enum_fontweight.h
     model/enum_horizontalalignment.h
@@ -3598,13 +3405,9 @@ set(HDRS
     model/externalbroker_get_communicationrecipients_v1_response_m_payload.h
     model/externalbroker_get_communicationsenders_v1_response.h
     model/externalbroker_get_communicationsenders_v1_response_m_payload.h
-    model/externalbroker_get_documenttypechecklist_v1_response.h
-    model/externalbroker_get_documenttypechecklist_v1_response_m_payload.h
     model/externalbroker_import_into_edm_v1_request.h
     model/externalbroker_import_into_edm_v1_response.h
     model/externalbroker_import_into_edm_v1_response_m_payload.h
-    model/externalbroker_sync_documenttypechecklist_v1_response.h
-    model/externalbroker_sync_documenttypechecklist_v1_response_m_payload.h
     model/ezdoctemplatedocument_autocomplete_element_response.h
     model/ezdoctemplatedocument_create_object_v1_request.h
     model/ezdoctemplatedocument_create_object_v1_response.h
@@ -3955,8 +3758,6 @@ set(HDRS
     model/ezsignfolder_get_communicationrecipients_v1_response_m_payload.h
     model/ezsignfolder_get_communicationsenders_v1_response.h
     model/ezsignfolder_get_communicationsenders_v1_response_m_payload.h
-    model/ezsignfolder_get_documenttypechecklist_v1_response.h
-    model/ezsignfolder_get_documenttypechecklist_v1_response_m_payload.h
     model/ezsignfolder_get_ezsignannotations_v1_response.h
     model/ezsignfolder_get_ezsignannotations_v1_response_m_payload.h
     model/ezsignfolder_get_ezsigndocuments_v1_response.h
@@ -4010,8 +3811,6 @@ set(HDRS
     model/ezsignfolder_send_v1_response.h
     model/ezsignfolder_send_v3_request.h
     model/ezsignfolder_send_v3_response.h
-    model/ezsignfolder_sync_documenttypechecklist_v1_response.h
-    model/ezsignfolder_sync_documenttypechecklist_v1_response_m_payload.h
     model/ezsignfolder_unsend_v1_response.h
     model/ezsignfoldersignerassociation_create_embedded_url_v1_request.h
     model/ezsignfoldersignerassociation_create_embedded_url_v1_response.h
@@ -4696,13 +4495,9 @@ set(HDRS
     model/folder_get_communicationrecipients_v1_response_m_payload.h
     model/folder_get_communicationsenders_v1_response.h
     model/folder_get_communicationsenders_v1_response_m_payload.h
-    model/folder_get_documenttypechecklist_v1_response.h
-    model/folder_get_documenttypechecklist_v1_response_m_payload.h
     model/folder_import_into_edm_v1_request.h
     model/folder_import_into_edm_v1_response.h
     model/folder_import_into_edm_v1_response_m_payload.h
-    model/folder_sync_documenttypechecklist_v1_response.h
-    model/folder_sync_documenttypechecklist_v1_response_m_payload.h
     model/font_autocomplete_element_response.h
     model/font_get_autocomplete_v2_response.h
     model/font_get_autocomplete_v2_response_m_payload.h
@@ -4741,8 +4536,6 @@ set(HDRS
     model/inscription_get_communicationrecipients_v1_response_m_payload.h
     model/inscription_get_communicationsenders_v1_response.h
     model/inscription_get_communicationsenders_v1_response_m_payload.h
-    model/inscription_get_documenttypechecklist_v1_response.h
-    model/inscription_get_documenttypechecklist_v1_response_m_payload.h
     model/inscription_get_inscriptionnotauthenticateds_v1_response.h
     model/inscription_get_inscriptionnotauthenticateds_v1_response_m_payload.h
     model/inscription_get_list_v1_response.h
@@ -4758,8 +4551,6 @@ set(HDRS
     model/inscription_prepare_files_transfer_v1_response_m_payload.h
     model/inscription_response.h
     model/inscription_response_compound.h
-    model/inscription_sync_documenttypechecklist_v1_response.h
-    model/inscription_sync_documenttypechecklist_v1_response_m_payload.h
     model/inscription_synchronization_documenttype_v1_response.h
     model/inscriptionchecklist_autocomplete_element_response.h
     model/inscriptionchecklist_get_autocomplete_v3_response.h
@@ -4777,8 +4568,6 @@ set(HDRS
     model/inscriptionnotauthenticated_get_communicationrecipients_v1_response_m_payload.h
     model/inscriptionnotauthenticated_get_communicationsenders_v1_response.h
     model/inscriptionnotauthenticated_get_communicationsenders_v1_response_m_payload.h
-    model/inscriptionnotauthenticated_get_documenttypechecklist_v1_response.h
-    model/inscriptionnotauthenticated_get_documenttypechecklist_v1_response_m_payload.h
     model/inscriptionnotauthenticated_get_inscriptionnotauthenticatedconditions_v1_response.h
     model/inscriptionnotauthenticated_get_inscriptionnotauthenticatedconditions_v1_response_m_payload.h
     model/inscriptionnotauthenticated_get_list_v1_response.h
@@ -4791,8 +4580,6 @@ set(HDRS
     model/inscriptionnotauthenticated_list_element.h
     model/inscriptionnotauthenticated_response.h
     model/inscriptionnotauthenticated_response_compound.h
-    model/inscriptionnotauthenticated_sync_documenttypechecklist_v1_response.h
-    model/inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload.h
     model/inscriptionnotauthenticatedcondition_response.h
     model/inscriptionnotauthenticatedcondition_response_compound.h
     model/inscriptiontemp_batch_download_v1_request.h
@@ -4806,16 +4593,12 @@ set(HDRS
     model/inscriptiontemp_get_communicationrecipients_v1_response_m_payload.h
     model/inscriptiontemp_get_communicationsenders_v1_response.h
     model/inscriptiontemp_get_communicationsenders_v1_response_m_payload.h
-    model/inscriptiontemp_get_documenttypechecklist_v1_response.h
-    model/inscriptiontemp_get_documenttypechecklist_v1_response_m_payload.h
     model/inscriptiontemp_get_list_v1_response.h
     model/inscriptiontemp_get_list_v1_response_m_payload.h
     model/inscriptiontemp_import_into_edm_v1_request.h
     model/inscriptiontemp_import_into_edm_v1_response.h
     model/inscriptiontemp_import_into_edm_v1_response_m_payload.h
     model/inscriptiontemp_list_element.h
-    model/inscriptiontemp_sync_documenttypechecklist_v1_response.h
-    model/inscriptiontemp_sync_documenttypechecklist_v1_response_m_payload.h
     model/inscriptiontype_autocomplete_element_response.h
     model/inscriptiontype_get_autocomplete_v2_response.h
     model/inscriptiontype_get_autocomplete_v2_response_m_payload.h
@@ -4830,16 +4613,12 @@ set(HDRS
     model/invoice_get_communicationrecipients_v1_response_m_payload.h
     model/invoice_get_communicationsenders_v1_response.h
     model/invoice_get_communicationsenders_v1_response_m_payload.h
-    model/invoice_get_documenttypechecklist_v1_response.h
-    model/invoice_get_documenttypechecklist_v1_response_m_payload.h
     model/invoice_get_list_v1_response.h
     model/invoice_get_list_v1_response_m_payload.h
     model/invoice_import_into_edm_v1_request.h
     model/invoice_import_into_edm_v1_response.h
     model/invoice_import_into_edm_v1_response_m_payload.h
     model/invoice_list_element.h
-    model/invoice_sync_documenttypechecklist_v1_response.h
-    model/invoice_sync_documenttypechecklist_v1_response_m_payload.h
     model/language_autocomplete_element_response.h
     model/language_get_autocomplete_v2_response.h
     model/language_get_autocomplete_v2_response_m_payload.h
@@ -4854,16 +4633,12 @@ set(HDRS
     model/lead_get_communicationrecipients_v1_response_m_payload.h
     model/lead_get_communicationsenders_v1_response.h
     model/lead_get_communicationsenders_v1_response_m_payload.h
-    model/lead_get_documenttypechecklist_v1_response.h
-    model/lead_get_documenttypechecklist_v1_response_m_payload.h
     model/lead_get_list_v1_response.h
     model/lead_get_list_v1_response_m_payload.h
     model/lead_import_into_edm_v1_request.h
     model/lead_import_into_edm_v1_response.h
     model/lead_import_into_edm_v1_response_m_payload.h
     model/lead_list_element.h
-    model/lead_sync_documenttypechecklist_v1_response.h
-    model/lead_sync_documenttypechecklist_v1_response_m_payload.h
     model/leadsource_autocomplete_element_response.h
     model/leadsource_get_autocomplete_v2_response.h
     model/leadsource_get_autocomplete_v2_response_m_payload.h
@@ -4919,16 +4694,12 @@ set(HDRS
     model/notary_get_communicationrecipients_v1_response_m_payload.h
     model/notary_get_communicationsenders_v1_response.h
     model/notary_get_communicationsenders_v1_response_m_payload.h
-    model/notary_get_documenttypechecklist_v1_response.h
-    model/notary_get_documenttypechecklist_v1_response_m_payload.h
     model/notary_get_list_v1_response.h
     model/notary_get_list_v1_response_m_payload.h
     model/notary_import_into_edm_v1_request.h
     model/notary_import_into_edm_v1_response.h
     model/notary_import_into_edm_v1_response_m_payload.h
     model/notary_list_element.h
-    model/notary_sync_documenttypechecklist_v1_response.h
-    model/notary_sync_documenttypechecklist_v1_response_m_payload.h
     model/notificationsection_get_notificationtests_v1_response.h
     model/notificationsection_get_notificationtests_v1_response_m_payload.h
     model/notificationsubsection_response.h
@@ -4946,16 +4717,12 @@ set(HDRS
     model/officetaxreport_get_communicationrecipients_v1_response_m_payload.h
     model/officetaxreport_get_communicationsenders_v1_response.h
     model/officetaxreport_get_communicationsenders_v1_response_m_payload.h
-    model/officetaxreport_get_documenttypechecklist_v1_response.h
-    model/officetaxreport_get_documenttypechecklist_v1_response_m_payload.h
     model/officetaxreport_get_list_v1_response.h
     model/officetaxreport_get_list_v1_response_m_payload.h
     model/officetaxreport_import_into_edm_v1_request.h
     model/officetaxreport_import_into_edm_v1_response.h
     model/officetaxreport_import_into_edm_v1_response_m_payload.h
     model/officetaxreport_list_element.h
-    model/officetaxreport_sync_documenttypechecklist_v1_response.h
-    model/officetaxreport_sync_documenttypechecklist_v1_response_m_payload.h
     model/otherincome_batch_download_v1_request.h
     model/otherincome_get_attachments_v1_response.h
     model/otherincome_get_attachments_v1_response_m_payload.h
@@ -4967,16 +4734,12 @@ set(HDRS
     model/otherincome_get_communicationrecipients_v1_response_m_payload.h
     model/otherincome_get_communicationsenders_v1_response.h
     model/otherincome_get_communicationsenders_v1_response_m_payload.h
-    model/otherincome_get_documenttypechecklist_v1_response.h
-    model/otherincome_get_documenttypechecklist_v1_response_m_payload.h
     model/otherincome_get_list_v1_response.h
     model/otherincome_get_list_v1_response_m_payload.h
     model/otherincome_import_into_edm_v1_request.h
     model/otherincome_import_into_edm_v1_response.h
     model/otherincome_import_into_edm_v1_response_m_payload.h
     model/otherincome_list_element.h
-    model/otherincome_sync_documenttypechecklist_v1_response.h
-    model/otherincome_sync_documenttypechecklist_v1_response_m_payload.h
     model/otherincometype_autocomplete_element_response.h
     model/otherincometype_get_autocomplete_v2_response.h
     model/otherincometype_get_autocomplete_v2_response_m_payload.h
@@ -5011,13 +4774,9 @@ set(HDRS
     model/paymentpreparation_get_communicationrecipients_v1_response_m_payload.h
     model/paymentpreparation_get_communicationsenders_v1_response.h
     model/paymentpreparation_get_communicationsenders_v1_response_m_payload.h
-    model/paymentpreparation_get_documenttypechecklist_v1_response.h
-    model/paymentpreparation_get_documenttypechecklist_v1_response_m_payload.h
     model/paymentpreparation_import_into_edm_v1_request.h
     model/paymentpreparation_import_into_edm_v1_response.h
     model/paymentpreparation_import_into_edm_v1_response_m_payload.h
-    model/paymentpreparation_sync_documenttypechecklist_v1_response.h
-    model/paymentpreparation_sync_documenttypechecklist_v1_response_m_payload.h
     model/paymentterm_autocomplete_element_response.h
     model/paymentterm_create_object_v1_request.h
     model/paymentterm_create_object_v1_response.h
@@ -5076,16 +4835,12 @@ set(HDRS
     model/purchase_get_communicationrecipients_v1_response_m_payload.h
     model/purchase_get_communicationsenders_v1_response.h
     model/purchase_get_communicationsenders_v1_response_m_payload.h
-    model/purchase_get_documenttypechecklist_v1_response.h
-    model/purchase_get_documenttypechecklist_v1_response_m_payload.h
     model/purchase_get_list_v1_response.h
     model/purchase_get_list_v1_response_m_payload.h
     model/purchase_import_into_edm_v1_request.h
     model/purchase_import_into_edm_v1_response.h
     model/purchase_import_into_edm_v1_response_m_payload.h
     model/purchase_list_element.h
-    model/purchase_sync_documenttypechecklist_v1_response.h
-    model/purchase_sync_documenttypechecklist_v1_response_m_payload.h
     model/realestateassociation_autocomplete_element_response.h
     model/realestateassociation_get_autocomplete_v2_response.h
     model/realestateassociation_get_autocomplete_v2_response_m_payload.h
@@ -5103,13 +4858,9 @@ set(HDRS
     model/reconciliation_get_communicationrecipients_v1_response_m_payload.h
     model/reconciliation_get_communicationsenders_v1_response.h
     model/reconciliation_get_communicationsenders_v1_response_m_payload.h
-    model/reconciliation_get_documenttypechecklist_v1_response.h
-    model/reconciliation_get_documenttypechecklist_v1_response_m_payload.h
     model/reconciliation_import_into_edm_v1_request.h
     model/reconciliation_import_into_edm_v1_response.h
     model/reconciliation_import_into_edm_v1_response_m_payload.h
-    model/reconciliation_sync_documenttypechecklist_v1_response.h
-    model/reconciliation_sync_documenttypechecklist_v1_response_m_payload.h
     model/rejectedoffertopurchase_batch_download_v1_request.h
     model/rejectedoffertopurchase_get_attachments_v1_response.h
     model/rejectedoffertopurchase_get_attachments_v1_response_m_payload.h
@@ -5121,16 +4872,12 @@ set(HDRS
     model/rejectedoffertopurchase_get_communicationrecipients_v1_response_m_payload.h
     model/rejectedoffertopurchase_get_communicationsenders_v1_response.h
     model/rejectedoffertopurchase_get_communicationsenders_v1_response_m_payload.h
-    model/rejectedoffertopurchase_get_documenttypechecklist_v1_response.h
-    model/rejectedoffertopurchase_get_documenttypechecklist_v1_response_m_payload.h
     model/rejectedoffertopurchase_get_list_v1_response.h
     model/rejectedoffertopurchase_get_list_v1_response_m_payload.h
     model/rejectedoffertopurchase_import_into_edm_v1_request.h
     model/rejectedoffertopurchase_import_into_edm_v1_response.h
     model/rejectedoffertopurchase_import_into_edm_v1_response_m_payload.h
     model/rejectedoffertopurchase_list_element.h
-    model/rejectedoffertopurchase_sync_documenttypechecklist_v1_response.h
-    model/rejectedoffertopurchase_sync_documenttypechecklist_v1_response_m_payload.h
     model/salary_batch_download_v1_request.h
     model/salary_get_attachments_v1_response.h
     model/salary_get_attachments_v1_response_m_payload.h
@@ -5142,16 +4889,12 @@ set(HDRS
     model/salary_get_communicationrecipients_v1_response_m_payload.h
     model/salary_get_communicationsenders_v1_response.h
     model/salary_get_communicationsenders_v1_response_m_payload.h
-    model/salary_get_documenttypechecklist_v1_response.h
-    model/salary_get_documenttypechecklist_v1_response_m_payload.h
     model/salary_get_list_v1_response.h
     model/salary_get_list_v1_response_m_payload.h
     model/salary_import_into_edm_v1_request.h
     model/salary_import_into_edm_v1_response.h
     model/salary_import_into_edm_v1_response_m_payload.h
     model/salary_list_element.h
-    model/salary_sync_documenttypechecklist_v1_response.h
-    model/salary_sync_documenttypechecklist_v1_response_m_payload.h
     model/scim_authentication_scheme.h
     model/scim_email.h
     model/scim_group.h
@@ -5208,16 +4951,12 @@ set(HDRS
     model/supplier_get_communicationrecipients_v1_response_m_payload.h
     model/supplier_get_communicationsenders_v1_response.h
     model/supplier_get_communicationsenders_v1_response_m_payload.h
-    model/supplier_get_documenttypechecklist_v1_response.h
-    model/supplier_get_documenttypechecklist_v1_response_m_payload.h
     model/supplier_get_list_v1_response.h
     model/supplier_get_list_v1_response_m_payload.h
     model/supplier_import_into_edm_v1_request.h
     model/supplier_import_into_edm_v1_response.h
     model/supplier_import_into_edm_v1_response_m_payload.h
     model/supplier_list_element.h
-    model/supplier_sync_documenttypechecklist_v1_response.h
-    model/supplier_sync_documenttypechecklist_v1_response_m_payload.h
     model/supply_autocomplete_element_response.h
     model/supply_create_object_v1_request.h
     model/supply_create_object_v1_response.h
@@ -5265,13 +5004,9 @@ set(HDRS
     model/tranqcontract_get_communicationrecipients_v1_response_m_payload.h
     model/tranqcontract_get_communicationsenders_v1_response.h
     model/tranqcontract_get_communicationsenders_v1_response_m_payload.h
-    model/tranqcontract_get_documenttypechecklist_v1_response.h
-    model/tranqcontract_get_documenttypechecklist_v1_response_m_payload.h
     model/tranqcontract_import_into_edm_v1_request.h
     model/tranqcontract_import_into_edm_v1_response.h
     model/tranqcontract_import_into_edm_v1_response_m_payload.h
-    model/tranqcontract_sync_documenttypechecklist_v1_response.h
-    model/tranqcontract_sync_documenttypechecklist_v1_response_m_payload.h
     model/user_autocomplete_element_response.h
     model/user_create_ezsignuser_v1_request.h
     model/user_create_ezsignuser_v1_response.h
@@ -5533,7 +5268,6 @@ set(HDRS
     api/ObjectCreditcardtypeAPI.h
     api/ObjectCurrencyAPI.h
     api/ObjectCustomerAPI.h
-    api/ObjectCustomertemplateAPI.h
     api/ObjectDepartmentAPI.h
     api/ObjectDepositAPI.h
     api/ObjectDeposittransitchequeAPI.h
@@ -5777,7 +5511,6 @@ set(HDRS "")
 #    unit-tests/manual-ObjectCreditcardtypeAPI.c
 #    unit-tests/manual-ObjectCurrencyAPI.c
 #    unit-tests/manual-ObjectCustomerAPI.c
-#    unit-tests/manual-ObjectCustomertemplateAPI.c
 #    unit-tests/manual-ObjectDepartmentAPI.c
 #    unit-tests/manual-ObjectDepositAPI.c
 #    unit-tests/manual-ObjectDeposittransitchequeAPI.c

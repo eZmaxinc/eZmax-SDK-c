@@ -11,10 +11,8 @@ Method | HTTP request | Description
 [**ObjectBankaccountAPI_bankaccountGetCommunicationListV1**](ObjectBankaccountAPI.md#ObjectBankaccountAPI_bankaccountGetCommunicationListV1) | **GET** /1/object/bankaccount/{pkiBankaccountID}/getCommunicationList | Retrieve Communication list
 [**ObjectBankaccountAPI_bankaccountGetCommunicationrecipientsV1**](ObjectBankaccountAPI.md#ObjectBankaccountAPI_bankaccountGetCommunicationrecipientsV1) | **GET** /1/object/bankaccount/{pkiBankaccountID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectBankaccountAPI_bankaccountGetCommunicationsendersV1**](ObjectBankaccountAPI.md#ObjectBankaccountAPI_bankaccountGetCommunicationsendersV1) | **GET** /1/object/bankaccount/{pkiBankaccountID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectBankaccountAPI_bankaccountGetDocumenttypechecklistV1**](ObjectBankaccountAPI.md#ObjectBankaccountAPI_bankaccountGetDocumenttypechecklistV1) | **GET** /1/object/bankaccount/{pkiBankaccountID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectBankaccountAPI_bankaccountGetListV1**](ObjectBankaccountAPI.md#ObjectBankaccountAPI_bankaccountGetListV1) | **GET** /1/object/bankaccount/getList | Retrieve Bankaccount list
 [**ObjectBankaccountAPI_bankaccountImportIntoEDMV1**](ObjectBankaccountAPI.md#ObjectBankaccountAPI_bankaccountImportIntoEDMV1) | **POST** /1/object/bankaccount/{pkiBankaccountID}/importIntoEDM | Import attachments into the Bankaccount
-[**ObjectBankaccountAPI_bankaccountSyncDocumenttypechecklistV1**](ObjectBankaccountAPI.md#ObjectBankaccountAPI_bankaccountSyncDocumenttypechecklistV1) | **POST** /1/object/bankaccount/{pkiBankaccountID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectBankaccountAPI_bankaccountBatchDownloadV1**
@@ -227,35 +225,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectBankaccountAPI_bankaccountGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-bankaccount_get_documenttypechecklist_v1_response_t* ObjectBankaccountAPI_bankaccountGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBankaccountID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiBankaccountID** | **int \*** |  | 
-
-### Return type
-
-[bankaccount_get_documenttypechecklist_v1_response_t](bankaccount_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectBankaccountAPI_bankaccountGetListV1**
 ```c
 // Retrieve Bankaccount list
@@ -308,36 +277,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [bankaccount_import_into_edm_v1_response_t](bankaccount_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectBankaccountAPI_bankaccountSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-bankaccount_sync_documenttypechecklist_v1_response_t* ObjectBankaccountAPI_bankaccountSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBankaccountID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiBankaccountID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[bankaccount_sync_documenttypechecklist_v1_response_t](bankaccount_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

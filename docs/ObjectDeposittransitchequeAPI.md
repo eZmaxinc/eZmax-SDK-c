@@ -10,10 +10,8 @@ Method | HTTP request | Description
 [**ObjectDeposittransitchequeAPI_deposittransitchequeGetCommunicationListV1**](ObjectDeposittransitchequeAPI.md#ObjectDeposittransitchequeAPI_deposittransitchequeGetCommunicationListV1) | **GET** /1/object/deposittransitcheque/{pkiDeposittransitchequeID}/getCommunicationList | Retrieve Communication list
 [**ObjectDeposittransitchequeAPI_deposittransitchequeGetCommunicationrecipientsV1**](ObjectDeposittransitchequeAPI.md#ObjectDeposittransitchequeAPI_deposittransitchequeGetCommunicationrecipientsV1) | **GET** /1/object/deposittransitcheque/{pkiDeposittransitchequeID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectDeposittransitchequeAPI_deposittransitchequeGetCommunicationsendersV1**](ObjectDeposittransitchequeAPI.md#ObjectDeposittransitchequeAPI_deposittransitchequeGetCommunicationsendersV1) | **GET** /1/object/deposittransitcheque/{pkiDeposittransitchequeID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectDeposittransitchequeAPI_deposittransitchequeGetDocumenttypechecklistV1**](ObjectDeposittransitchequeAPI.md#ObjectDeposittransitchequeAPI_deposittransitchequeGetDocumenttypechecklistV1) | **GET** /1/object/deposittransitcheque/{pkiDeposittransitchequeID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectDeposittransitchequeAPI_deposittransitchequeGetListV1**](ObjectDeposittransitchequeAPI.md#ObjectDeposittransitchequeAPI_deposittransitchequeGetListV1) | **GET** /1/object/deposittransitcheque/getList | Retrieve Deposittransitcheque list
 [**ObjectDeposittransitchequeAPI_deposittransitchequeImportIntoEDMV1**](ObjectDeposittransitchequeAPI.md#ObjectDeposittransitchequeAPI_deposittransitchequeImportIntoEDMV1) | **POST** /1/object/deposittransitcheque/{pkiDeposittransitchequeID}/importIntoEDM | Import attachments into the Deposittransitcheque
-[**ObjectDeposittransitchequeAPI_deposittransitchequeSyncDocumenttypechecklistV1**](ObjectDeposittransitchequeAPI.md#ObjectDeposittransitchequeAPI_deposittransitchequeSyncDocumenttypechecklistV1) | **POST** /1/object/deposittransitcheque/{pkiDeposittransitchequeID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectDeposittransitchequeAPI_deposittransitchequeBatchDownloadV1**
@@ -192,35 +190,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectDeposittransitchequeAPI_deposittransitchequeGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-deposittransitcheque_get_documenttypechecklist_v1_response_t* ObjectDeposittransitchequeAPI_deposittransitchequeGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiDeposittransitchequeID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiDeposittransitchequeID** | **int \*** |  | 
-
-### Return type
-
-[deposittransitcheque_get_documenttypechecklist_v1_response_t](deposittransitcheque_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectDeposittransitchequeAPI_deposittransitchequeGetListV1**
 ```c
 // Retrieve Deposittransitcheque list
@@ -273,36 +242,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [deposittransitcheque_import_into_edm_v1_response_t](deposittransitcheque_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectDeposittransitchequeAPI_deposittransitchequeSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-deposittransitcheque_sync_documenttypechecklist_v1_response_t* ObjectDeposittransitchequeAPI_deposittransitchequeSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiDeposittransitchequeID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiDeposittransitchequeID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[deposittransitcheque_sync_documenttypechecklist_v1_response_t](deposittransitcheque_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

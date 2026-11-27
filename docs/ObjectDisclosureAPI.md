@@ -10,10 +10,8 @@ Method | HTTP request | Description
 [**ObjectDisclosureAPI_disclosureGetCommunicationListV1**](ObjectDisclosureAPI.md#ObjectDisclosureAPI_disclosureGetCommunicationListV1) | **GET** /1/object/disclosure/{pkiDisclosureID}/getCommunicationList | Retrieve Communication list
 [**ObjectDisclosureAPI_disclosureGetCommunicationrecipientsV1**](ObjectDisclosureAPI.md#ObjectDisclosureAPI_disclosureGetCommunicationrecipientsV1) | **GET** /1/object/disclosure/{pkiDisclosureID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectDisclosureAPI_disclosureGetCommunicationsendersV1**](ObjectDisclosureAPI.md#ObjectDisclosureAPI_disclosureGetCommunicationsendersV1) | **GET** /1/object/disclosure/{pkiDisclosureID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectDisclosureAPI_disclosureGetDocumenttypechecklistV1**](ObjectDisclosureAPI.md#ObjectDisclosureAPI_disclosureGetDocumenttypechecklistV1) | **GET** /1/object/disclosure/{pkiDisclosureID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectDisclosureAPI_disclosureGetListV1**](ObjectDisclosureAPI.md#ObjectDisclosureAPI_disclosureGetListV1) | **GET** /1/object/disclosure/getList | Retrieve Disclosure list
 [**ObjectDisclosureAPI_disclosureImportIntoEDMV1**](ObjectDisclosureAPI.md#ObjectDisclosureAPI_disclosureImportIntoEDMV1) | **POST** /1/object/disclosure/{pkiDisclosureID}/importIntoEDM | Import attachments into the Disclosure
-[**ObjectDisclosureAPI_disclosureSyncDocumenttypechecklistV1**](ObjectDisclosureAPI.md#ObjectDisclosureAPI_disclosureSyncDocumenttypechecklistV1) | **POST** /1/object/disclosure/{pkiDisclosureID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectDisclosureAPI_disclosureBatchDownloadV1**
@@ -192,35 +190,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectDisclosureAPI_disclosureGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-disclosure_get_documenttypechecklist_v1_response_t* ObjectDisclosureAPI_disclosureGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiDisclosureID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiDisclosureID** | **int \*** |  | 
-
-### Return type
-
-[disclosure_get_documenttypechecklist_v1_response_t](disclosure_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectDisclosureAPI_disclosureGetListV1**
 ```c
 // Retrieve Disclosure list
@@ -273,36 +242,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [disclosure_import_into_edm_v1_response_t](disclosure_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectDisclosureAPI_disclosureSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-disclosure_sync_documenttypechecklist_v1_response_t* ObjectDisclosureAPI_disclosureSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiDisclosureID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiDisclosureID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[disclosure_sync_documenttypechecklist_v1_response_t](disclosure_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

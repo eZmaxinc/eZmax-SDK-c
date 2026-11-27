@@ -10,9 +10,7 @@ Method | HTTP request | Description
 [**ObjectPaymentpreparationAPI_paymentpreparationGetCommunicationListV1**](ObjectPaymentpreparationAPI.md#ObjectPaymentpreparationAPI_paymentpreparationGetCommunicationListV1) | **GET** /1/object/paymentpreparation/{pkiPaymentpreparationID}/getCommunicationList | Retrieve Communication list
 [**ObjectPaymentpreparationAPI_paymentpreparationGetCommunicationrecipientsV1**](ObjectPaymentpreparationAPI.md#ObjectPaymentpreparationAPI_paymentpreparationGetCommunicationrecipientsV1) | **GET** /1/object/paymentpreparation/{pkiPaymentpreparationID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectPaymentpreparationAPI_paymentpreparationGetCommunicationsendersV1**](ObjectPaymentpreparationAPI.md#ObjectPaymentpreparationAPI_paymentpreparationGetCommunicationsendersV1) | **GET** /1/object/paymentpreparation/{pkiPaymentpreparationID}/getCommunicationsenders | Retrieve Communication senders
-[**ObjectPaymentpreparationAPI_paymentpreparationGetDocumenttypechecklistV1**](ObjectPaymentpreparationAPI.md#ObjectPaymentpreparationAPI_paymentpreparationGetDocumenttypechecklistV1) | **GET** /1/object/paymentpreparation/{pkiPaymentpreparationID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectPaymentpreparationAPI_paymentpreparationImportIntoEDMV1**](ObjectPaymentpreparationAPI.md#ObjectPaymentpreparationAPI_paymentpreparationImportIntoEDMV1) | **POST** /1/object/paymentpreparation/{pkiPaymentpreparationID}/importIntoEDM | Import attachments into the Paymentpreparation
-[**ObjectPaymentpreparationAPI_paymentpreparationSyncDocumenttypechecklistV1**](ObjectPaymentpreparationAPI.md#ObjectPaymentpreparationAPI_paymentpreparationSyncDocumenttypechecklistV1) | **POST** /1/object/paymentpreparation/{pkiPaymentpreparationID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectPaymentpreparationAPI_paymentpreparationBatchDownloadV1**
@@ -191,35 +189,6 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
-# **ObjectPaymentpreparationAPI_paymentpreparationGetDocumenttypechecklistV1**
-```c
-// Retrieve Document type checklist
-//
-paymentpreparation_get_documenttypechecklist_v1_response_t* ObjectPaymentpreparationAPI_paymentpreparationGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiPaymentpreparationID);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiPaymentpreparationID** | **int \*** |  | 
-
-### Return type
-
-[paymentpreparation_get_documenttypechecklist_v1_response_t](paymentpreparation_get_documenttypechecklist_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: Not defined
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
 # **ObjectPaymentpreparationAPI_paymentpreparationImportIntoEDMV1**
 ```c
 // Import attachments into the Paymentpreparation
@@ -237,36 +206,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [paymentpreparation_import_into_edm_v1_response_t](paymentpreparation_import_into_edm_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectPaymentpreparationAPI_paymentpreparationSyncDocumenttypechecklistV1**
-```c
-// Synchronize Document type checklist
-//
-paymentpreparation_sync_documenttypechecklist_v1_response_t* ObjectPaymentpreparationAPI_paymentpreparationSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiPaymentpreparationID, object_t *body);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiPaymentpreparationID** | **int \*** |  | 
-**body** | **[object_t](object.md) \*** |  | [optional] 
-
-### Return type
-
-[paymentpreparation_sync_documenttypechecklist_v1_response_t](paymentpreparation_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

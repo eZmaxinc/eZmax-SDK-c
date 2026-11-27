@@ -12,14 +12,11 @@
 #include "../model/broker_get_communication_list_v1_response.h"
 #include "../model/broker_get_communicationrecipients_v1_response.h"
 #include "../model/broker_get_communicationsenders_v1_response.h"
-#include "../model/broker_get_documenttypechecklist_v1_response.h"
 #include "../model/broker_get_list_v1_response.h"
 #include "../model/broker_import_into_edm_v1_request.h"
 #include "../model/broker_import_into_edm_v1_response.h"
-#include "../model/broker_sync_documenttypechecklist_v1_response.h"
 #include "../model/common_response_error.h"
 #include "../model/header_accept_language.h"
-#include "../model/object.h"
 
 // Enum SSELECTOR for ObjectBrokerAPI_brokerGetAutocompleteV2
 typedef enum  { ezmax_api_definition__full_brokerGetAutocompleteV2_SSELECTOR_NULL = 0, ezmax_api_definition__full_brokerGetAutocompleteV2_SSELECTOR_All } ezmax_api_definition__full_brokerGetAutocompleteV2_sSelector_e;
@@ -81,12 +78,6 @@ broker_get_communicationsenders_v1_response_t*
 ObjectBrokerAPI_brokerGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiBrokerID);
 
 
-// Retrieve Document type checklist
-//
-broker_get_documenttypechecklist_v1_response_t*
-ObjectBrokerAPI_brokerGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBrokerID);
-
-
 // Retrieve Broker list
 //
 // 
@@ -101,11 +92,5 @@ ObjectBrokerAPI_brokerGetListV1(apiClient_t *apiClient, ezmax_api_definition__fu
 //
 broker_import_into_edm_v1_response_t*
 ObjectBrokerAPI_brokerImportIntoEDMV1(apiClient_t *apiClient, int *pkiBrokerID, broker_import_into_edm_v1_request_t *broker_import_into_edm_v1_request);
-
-
-// Synchronize Document type checklist
-//
-broker_sync_documenttypechecklist_v1_response_t*
-ObjectBrokerAPI_brokerSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBrokerID, object_t *body);
 
 
