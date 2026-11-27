@@ -9,7 +9,6 @@ Method | HTTP request | Description
 [**ObjectAttachmentAPI_attachmentGetAttachmentlogsV1**](ObjectAttachmentAPI.md#ObjectAttachmentAPI_attachmentGetAttachmentlogsV1) | **GET** /1/object/attachment/{pkiAttachmentID}/getAttachmentlogs | Retrieve the Attachmentlogs
 [**ObjectAttachmentAPI_attachmentRenameV1**](ObjectAttachmentAPI.md#ObjectAttachmentAPI_attachmentRenameV1) | **POST** /1/object/attachment/{pkiAttachmentID}/rename | Rename an attachment
 [**ObjectAttachmentAPI_attachmentRestoreV1**](ObjectAttachmentAPI.md#ObjectAttachmentAPI_attachmentRestoreV1) | **POST** /1/object/attachment/{pkiAttachmentID}/restore | Restore a deleted attachment
-[**ObjectAttachmentAPI_attachmentSetDocumentTypeV1**](ObjectAttachmentAPI.md#ObjectAttachmentAPI_attachmentSetDocumentTypeV1) | **POST** /1/object/attachment/{pkiAttachmentID}/setDocumentType | Change attachment document type
 [**ObjectAttachmentAPI_attachmentSetPrivacyV1**](ObjectAttachmentAPI.md#ObjectAttachmentAPI_attachmentSetPrivacyV1) | **POST** /1/object/attachment/{pkiAttachmentID}/setPrivacy | Change the attachment privacy
 [**ObjectAttachmentAPI_attachmentValidateV1**](ObjectAttachmentAPI.md#ObjectAttachmentAPI_attachmentValidateV1) | **POST** /1/object/attachment/{pkiAttachmentID}/validate | Validate an existing attachment
 
@@ -158,38 +157,6 @@ Name | Type | Description  | Notes
 ### Return type
 
 [attachment_restore_v1_response_t](attachment_restore_v1_response.md) *
-
-
-### Authorization
-
-[Authorization](../README.md#Authorization)
-
-### HTTP request headers
-
- - **Content-Type**: application/json
- - **Accept**: application/json
-
-[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
-# **ObjectAttachmentAPI_attachmentSetDocumentTypeV1**
-```c
-// Change attachment document type
-//
-// The endpoint allows to change the document type for an attachment.
-//
-attachment_set_document_type_v1_response_t* ObjectAttachmentAPI_attachmentSetDocumentTypeV1(apiClient_t *apiClient, int *pkiAttachmentID, attachment_set_document_type_v1_request_t *attachment_set_document_type_v1_request);
-```
-
-### Parameters
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
-**apiClient** | **apiClient_t \*** | context containing the client configuration |
-**pkiAttachmentID** | **int \*** |  | 
-**attachment_set_document_type_v1_request** | **[attachment_set_document_type_v1_request_t](attachment_set_document_type_v1_request.md) \*** |  | 
-
-### Return type
-
-[attachment_set_document_type_v1_response_t](attachment_set_document_type_v1_response.md) *
 
 
 ### Authorization

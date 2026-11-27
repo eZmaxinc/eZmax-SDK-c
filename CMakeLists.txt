@@ -150,9 +150,6 @@ set(SRCS
     model/attachment_restore_v1_request.c
     model/attachment_restore_v1_response.c
     model/attachment_restore_v1_response_m_payload.c
-    model/attachment_set_document_type_v1_request.c
-    model/attachment_set_document_type_v1_response.c
-    model/attachment_set_document_type_v1_response_m_payload.c
     model/attachment_set_privacy_v1_request.c
     model/attachment_set_privacy_v1_response.c
     model/attachment_set_privacy_v1_response_m_payload.c
@@ -361,7 +358,6 @@ set(SRCS
     model/company_get_autocomplete_v2_response.c
     model/company_get_autocomplete_v2_response_m_payload.c
     model/computed_e_communication_direction.c
-    model/computed_e_documenttype_step.c
     model/computed_e_ezsigndocument_steptype.c
     model/computed_e_ezsignfolder_access.c
     model/computed_e_ezsignimportfolder_status.c
@@ -630,24 +626,6 @@ set(SRCS
     model/discussionmessage_request_patch.c
     model/discussionmessage_response.c
     model/discussionmessage_response_compound.c
-    model/documenttype_autocomplete_element_response.c
-    model/documenttype_create_object_v1_request.c
-    model/documenttype_create_object_v1_response.c
-    model/documenttype_create_object_v1_response_m_payload.c
-    model/documenttype_edit_object_v1_request.c
-    model/documenttype_edit_object_v1_response.c
-    model/documenttype_get_autocomplete_v2_response.c
-    model/documenttype_get_autocomplete_v2_response_m_payload.c
-    model/documenttype_get_list_v1_response.c
-    model/documenttype_get_list_v1_response_m_payload.c
-    model/documenttype_get_object_v2_response.c
-    model/documenttype_get_object_v2_response_m_payload.c
-    model/documenttype_list_element.c
-    model/documenttype_request.c
-    model/documenttype_request_compound.c
-    model/documenttype_response.c
-    model/documenttype_response_compound.c
-    model/documenttypechecklist_delete_object_v1_response.c
     model/documenttypechecklist_patch_object_v1_request.c
     model/documenttypechecklist_patch_object_v1_response.c
     model/documenttypechecklist_request_patch.c
@@ -1669,13 +1647,6 @@ set(SRCS
     model/field_e_disclosure_interesttype.c
     model/field_e_discussion_robot.c
     model/field_e_discussionmessage_status.c
-    model/field_e_documenttype_ezcom.c
-    model/field_e_documenttype_privacydefault.c
-    model/field_e_documenttype_repossession.c
-    model/field_e_documenttype_salebyowner.c
-    model/field_e_documenttype_saledisplaybyrole.c
-    model/field_e_documenttype_statusdefault.c
-    model/field_e_documenttype_transactiontype.c
     model/field_e_documenttypechecklist_status.c
     model/field_e_error_code.c
     model/field_e_ezdoctemplatedocument_privacylevel.c
@@ -1874,7 +1845,6 @@ set(SRCS
     model/inscription_prepare_files_transfer_v1_response_m_payload.c
     model/inscription_response.c
     model/inscription_response_compound.c
-    model/inscription_synchronization_documenttype_v1_response.c
     model/inscriptionchecklist_autocomplete_element_response.c
     model/inscriptionchecklist_get_autocomplete_v3_response.c
     model/inscriptionchecklist_get_autocomplete_v3_response_m_payload.c
@@ -1979,7 +1949,6 @@ set(SRCS
     model/multilingual_apikey_description.c
     model/multilingual_billingentityinternal_description.c
     model/multilingual_branding_description.c
-    model/multilingual_documenttype_name.c
     model/multilingual_ezdoctemplatedocument_name.c
     model/multilingual_ezmaxcustomer_company.c
     model/multilingual_ezmaxcustomer_note.c
@@ -2598,7 +2567,6 @@ set(SRCS
     api/ObjectDiscussionAPI.c
     api/ObjectDiscussionmembershipAPI.c
     api/ObjectDiscussionmessageAPI.c
-    api/ObjectDocumenttypeAPI.c
     api/ObjectDocumenttypechecklistAPI.c
     api/ObjectDomainAPI.c
     api/ObjectElectronicfundstransferAPI.c
@@ -2827,9 +2795,6 @@ set(HDRS
     model/attachment_restore_v1_request.h
     model/attachment_restore_v1_response.h
     model/attachment_restore_v1_response_m_payload.h
-    model/attachment_set_document_type_v1_request.h
-    model/attachment_set_document_type_v1_response.h
-    model/attachment_set_document_type_v1_response_m_payload.h
     model/attachment_set_privacy_v1_request.h
     model/attachment_set_privacy_v1_response.h
     model/attachment_set_privacy_v1_response_m_payload.h
@@ -3038,7 +3003,6 @@ set(HDRS
     model/company_get_autocomplete_v2_response.h
     model/company_get_autocomplete_v2_response_m_payload.h
     model/computed_e_communication_direction.h
-    model/computed_e_documenttype_step.h
     model/computed_e_ezsigndocument_steptype.h
     model/computed_e_ezsignfolder_access.h
     model/computed_e_ezsignimportfolder_status.h
@@ -3307,24 +3271,6 @@ set(HDRS
     model/discussionmessage_request_patch.h
     model/discussionmessage_response.h
     model/discussionmessage_response_compound.h
-    model/documenttype_autocomplete_element_response.h
-    model/documenttype_create_object_v1_request.h
-    model/documenttype_create_object_v1_response.h
-    model/documenttype_create_object_v1_response_m_payload.h
-    model/documenttype_edit_object_v1_request.h
-    model/documenttype_edit_object_v1_response.h
-    model/documenttype_get_autocomplete_v2_response.h
-    model/documenttype_get_autocomplete_v2_response_m_payload.h
-    model/documenttype_get_list_v1_response.h
-    model/documenttype_get_list_v1_response_m_payload.h
-    model/documenttype_get_object_v2_response.h
-    model/documenttype_get_object_v2_response_m_payload.h
-    model/documenttype_list_element.h
-    model/documenttype_request.h
-    model/documenttype_request_compound.h
-    model/documenttype_response.h
-    model/documenttype_response_compound.h
-    model/documenttypechecklist_delete_object_v1_response.h
     model/documenttypechecklist_patch_object_v1_request.h
     model/documenttypechecklist_patch_object_v1_response.h
     model/documenttypechecklist_request_patch.h
@@ -4346,13 +4292,6 @@ set(HDRS
     model/field_e_disclosure_interesttype.h
     model/field_e_discussion_robot.h
     model/field_e_discussionmessage_status.h
-    model/field_e_documenttype_ezcom.h
-    model/field_e_documenttype_privacydefault.h
-    model/field_e_documenttype_repossession.h
-    model/field_e_documenttype_salebyowner.h
-    model/field_e_documenttype_saledisplaybyrole.h
-    model/field_e_documenttype_statusdefault.h
-    model/field_e_documenttype_transactiontype.h
     model/field_e_documenttypechecklist_status.h
     model/field_e_error_code.h
     model/field_e_ezdoctemplatedocument_privacylevel.h
@@ -4551,7 +4490,6 @@ set(HDRS
     model/inscription_prepare_files_transfer_v1_response_m_payload.h
     model/inscription_response.h
     model/inscription_response_compound.h
-    model/inscription_synchronization_documenttype_v1_response.h
     model/inscriptionchecklist_autocomplete_element_response.h
     model/inscriptionchecklist_get_autocomplete_v3_response.h
     model/inscriptionchecklist_get_autocomplete_v3_response_m_payload.h
@@ -4656,7 +4594,6 @@ set(HDRS
     model/multilingual_apikey_description.h
     model/multilingual_billingentityinternal_description.h
     model/multilingual_branding_description.h
-    model/multilingual_documenttype_name.h
     model/multilingual_ezdoctemplatedocument_name.h
     model/multilingual_ezmaxcustomer_company.h
     model/multilingual_ezmaxcustomer_note.h
@@ -5275,7 +5212,6 @@ set(HDRS
     api/ObjectDiscussionAPI.h
     api/ObjectDiscussionmembershipAPI.h
     api/ObjectDiscussionmessageAPI.h
-    api/ObjectDocumenttypeAPI.h
     api/ObjectDocumenttypechecklistAPI.h
     api/ObjectDomainAPI.h
     api/ObjectElectronicfundstransferAPI.h
@@ -5518,7 +5454,6 @@ set(HDRS "")
 #    unit-tests/manual-ObjectDiscussionAPI.c
 #    unit-tests/manual-ObjectDiscussionmembershipAPI.c
 #    unit-tests/manual-ObjectDiscussionmessageAPI.c
-#    unit-tests/manual-ObjectDocumenttypeAPI.c
 #    unit-tests/manual-ObjectDocumenttypechecklistAPI.c
 #    unit-tests/manual-ObjectDomainAPI.c
 #    unit-tests/manual-ObjectElectronicfundstransferAPI.c

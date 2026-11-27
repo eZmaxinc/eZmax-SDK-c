@@ -11,8 +11,6 @@
 #include "../model/attachment_rename_v1_response.h"
 #include "../model/attachment_restore_v1_request.h"
 #include "../model/attachment_restore_v1_response.h"
-#include "../model/attachment_set_document_type_v1_request.h"
-#include "../model/attachment_set_document_type_v1_response.h"
 #include "../model/attachment_set_privacy_v1_request.h"
 #include "../model/attachment_set_privacy_v1_response.h"
 #include "../model/attachment_validate_v1_request.h"
@@ -59,14 +57,6 @@ ObjectAttachmentAPI_attachmentRenameV1(apiClient_t *apiClient, int *pkiAttachmen
 //
 attachment_restore_v1_response_t*
 ObjectAttachmentAPI_attachmentRestoreV1(apiClient_t *apiClient, int *pkiAttachmentID, attachment_restore_v1_request_t *attachment_restore_v1_request);
-
-
-// Change attachment document type
-//
-// The endpoint allows to change the document type for an attachment.
-//
-attachment_set_document_type_v1_response_t*
-ObjectAttachmentAPI_attachmentSetDocumentTypeV1(apiClient_t *apiClient, int *pkiAttachmentID, attachment_set_document_type_v1_request_t *attachment_set_document_type_v1_request);
 
 
 // Change the attachment privacy
