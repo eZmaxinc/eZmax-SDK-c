@@ -626,9 +626,6 @@ set(SRCS
     model/discussionmessage_request_patch.c
     model/discussionmessage_response.c
     model/discussionmessage_response_compound.c
-    model/documenttypechecklist_patch_object_v1_request.c
-    model/documenttypechecklist_patch_object_v1_response.c
-    model/documenttypechecklist_request_patch.c
     model/domain_autocomplete_element_response.c
     model/domain_create_object_v1_request.c
     model/domain_create_object_v1_response.c
@@ -1647,7 +1644,6 @@ set(SRCS
     model/field_e_disclosure_interesttype.c
     model/field_e_discussion_robot.c
     model/field_e_discussionmessage_status.c
-    model/field_e_documenttypechecklist_status.c
     model/field_e_error_code.c
     model/field_e_ezdoctemplatedocument_privacylevel.c
     model/field_e_ezmaxinvoicing_paymenttype.c
@@ -2567,7 +2563,6 @@ set(SRCS
     api/ObjectDiscussionAPI.c
     api/ObjectDiscussionmembershipAPI.c
     api/ObjectDiscussionmessageAPI.c
-    api/ObjectDocumenttypechecklistAPI.c
     api/ObjectDomainAPI.c
     api/ObjectElectronicfundstransferAPI.c
     api/ObjectElectronicfundstransfertransactionAPI.c
@@ -3271,9 +3266,6 @@ set(HDRS
     model/discussionmessage_request_patch.h
     model/discussionmessage_response.h
     model/discussionmessage_response_compound.h
-    model/documenttypechecklist_patch_object_v1_request.h
-    model/documenttypechecklist_patch_object_v1_response.h
-    model/documenttypechecklist_request_patch.h
     model/domain_autocomplete_element_response.h
     model/domain_create_object_v1_request.h
     model/domain_create_object_v1_response.h
@@ -4292,7 +4284,6 @@ set(HDRS
     model/field_e_disclosure_interesttype.h
     model/field_e_discussion_robot.h
     model/field_e_discussionmessage_status.h
-    model/field_e_documenttypechecklist_status.h
     model/field_e_error_code.h
     model/field_e_ezdoctemplatedocument_privacylevel.h
     model/field_e_ezmaxinvoicing_paymenttype.h
@@ -5212,7 +5203,6 @@ set(HDRS
     api/ObjectDiscussionAPI.h
     api/ObjectDiscussionmembershipAPI.h
     api/ObjectDiscussionmessageAPI.h
-    api/ObjectDocumenttypechecklistAPI.h
     api/ObjectDomainAPI.h
     api/ObjectElectronicfundstransferAPI.h
     api/ObjectElectronicfundstransfertransactionAPI.h
@@ -5454,7 +5444,6 @@ set(HDRS "")
 #    unit-tests/manual-ObjectDiscussionAPI.c
 #    unit-tests/manual-ObjectDiscussionmembershipAPI.c
 #    unit-tests/manual-ObjectDiscussionmessageAPI.c
-#    unit-tests/manual-ObjectDocumenttypechecklistAPI.c
 #    unit-tests/manual-ObjectDomainAPI.c
 #    unit-tests/manual-ObjectElectronicfundstransferAPI.c
 #    unit-tests/manual-ObjectElectronicfundstransfertransactionAPI.c

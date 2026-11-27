@@ -87,8 +87,6 @@ api/ObjectDiscussionmembershipAPI.c
 api/ObjectDiscussionmembershipAPI.h
 api/ObjectDiscussionmessageAPI.c
 api/ObjectDiscussionmessageAPI.h
-api/ObjectDocumenttypechecklistAPI.c
-api/ObjectDocumenttypechecklistAPI.h
 api/ObjectDomainAPI.c
 api/ObjectDomainAPI.h
 api/ObjectElectronicfundstransferAPI.c
@@ -359,7 +357,6 @@ docs/ObjectDisclosureAPI.md
 docs/ObjectDiscussionAPI.md
 docs/ObjectDiscussionmembershipAPI.md
 docs/ObjectDiscussionmessageAPI.md
-docs/ObjectDocumenttypechecklistAPI.md
 docs/ObjectDomainAPI.md
 docs/ObjectElectronicfundstransferAPI.md
 docs/ObjectElectronicfundstransfertransactionAPI.md
@@ -1052,9 +1049,6 @@ docs/discussionmessage_request_compound.md
 docs/discussionmessage_request_patch.md
 docs/discussionmessage_response.md
 docs/discussionmessage_response_compound.md
-docs/documenttypechecklist_patch_object_v1_request.md
-docs/documenttypechecklist_patch_object_v1_response.md
-docs/documenttypechecklist_request_patch.md
 docs/domain_autocomplete_element_response.md
 docs/domain_create_object_v1_request.md
 docs/domain_create_object_v1_response.md
@@ -2073,7 +2067,6 @@ docs/field_e_customer_type.md
 docs/field_e_disclosure_interesttype.md
 docs/field_e_discussion_robot.md
 docs/field_e_discussionmessage_status.md
-docs/field_e_documenttypechecklist_status.md
 docs/field_e_error_code.md
 docs/field_e_ezdoctemplatedocument_privacylevel.md
 docs/field_e_ezmaxinvoicing_paymenttype.md
@@ -4116,12 +4109,6 @@ model/discussionmessage_response.c
 model/discussionmessage_response.h
 model/discussionmessage_response_compound.c
 model/discussionmessage_response_compound.h
-model/documenttypechecklist_patch_object_v1_request.c
-model/documenttypechecklist_patch_object_v1_request.h
-model/documenttypechecklist_patch_object_v1_response.c
-model/documenttypechecklist_patch_object_v1_response.h
-model/documenttypechecklist_request_patch.c
-model/documenttypechecklist_request_patch.h
 model/domain_autocomplete_element_response.c
 model/domain_autocomplete_element_response.h
 model/domain_create_object_v1_request.c
@@ -6158,8 +6145,6 @@ model/field_e_discussion_robot.c
 model/field_e_discussion_robot.h
 model/field_e_discussionmessage_status.c
 model/field_e_discussionmessage_status.h
-model/field_e_documenttypechecklist_status.c
-model/field_e_documenttypechecklist_status.h
 model/field_e_error_code.c
 model/field_e_error_code.h
 model/field_e_ezdoctemplatedocument_privacylevel.c
