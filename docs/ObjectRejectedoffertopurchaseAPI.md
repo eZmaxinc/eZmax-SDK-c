@@ -10,8 +10,10 @@ Method | HTTP request | Description
 [**ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetCommunicationListV1**](ObjectRejectedoffertopurchaseAPI.md#ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetCommunicationListV1) | **GET** /1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/getCommunicationList | Retrieve Communication list
 [**ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetCommunicationrecipientsV1**](ObjectRejectedoffertopurchaseAPI.md#ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetCommunicationrecipientsV1) | **GET** /1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/getCommunicationrecipients | Retrieve Rejectedoffertopurchase&#39;s Communicationrecipient
 [**ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetCommunicationsendersV1**](ObjectRejectedoffertopurchaseAPI.md#ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetCommunicationsendersV1) | **GET** /1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/getCommunicationsenders | Retrieve Rejectedoffertopurchase&#39;s Communicationsender
+[**ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetDocumenttypechecklistV1**](ObjectRejectedoffertopurchaseAPI.md#ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetDocumenttypechecklistV1) | **GET** /1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetListV1**](ObjectRejectedoffertopurchaseAPI.md#ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetListV1) | **GET** /1/object/rejectedoffertopurchase/getList | Retrieve Rejectedoffertopurchase list
 [**ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseImportIntoEDMV1**](ObjectRejectedoffertopurchaseAPI.md#ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseImportIntoEDMV1) | **POST** /1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/importIntoEDM | Import attachments into the Rejectedoffertopurchase
+[**ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseSyncDocumenttypechecklistV1**](ObjectRejectedoffertopurchaseAPI.md#ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseSyncDocumenttypechecklistV1) | **POST** /1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseBatchDownloadV1**
@@ -198,6 +200,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+rejectedoffertopurchase_get_documenttypechecklist_v1_response_t* ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiRejectedoffertopurchaseID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiRejectedoffertopurchaseID** | **int \*** |  | 
+
+### Return type
+
+[rejectedoffertopurchase_get_documenttypechecklist_v1_response_t](rejectedoffertopurchase_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetListV1**
 ```c
 // Retrieve Rejectedoffertopurchase list
@@ -252,6 +283,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [rejectedoffertopurchase_import_into_edm_v1_response_t](rejectedoffertopurchase_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+rejectedoffertopurchase_sync_documenttypechecklist_v1_response_t* ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiRejectedoffertopurchaseID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiRejectedoffertopurchaseID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[rejectedoffertopurchase_sync_documenttypechecklist_v1_response_t](rejectedoffertopurchase_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

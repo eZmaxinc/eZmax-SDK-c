@@ -33,6 +33,7 @@
 #include "../model/ezsignfolder_get_communication_list_v1_response.h"
 #include "../model/ezsignfolder_get_communicationrecipients_v1_response.h"
 #include "../model/ezsignfolder_get_communicationsenders_v1_response.h"
+#include "../model/ezsignfolder_get_documenttypechecklist_v1_response.h"
 #include "../model/ezsignfolder_get_ezsignannotations_v1_response.h"
 #include "../model/ezsignfolder_get_ezsigndocuments_v1_response.h"
 #include "../model/ezsignfolder_get_ezsigndocuments_v2_response.h"
@@ -60,6 +61,7 @@
 #include "../model/ezsignfolder_send_v1_response.h"
 #include "../model/ezsignfolder_send_v3_request.h"
 #include "../model/ezsignfolder_send_v3_response.h"
+#include "../model/ezsignfolder_sync_documenttypechecklist_v1_response.h"
 #include "../model/ezsignfolder_unsend_v1_response.h"
 #include "../model/header_accept_language.h"
 #include "../model/object.h"
@@ -238,6 +240,12 @@ ezsignfolder_get_communicationsenders_v1_response_t*
 ObjectEzsignfolderAPI_ezsignfolderGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiEzsignfolderID);
 
 
+// Retrieve Document type checklist
+//
+ezsignfolder_get_documenttypechecklist_v1_response_t*
+ObjectEzsignfolderAPI_ezsignfolderGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiEzsignfolderID);
+
+
 // Retrieve an existing Ezsignfolder's Ezsignannotations
 //
 // 
@@ -392,6 +400,12 @@ ObjectEzsignfolderAPI_ezsignfolderSendV1(apiClient_t *apiClient, int *pkiEzsignf
 //
 ezsignfolder_send_v3_response_t*
 ObjectEzsignfolderAPI_ezsignfolderSendV3(apiClient_t *apiClient, int *pkiEzsignfolderID, ezsignfolder_send_v3_request_t *ezsignfolder_send_v3_request);
+
+
+// Synchronize Document type checklist
+//
+ezsignfolder_sync_documenttypechecklist_v1_response_t*
+ObjectEzsignfolderAPI_ezsignfolderSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiEzsignfolderID, object_t *body);
 
 
 // Unsend the Ezsignfolder

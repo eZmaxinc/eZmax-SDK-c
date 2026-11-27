@@ -15,21 +15,16 @@
 
 typedef struct discussion_improve_message_v1_request_t discussion_improve_message_v1_request_t;
 
-#include "field_e_discussion_robot.h"
 
 
 
 typedef struct discussion_improve_message_v1_request_t {
-    int *fki_discussion_id; //numeric
-    ezmax_api_definition__full_field_e_discussion_robot__e e_discussion_robot; //referenced enum
     char *t_discussion_message; // string
 
     int _library_owned; // Is the library responsible for freeing this object?
 } discussion_improve_message_v1_request_t;
 
 __attribute__((deprecated)) discussion_improve_message_v1_request_t *discussion_improve_message_v1_request_create(
-    int *fki_discussion_id,
-    ezmax_api_definition__full_field_e_discussion_robot__e e_discussion_robot,
     char *t_discussion_message
 );
 

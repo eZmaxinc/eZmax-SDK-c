@@ -1,7 +1,7 @@
 /*
  * discussion_improve_message_v1_response_m_payload.h
  *
- * Payload for POST /1/object/discussion
+ * Payload for POST /1/object/discussion/improveMessage
  */
 
 #ifndef _discussion_improve_message_v1_response_m_payload_H_
@@ -19,13 +19,13 @@ typedef struct discussion_improve_message_v1_response_m_payload_t discussion_imp
 
 
 typedef struct discussion_improve_message_v1_response_m_payload_t {
-    list_t *a_pki_discussion_id; //primitive container
+    char *t_discussion_message; // string
 
     int _library_owned; // Is the library responsible for freeing this object?
 } discussion_improve_message_v1_response_m_payload_t;
 
 __attribute__((deprecated)) discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v1_response_m_payload_create(
-    list_t *a_pki_discussion_id
+    char *t_discussion_message
 );
 
 void discussion_improve_message_v1_response_m_payload_free(discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v1_response_m_payload);

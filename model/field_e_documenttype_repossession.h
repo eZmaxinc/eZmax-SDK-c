@@ -1,7 +1,7 @@
 /*
  * field_e_documenttype_repossession.h
  *
- * The repossession of the Documenttype
+ * Whether the document type applies to repossession transactions
  */
 
 #ifndef _field_e_documenttype_repossession_H_

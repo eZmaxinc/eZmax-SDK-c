@@ -10,8 +10,10 @@ Method | HTTP request | Description
 [**ObjectInscriptiontempAPI_inscriptiontempGetCommunicationListV1**](ObjectInscriptiontempAPI.md#ObjectInscriptiontempAPI_inscriptiontempGetCommunicationListV1) | **GET** /1/object/inscriptiontemp/{pkiInscriptiontempID}/getCommunicationList | Retrieve Communication list
 [**ObjectInscriptiontempAPI_inscriptiontempGetCommunicationrecipientsV1**](ObjectInscriptiontempAPI.md#ObjectInscriptiontempAPI_inscriptiontempGetCommunicationrecipientsV1) | **GET** /1/object/inscriptiontemp/{pkiInscriptiontempID}/getCommunicationrecipients | Retrieve Inscriptiontemp&#39;s Communicationrecipient
 [**ObjectInscriptiontempAPI_inscriptiontempGetCommunicationsendersV1**](ObjectInscriptiontempAPI.md#ObjectInscriptiontempAPI_inscriptiontempGetCommunicationsendersV1) | **GET** /1/object/inscriptiontemp/{pkiInscriptiontempID}/getCommunicationsenders | Retrieve Inscriptiontemp&#39;s Communicationsender
+[**ObjectInscriptiontempAPI_inscriptiontempGetDocumenttypechecklistV1**](ObjectInscriptiontempAPI.md#ObjectInscriptiontempAPI_inscriptiontempGetDocumenttypechecklistV1) | **GET** /1/object/inscriptiontemp/{pkiInscriptiontempID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectInscriptiontempAPI_inscriptiontempGetListV1**](ObjectInscriptiontempAPI.md#ObjectInscriptiontempAPI_inscriptiontempGetListV1) | **GET** /1/object/inscriptiontemp/getList | Retrieve Inscriptiontemp list
 [**ObjectInscriptiontempAPI_inscriptiontempImportIntoEDMV1**](ObjectInscriptiontempAPI.md#ObjectInscriptiontempAPI_inscriptiontempImportIntoEDMV1) | **POST** /1/object/inscriptiontemp/{pkiInscriptiontempID}/importIntoEDM | Import attachments into the Inscriptiontemp
+[**ObjectInscriptiontempAPI_inscriptiontempSyncDocumenttypechecklistV1**](ObjectInscriptiontempAPI.md#ObjectInscriptiontempAPI_inscriptiontempSyncDocumenttypechecklistV1) | **POST** /1/object/inscriptiontemp/{pkiInscriptiontempID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectInscriptiontempAPI_inscriptiontempBatchDownloadV1**
@@ -198,6 +200,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectInscriptiontempAPI_inscriptiontempGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+inscriptiontemp_get_documenttypechecklist_v1_response_t* ObjectInscriptiontempAPI_inscriptiontempGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptiontempID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiInscriptiontempID** | **int \*** |  | 
+
+### Return type
+
+[inscriptiontemp_get_documenttypechecklist_v1_response_t](inscriptiontemp_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectInscriptiontempAPI_inscriptiontempGetListV1**
 ```c
 // Retrieve Inscriptiontemp list
@@ -252,6 +283,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [inscriptiontemp_import_into_edm_v1_response_t](inscriptiontemp_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectInscriptiontempAPI_inscriptiontempSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+inscriptiontemp_sync_documenttypechecklist_v1_response_t* ObjectInscriptiontempAPI_inscriptiontempSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptiontempID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiInscriptiontempID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[inscriptiontemp_sync_documenttypechecklist_v1_response_t](inscriptiontemp_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

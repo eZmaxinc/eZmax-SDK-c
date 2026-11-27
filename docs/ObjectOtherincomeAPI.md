@@ -10,8 +10,10 @@ Method | HTTP request | Description
 [**ObjectOtherincomeAPI_otherincomeGetCommunicationListV1**](ObjectOtherincomeAPI.md#ObjectOtherincomeAPI_otherincomeGetCommunicationListV1) | **GET** /1/object/otherincome/{pkiOtherincomeID}/getCommunicationList | Retrieve Communication list
 [**ObjectOtherincomeAPI_otherincomeGetCommunicationrecipientsV1**](ObjectOtherincomeAPI.md#ObjectOtherincomeAPI_otherincomeGetCommunicationrecipientsV1) | **GET** /1/object/otherincome/{pkiOtherincomeID}/getCommunicationrecipients | Retrieve Otherincome&#39;s Communicationrecipient
 [**ObjectOtherincomeAPI_otherincomeGetCommunicationsendersV1**](ObjectOtherincomeAPI.md#ObjectOtherincomeAPI_otherincomeGetCommunicationsendersV1) | **GET** /1/object/otherincome/{pkiOtherincomeID}/getCommunicationsenders | Retrieve Otherincome&#39;s Communicationsender
+[**ObjectOtherincomeAPI_otherincomeGetDocumenttypechecklistV1**](ObjectOtherincomeAPI.md#ObjectOtherincomeAPI_otherincomeGetDocumenttypechecklistV1) | **GET** /1/object/otherincome/{pkiOtherincomeID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectOtherincomeAPI_otherincomeGetListV1**](ObjectOtherincomeAPI.md#ObjectOtherincomeAPI_otherincomeGetListV1) | **GET** /1/object/otherincome/getList | Retrieve Otherincome list
 [**ObjectOtherincomeAPI_otherincomeImportIntoEDMV1**](ObjectOtherincomeAPI.md#ObjectOtherincomeAPI_otherincomeImportIntoEDMV1) | **POST** /1/object/otherincome/{pkiOtherincomeID}/importIntoEDM | Import attachments into the Otherincome
+[**ObjectOtherincomeAPI_otherincomeSyncDocumenttypechecklistV1**](ObjectOtherincomeAPI.md#ObjectOtherincomeAPI_otherincomeSyncDocumenttypechecklistV1) | **POST** /1/object/otherincome/{pkiOtherincomeID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectOtherincomeAPI_otherincomeBatchDownloadV1**
@@ -198,6 +200,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectOtherincomeAPI_otherincomeGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+otherincome_get_documenttypechecklist_v1_response_t* ObjectOtherincomeAPI_otherincomeGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiOtherincomeID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiOtherincomeID** | **int \*** |  | 
+
+### Return type
+
+[otherincome_get_documenttypechecklist_v1_response_t](otherincome_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectOtherincomeAPI_otherincomeGetListV1**
 ```c
 // Retrieve Otherincome list
@@ -252,6 +283,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [otherincome_import_into_edm_v1_response_t](otherincome_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectOtherincomeAPI_otherincomeSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+otherincome_sync_documenttypechecklist_v1_response_t* ObjectOtherincomeAPI_otherincomeSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiOtherincomeID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiOtherincomeID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[otherincome_sync_documenttypechecklist_v1_response_t](otherincome_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

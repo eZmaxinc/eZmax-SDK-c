@@ -10,7 +10,9 @@ Method | HTTP request | Description
 [**ObjectCommissionadvanceAPI_commissionadvanceGetCommunicationListV1**](ObjectCommissionadvanceAPI.md#ObjectCommissionadvanceAPI_commissionadvanceGetCommunicationListV1) | **GET** /1/object/commissionadvance/{pkiCommissionadvanceID}/getCommunicationList | Retrieve Communication list
 [**ObjectCommissionadvanceAPI_commissionadvanceGetCommunicationrecipientsV1**](ObjectCommissionadvanceAPI.md#ObjectCommissionadvanceAPI_commissionadvanceGetCommunicationrecipientsV1) | **GET** /1/object/commissionadvance/{pkiCommissionadvanceID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectCommissionadvanceAPI_commissionadvanceGetCommunicationsendersV1**](ObjectCommissionadvanceAPI.md#ObjectCommissionadvanceAPI_commissionadvanceGetCommunicationsendersV1) | **GET** /1/object/commissionadvance/{pkiCommissionadvanceID}/getCommunicationsenders | Retrieve Communication senders
+[**ObjectCommissionadvanceAPI_commissionadvanceGetDocumenttypechecklistV1**](ObjectCommissionadvanceAPI.md#ObjectCommissionadvanceAPI_commissionadvanceGetDocumenttypechecklistV1) | **GET** /1/object/commissionadvance/{pkiCommissionadvanceID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectCommissionadvanceAPI_commissionadvanceImportIntoEDMV1**](ObjectCommissionadvanceAPI.md#ObjectCommissionadvanceAPI_commissionadvanceImportIntoEDMV1) | **POST** /1/object/commissionadvance/{pkiCommissionadvanceID}/importIntoEDM | Import attachments into the Commissionadvance
+[**ObjectCommissionadvanceAPI_commissionadvanceSyncDocumenttypechecklistV1**](ObjectCommissionadvanceAPI.md#ObjectCommissionadvanceAPI_commissionadvanceSyncDocumenttypechecklistV1) | **POST** /1/object/commissionadvance/{pkiCommissionadvanceID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectCommissionadvanceAPI_commissionadvanceBatchDownloadV1**
@@ -189,6 +191,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectCommissionadvanceAPI_commissionadvanceGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+commissionadvance_get_documenttypechecklist_v1_response_t* ObjectCommissionadvanceAPI_commissionadvanceGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiCommissionadvanceID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiCommissionadvanceID** | **int \*** |  | 
+
+### Return type
+
+[commissionadvance_get_documenttypechecklist_v1_response_t](commissionadvance_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectCommissionadvanceAPI_commissionadvanceImportIntoEDMV1**
 ```c
 // Import attachments into the Commissionadvance
@@ -206,6 +237,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [commissionadvance_import_into_edm_v1_response_t](commissionadvance_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectCommissionadvanceAPI_commissionadvanceSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+commissionadvance_sync_documenttypechecklist_v1_response_t* ObjectCommissionadvanceAPI_commissionadvanceSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiCommissionadvanceID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiCommissionadvanceID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[commissionadvance_sync_documenttypechecklist_v1_response_t](commissionadvance_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

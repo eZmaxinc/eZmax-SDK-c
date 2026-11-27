@@ -645,6 +645,93 @@ end:
 
 }
 
+// Retrieve Document type checklist
+//
+rejectedoffertopurchase_get_documenttypechecklist_v1_response_t*
+ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiRejectedoffertopurchaseID)
+{
+    list_t    *localVarQueryParameters = NULL;
+    list_t    *localVarHeaderParameters = NULL;
+    list_t    *localVarFormParameters = NULL;
+    list_t *localVarHeaderType = list_createList();
+    list_t *localVarContentType = NULL;
+    char      *localVarBodyParameters = NULL;
+    size_t     localVarBodyLength = 0;
+
+    // clear the error code from the previous api call
+    apiClient->response_code = 0;
+
+    // create the path
+    char *localVarPath = strdup("/1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/getDocumenttypechecklist");
+
+
+
+    // Path Params
+    long sizeOfPathParams_pkiRejectedoffertopurchaseID =  + sizeof("{ pkiRejectedoffertopurchaseID }") - 1;
+    if(pkiRejectedoffertopurchaseID == 0){
+        goto end;
+    }
+    char* localVarToReplace_pkiRejectedoffertopurchaseID = malloc(sizeOfPathParams_pkiRejectedoffertopurchaseID);
+    snprintf(localVarToReplace_pkiRejectedoffertopurchaseID, sizeOfPathParams_pkiRejectedoffertopurchaseID, "{%s}", "pkiRejectedoffertopurchaseID");
+
+    char localVarBuff_pkiRejectedoffertopurchaseID[256];
+    snprintf(localVarBuff_pkiRejectedoffertopurchaseID, sizeof localVarBuff_pkiRejectedoffertopurchaseID, "%ld", (long)*pkiRejectedoffertopurchaseID);
+
+    localVarPath = strReplace(localVarPath, localVarToReplace_pkiRejectedoffertopurchaseID, localVarBuff_pkiRejectedoffertopurchaseID);
+
+
+
+    list_addElement(localVarHeaderType,"application/json"); //produces
+    apiClient_invoke(apiClient,
+                    localVarPath,
+                    localVarQueryParameters,
+                    localVarHeaderParameters,
+                    localVarFormParameters,
+                    localVarHeaderType,
+                    localVarContentType,
+                    localVarBodyParameters,
+                    localVarBodyLength,
+                    "GET");
+
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 200) {
+    //    printf("%s\n","Successful response");
+    //}
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 404) {
+    //    printf("%s\n","The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body.");
+    //}
+    //nonprimitive not container
+    rejectedoffertopurchase_get_documenttypechecklist_v1_response_t *elementToReturn = NULL;
+    if(apiClient->response_code >= 200 && apiClient->response_code < 300) {
+        cJSON *ObjectRejectedoffertopurchaseAPIlocalVarJSON = cJSON_Parse(apiClient->dataReceived);
+        elementToReturn = rejectedoffertopurchase_get_documenttypechecklist_v1_response_parseFromJSON(ObjectRejectedoffertopurchaseAPIlocalVarJSON);
+        cJSON_Delete(ObjectRejectedoffertopurchaseAPIlocalVarJSON);
+        if(elementToReturn == NULL) {
+            // return 0;
+        }
+    }
+
+    //return type
+    if (apiClient->dataReceived) {
+        free(apiClient->dataReceived);
+        apiClient->dataReceived = NULL;
+        apiClient->dataReceivedLen = 0;
+    }
+    
+    
+    
+    list_freeList(localVarHeaderType);
+    
+    free(localVarPath);
+    free(localVarToReplace_pkiRejectedoffertopurchaseID);
+    return elementToReturn;
+end:
+    free(localVarPath);
+    return NULL;
+
+}
+
 // Retrieve Rejectedoffertopurchase list
 //
 // 
@@ -928,6 +1015,109 @@ ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseImportIntoEDMV1(apiClien
     if (localVarSingleItemJSON_rejectedoffertopurchase_import_into_edm_v1_request) {
         cJSON_Delete(localVarSingleItemJSON_rejectedoffertopurchase_import_into_edm_v1_request);
         localVarSingleItemJSON_rejectedoffertopurchase_import_into_edm_v1_request = NULL;
+    }
+    free(localVarBodyParameters);
+    return elementToReturn;
+end:
+    free(localVarPath);
+    return NULL;
+
+}
+
+// Synchronize Document type checklist
+//
+rejectedoffertopurchase_sync_documenttypechecklist_v1_response_t*
+ObjectRejectedoffertopurchaseAPI_rejectedoffertopurchaseSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiRejectedoffertopurchaseID, object_t *body)
+{
+    list_t    *localVarQueryParameters = NULL;
+    list_t    *localVarHeaderParameters = NULL;
+    list_t    *localVarFormParameters = NULL;
+    list_t *localVarHeaderType = list_createList();
+    list_t *localVarContentType = list_createList();
+    char      *localVarBodyParameters = NULL;
+    size_t     localVarBodyLength = 0;
+
+    // clear the error code from the previous api call
+    apiClient->response_code = 0;
+
+    // create the path
+    char *localVarPath = strdup("/1/object/rejectedoffertopurchase/{pkiRejectedoffertopurchaseID}/syncDocumenttypechecklist");
+
+
+
+    // Path Params
+    long sizeOfPathParams_pkiRejectedoffertopurchaseID =  + sizeof("{ pkiRejectedoffertopurchaseID }") - 1;
+    if(pkiRejectedoffertopurchaseID == 0){
+        goto end;
+    }
+    char* localVarToReplace_pkiRejectedoffertopurchaseID = malloc(sizeOfPathParams_pkiRejectedoffertopurchaseID);
+    snprintf(localVarToReplace_pkiRejectedoffertopurchaseID, sizeOfPathParams_pkiRejectedoffertopurchaseID, "{%s}", "pkiRejectedoffertopurchaseID");
+
+    char localVarBuff_pkiRejectedoffertopurchaseID[256];
+    snprintf(localVarBuff_pkiRejectedoffertopurchaseID, sizeof localVarBuff_pkiRejectedoffertopurchaseID, "%ld", (long)*pkiRejectedoffertopurchaseID);
+
+    localVarPath = strReplace(localVarPath, localVarToReplace_pkiRejectedoffertopurchaseID, localVarBuff_pkiRejectedoffertopurchaseID);
+
+
+
+
+    // Body Param
+    cJSON *localVarSingleItemJSON_body = NULL;
+    if (body != NULL)
+    {
+        //not string, not binary
+        localVarSingleItemJSON_body = object_convertToJSON(body);
+        localVarBodyParameters = cJSON_Print(localVarSingleItemJSON_body);
+        localVarBodyLength = strlen(localVarBodyParameters);
+    }
+    list_addElement(localVarHeaderType,"application/json"); //produces
+    list_addElement(localVarContentType,"application/json"); //consumes
+    apiClient_invoke(apiClient,
+                    localVarPath,
+                    localVarQueryParameters,
+                    localVarHeaderParameters,
+                    localVarFormParameters,
+                    localVarHeaderType,
+                    localVarContentType,
+                    localVarBodyParameters,
+                    localVarBodyLength,
+                    "POST");
+
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 200) {
+    //    printf("%s\n","Successful response");
+    //}
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 404) {
+    //    printf("%s\n","The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body.");
+    //}
+    //nonprimitive not container
+    rejectedoffertopurchase_sync_documenttypechecklist_v1_response_t *elementToReturn = NULL;
+    if(apiClient->response_code >= 200 && apiClient->response_code < 300) {
+        cJSON *ObjectRejectedoffertopurchaseAPIlocalVarJSON = cJSON_Parse(apiClient->dataReceived);
+        elementToReturn = rejectedoffertopurchase_sync_documenttypechecklist_v1_response_parseFromJSON(ObjectRejectedoffertopurchaseAPIlocalVarJSON);
+        cJSON_Delete(ObjectRejectedoffertopurchaseAPIlocalVarJSON);
+        if(elementToReturn == NULL) {
+            // return 0;
+        }
+    }
+
+    //return type
+    if (apiClient->dataReceived) {
+        free(apiClient->dataReceived);
+        apiClient->dataReceived = NULL;
+        apiClient->dataReceivedLen = 0;
+    }
+    
+    
+    
+    list_freeList(localVarHeaderType);
+    list_freeList(localVarContentType);
+    free(localVarPath);
+    free(localVarToReplace_pkiRejectedoffertopurchaseID);
+    if (localVarSingleItemJSON_body) {
+        cJSON_Delete(localVarSingleItemJSON_body);
+        localVarSingleItemJSON_body = NULL;
     }
     free(localVarBodyParameters);
     return elementToReturn;

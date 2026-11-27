@@ -31,7 +31,6 @@ typedef struct documenttype_list_element_t {
     char *s_documenttype_defaultfilename; // string
     int *b_documenttype_showagent; //boolean
     int *b_documenttype_isactive; //boolean
-    int *b_documenttype_isrequired; //boolean
     int *b_documenttype_sale; //boolean
     int *b_documenttype_rental; //boolean
     int *b_documenttype_reference; //boolean
@@ -59,7 +58,6 @@ __attribute__((deprecated)) documenttype_list_element_t *documenttype_list_eleme
     char *s_documenttype_defaultfilename,
     int *b_documenttype_showagent,
     int *b_documenttype_isactive,
-    int *b_documenttype_isrequired,
     int *b_documenttype_sale,
     int *b_documenttype_rental,
     int *b_documenttype_reference,

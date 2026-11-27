@@ -18,7 +18,7 @@ Method | HTTP request | Description
 ```c
 // Delete an existing attachment
 //
-// Te endpoint allows to delete an attachment.
+// The endpoint allows to delete an attachment.
 //
 attachment_delete_v1_response_t* ObjectAttachmentAPI_attachmentDeleteV1(apiClient_t *apiClient, int *pkiAttachmentID, object_t *body);
 ```
@@ -143,7 +143,7 @@ Name | Type | Description  | Notes
 ```c
 // Restore a deleted attachment
 //
-// The endpoints allows to restore a previously deleted attachment.
+// The endpoint allows to restore a previously deleted attachment.
 //
 attachment_restore_v1_response_t* ObjectAttachmentAPI_attachmentRestoreV1(apiClient_t *apiClient, int *pkiAttachmentID, attachment_restore_v1_request_t *attachment_restore_v1_request);
 ```
@@ -175,7 +175,7 @@ Name | Type | Description  | Notes
 ```c
 // Change attachment document type
 //
-// The endpoint allows to change the checklist document type for an attachment.
+// The endpoint allows to change the document type for an attachment.
 //
 attachment_set_document_type_v1_response_t* ObjectAttachmentAPI_attachmentSetDocumentTypeV1(apiClient_t *apiClient, int *pkiAttachmentID, attachment_set_document_type_v1_request_t *attachment_set_document_type_v1_request);
 ```

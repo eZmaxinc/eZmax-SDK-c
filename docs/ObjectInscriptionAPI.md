@@ -10,11 +10,13 @@ Method | HTTP request | Description
 [**ObjectInscriptionAPI_inscriptionGetCommunicationListV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionGetCommunicationListV1) | **GET** /1/object/inscription/{pkiInscriptionID}/getCommunicationList | Retrieve Communication list
 [**ObjectInscriptionAPI_inscriptionGetCommunicationrecipientsV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionGetCommunicationrecipientsV1) | **GET** /1/object/inscription/{pkiInscriptionID}/getCommunicationrecipients | Retrieve Inscription&#39;s Communicationrecipient
 [**ObjectInscriptionAPI_inscriptionGetCommunicationsendersV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionGetCommunicationsendersV1) | **GET** /1/object/inscription/{pkiInscriptionID}/getCommunicationsenders | Retrieve Inscription&#39;s Communicationsender
+[**ObjectInscriptionAPI_inscriptionGetDocumenttypechecklistV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionGetDocumenttypechecklistV1) | **GET** /1/object/inscription/{pkiInscriptionID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectInscriptionAPI_inscriptionGetInscriptionnotauthenticatedsV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionGetInscriptionnotauthenticatedsV1) | **GET** /1/object/inscription/{pkiInscriptionID}/getInscriptionnotauthenticateds | Retrieve Inscription&#39;s Inscriptionnotauthenticated
 [**ObjectInscriptionAPI_inscriptionGetListV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionGetListV1) | **GET** /1/object/inscription/getList | Retrieve Inscription list
 [**ObjectInscriptionAPI_inscriptionGetObjectV2**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionGetObjectV2) | **GET** /2/object/inscription/{pkiInscriptionID} | Retrieve an existing Inscription
 [**ObjectInscriptionAPI_inscriptionImportIntoEDMV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionImportIntoEDMV1) | **POST** /1/object/inscription/{pkiInscriptionID}/importIntoEDM | Import attachments into the Inscription
 [**ObjectInscriptionAPI_inscriptionPrepareFilesTransferV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionPrepareFilesTransferV1) | **POST** /1/object/inscription/{pkiInscriptionID}/prepareFilesTransfer | Prepares file transfer into EDM
+[**ObjectInscriptionAPI_inscriptionSyncDocumenttypechecklistV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionSyncDocumenttypechecklistV1) | **POST** /1/object/inscription/{pkiInscriptionID}/syncDocumenttypechecklist | Synchronize Document type checklist
 [**ObjectInscriptionAPI_inscriptionSynchronizationDocumenttypeV1**](ObjectInscriptionAPI.md#ObjectInscriptionAPI_inscriptionSynchronizationDocumenttypeV1) | **POST** /1/object/inscription/{pkiInscriptionID}/synchronizationDocumenttype | Synchronization of the Documenttype in the Inscription
 
 
@@ -204,6 +206,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectInscriptionAPI_inscriptionGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+inscription_get_documenttypechecklist_v1_response_t* ObjectInscriptionAPI_inscriptionGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptionID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiInscriptionID** | **int \*** |  | 
+
+### Return type
+
+[inscription_get_documenttypechecklist_v1_response_t](inscription_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectInscriptionAPI_inscriptionGetInscriptionnotauthenticatedsV1**
 ```c
 // Retrieve Inscription's Inscriptionnotauthenticated
@@ -350,6 +381,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [inscription_prepare_files_transfer_v1_response_t](inscription_prepare_files_transfer_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectInscriptionAPI_inscriptionSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+inscription_sync_documenttypechecklist_v1_response_t* ObjectInscriptionAPI_inscriptionSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptionID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiInscriptionID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[inscription_sync_documenttypechecklist_v1_response_t](inscription_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

@@ -10,8 +10,10 @@ Method | HTTP request | Description
 [**ObjectLeadAPI_leadGetCommunicationListV1**](ObjectLeadAPI.md#ObjectLeadAPI_leadGetCommunicationListV1) | **GET** /1/object/lead/{pkiLeadID}/getCommunicationList | Retrieve Communication list
 [**ObjectLeadAPI_leadGetCommunicationrecipientsV1**](ObjectLeadAPI.md#ObjectLeadAPI_leadGetCommunicationrecipientsV1) | **GET** /1/object/lead/{pkiLeadID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectLeadAPI_leadGetCommunicationsendersV1**](ObjectLeadAPI.md#ObjectLeadAPI_leadGetCommunicationsendersV1) | **GET** /1/object/lead/{pkiLeadID}/getCommunicationsenders | Retrieve Communication senders
+[**ObjectLeadAPI_leadGetDocumenttypechecklistV1**](ObjectLeadAPI.md#ObjectLeadAPI_leadGetDocumenttypechecklistV1) | **GET** /1/object/lead/{pkiLeadID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectLeadAPI_leadGetListV1**](ObjectLeadAPI.md#ObjectLeadAPI_leadGetListV1) | **GET** /1/object/lead/getList | Retrieve Lead list
 [**ObjectLeadAPI_leadImportIntoEDMV1**](ObjectLeadAPI.md#ObjectLeadAPI_leadImportIntoEDMV1) | **POST** /1/object/lead/{pkiLeadID}/importIntoEDM | Import attachments into the Lead
+[**ObjectLeadAPI_leadSyncDocumenttypechecklistV1**](ObjectLeadAPI.md#ObjectLeadAPI_leadSyncDocumenttypechecklistV1) | **POST** /1/object/lead/{pkiLeadID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectLeadAPI_leadBatchDownloadV1**
@@ -190,6 +192,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectLeadAPI_leadGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+lead_get_documenttypechecklist_v1_response_t* ObjectLeadAPI_leadGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiLeadID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiLeadID** | **int \*** |  | 
+
+### Return type
+
+[lead_get_documenttypechecklist_v1_response_t](lead_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectLeadAPI_leadGetListV1**
 ```c
 // Retrieve Lead list
@@ -244,6 +275,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [lead_import_into_edm_v1_response_t](lead_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectLeadAPI_leadSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+lead_sync_documenttypechecklist_v1_response_t* ObjectLeadAPI_leadSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiLeadID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiLeadID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[lead_sync_documenttypechecklist_v1_response_t](lead_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

@@ -13,10 +13,13 @@
 #include "../model/customer_get_communication_list_v1_response.h"
 #include "../model/customer_get_communicationrecipients_v1_response.h"
 #include "../model/customer_get_communicationsenders_v1_response.h"
+#include "../model/customer_get_documenttypechecklist_v1_response.h"
 #include "../model/customer_get_object_v2_response.h"
 #include "../model/customer_import_into_edm_v1_request.h"
 #include "../model/customer_import_into_edm_v1_response.h"
+#include "../model/customer_sync_documenttypechecklist_v1_response.h"
 #include "../model/header_accept_language.h"
+#include "../model/object.h"
 
 // Enum SSELECTOR for ObjectCustomerAPI_customerGetAutocompleteV2
 typedef enum  { ezmax_api_definition__full_customerGetAutocompleteV2_SSELECTOR_NULL = 0, ezmax_api_definition__full_customerGetAutocompleteV2_SSELECTOR_All } ezmax_api_definition__full_customerGetAutocompleteV2_sSelector_e;
@@ -72,6 +75,12 @@ customer_get_communicationsenders_v1_response_t*
 ObjectCustomerAPI_customerGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiCustomerID);
 
 
+// Retrieve Document type checklist
+//
+customer_get_documenttypechecklist_v1_response_t*
+ObjectCustomerAPI_customerGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiCustomerID);
+
+
 // Retrieve an existing Customer
 //
 // 
@@ -86,5 +95,11 @@ ObjectCustomerAPI_customerGetObjectV2(apiClient_t *apiClient, int *pkiCustomerID
 //
 customer_import_into_edm_v1_response_t*
 ObjectCustomerAPI_customerImportIntoEDMV1(apiClient_t *apiClient, int *pkiCustomerID, customer_import_into_edm_v1_request_t *customer_import_into_edm_v1_request);
+
+
+// Synchronize Document type checklist
+//
+customer_sync_documenttypechecklist_v1_response_t*
+ObjectCustomerAPI_customerSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiCustomerID, object_t *body);
 
 

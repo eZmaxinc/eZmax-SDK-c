@@ -10,8 +10,10 @@ Method | HTTP request | Description
 [**ObjectSupplierAPI_supplierGetCommunicationListV1**](ObjectSupplierAPI.md#ObjectSupplierAPI_supplierGetCommunicationListV1) | **GET** /1/object/supplier/{pkiSupplierID}/getCommunicationList | Retrieve Communication list
 [**ObjectSupplierAPI_supplierGetCommunicationrecipientsV1**](ObjectSupplierAPI.md#ObjectSupplierAPI_supplierGetCommunicationrecipientsV1) | **GET** /1/object/supplier/{pkiSupplierID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectSupplierAPI_supplierGetCommunicationsendersV1**](ObjectSupplierAPI.md#ObjectSupplierAPI_supplierGetCommunicationsendersV1) | **GET** /1/object/supplier/{pkiSupplierID}/getCommunicationsenders | Retrieve Communication senders
+[**ObjectSupplierAPI_supplierGetDocumenttypechecklistV1**](ObjectSupplierAPI.md#ObjectSupplierAPI_supplierGetDocumenttypechecklistV1) | **GET** /1/object/supplier/{pkiSupplierID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectSupplierAPI_supplierGetListV1**](ObjectSupplierAPI.md#ObjectSupplierAPI_supplierGetListV1) | **GET** /1/object/supplier/getList | Retrieve Supplier list
 [**ObjectSupplierAPI_supplierImportIntoEDMV1**](ObjectSupplierAPI.md#ObjectSupplierAPI_supplierImportIntoEDMV1) | **POST** /1/object/supplier/{pkiSupplierID}/importIntoEDM | Import attachments into the Supplier
+[**ObjectSupplierAPI_supplierSyncDocumenttypechecklistV1**](ObjectSupplierAPI.md#ObjectSupplierAPI_supplierSyncDocumenttypechecklistV1) | **POST** /1/object/supplier/{pkiSupplierID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectSupplierAPI_supplierBatchDownloadV1**
@@ -190,6 +192,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectSupplierAPI_supplierGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+supplier_get_documenttypechecklist_v1_response_t* ObjectSupplierAPI_supplierGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiSupplierID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiSupplierID** | **int \*** |  | 
+
+### Return type
+
+[supplier_get_documenttypechecklist_v1_response_t](supplier_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectSupplierAPI_supplierGetListV1**
 ```c
 // Retrieve Supplier list
@@ -244,6 +275,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [supplier_import_into_edm_v1_response_t](supplier_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectSupplierAPI_supplierSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+supplier_sync_documenttypechecklist_v1_response_t* ObjectSupplierAPI_supplierSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiSupplierID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiSupplierID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[supplier_sync_documenttypechecklist_v1_response_t](supplier_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

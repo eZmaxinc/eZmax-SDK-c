@@ -4,14 +4,14 @@ All URIs are relative to *https://prod.api.appcluster01.ca-central-1.ezmax.com/r
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1**](ExternalEzmaxpartnerAPI.md#ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1) | **POST** /1/external/ezmaxpartner/subscribe | Subscribe to an Ezmaxparnerproductstage
+[**ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1**](ExternalEzmaxpartnerAPI.md#ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1) | **POST** /1/external/ezmaxpartner/subscribe | Subscribe to an Ezmaxpartnerproductstage
 
 
 # **ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1**
 ```c
-// Subscribe to an Ezmaxparnerproductstage
+// Subscribe to an Ezmaxpartnerproductstage
 //
-// Subscribe to an Ezmaxparnerproductstage
+// Subscribe to an Ezmaxpartnerproductstage
 //
 ezmaxpartner_subscribe_v1_response_t* ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1(apiClient_t *apiClient, ezmaxpartner_subscribe_v1_request_t *ezmaxpartner_subscribe_v1_request);
 ```

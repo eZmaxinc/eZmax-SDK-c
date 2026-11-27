@@ -12,7 +12,6 @@ static documenttype_response_compound_t *documenttype_response_compound_create_i
     char *s_documenttype_defaultfilename,
     int *b_documenttype_showagent,
     int *b_documenttype_isactive,
-    int *b_documenttype_isrequired,
     int *b_documenttype_sale,
     int *b_documenttype_rental,
     int *b_documenttype_reference,
@@ -44,7 +43,6 @@ static documenttype_response_compound_t *documenttype_response_compound_create_i
     documenttype_response_compound_local_var->s_documenttype_defaultfilename = s_documenttype_defaultfilename;
     documenttype_response_compound_local_var->b_documenttype_showagent = b_documenttype_showagent;
     documenttype_response_compound_local_var->b_documenttype_isactive = b_documenttype_isactive;
-    documenttype_response_compound_local_var->b_documenttype_isrequired = b_documenttype_isrequired;
     documenttype_response_compound_local_var->b_documenttype_sale = b_documenttype_sale;
     documenttype_response_compound_local_var->b_documenttype_rental = b_documenttype_rental;
     documenttype_response_compound_local_var->b_documenttype_reference = b_documenttype_reference;
@@ -73,7 +71,6 @@ __attribute__((deprecated)) documenttype_response_compound_t *documenttype_respo
     char *s_documenttype_defaultfilename,
     int *b_documenttype_showagent,
     int *b_documenttype_isactive,
-    int *b_documenttype_isrequired,
     int *b_documenttype_sale,
     int *b_documenttype_rental,
     int *b_documenttype_reference,
@@ -107,11 +104,6 @@ __attribute__((deprecated)) documenttype_response_compound_t *documenttype_respo
     if (b_documenttype_isactive) {
         b_documenttype_isactive_copy = malloc(sizeof(int));
         if (b_documenttype_isactive_copy) *b_documenttype_isactive_copy = *b_documenttype_isactive;
-    }
-    int *b_documenttype_isrequired_copy = NULL;
-    if (b_documenttype_isrequired) {
-        b_documenttype_isrequired_copy = malloc(sizeof(int));
-        if (b_documenttype_isrequired_copy) *b_documenttype_isrequired_copy = *b_documenttype_isrequired;
     }
     int *b_documenttype_sale_copy = NULL;
     if (b_documenttype_sale) {
@@ -170,7 +162,6 @@ __attribute__((deprecated)) documenttype_response_compound_t *documenttype_respo
         s_documenttype_defaultfilename,
         b_documenttype_showagent_copy,
         b_documenttype_isactive_copy,
-        b_documenttype_isrequired_copy,
         b_documenttype_sale_copy,
         b_documenttype_rental_copy,
         b_documenttype_reference_copy,
@@ -194,7 +185,6 @@ __attribute__((deprecated)) documenttype_response_compound_t *documenttype_respo
         free(pki_documenttype_id_copy);
         free(b_documenttype_showagent_copy);
         free(b_documenttype_isactive_copy);
-        free(b_documenttype_isrequired_copy);
         free(b_documenttype_sale_copy);
         free(b_documenttype_rental_copy);
         free(b_documenttype_reference_copy);
@@ -237,10 +227,6 @@ void documenttype_response_compound_free(documenttype_response_compound_t *docum
     if (documenttype_response_compound->b_documenttype_isactive) {
         free(documenttype_response_compound->b_documenttype_isactive);
         documenttype_response_compound->b_documenttype_isactive = NULL;
-    }
-    if (documenttype_response_compound->b_documenttype_isrequired) {
-        free(documenttype_response_compound->b_documenttype_isrequired);
-        documenttype_response_compound->b_documenttype_isrequired = NULL;
     }
     if (documenttype_response_compound->b_documenttype_sale) {
         free(documenttype_response_compound->b_documenttype_sale);
@@ -355,15 +341,6 @@ cJSON *documenttype_response_compound_convertToJSON(documenttype_response_compou
         goto fail;
     }
     if(cJSON_AddBoolToObject(item, "bDocumenttypeIsactive", *documenttype_response_compound->b_documenttype_isactive) == NULL) {
-    goto fail; //Bool
-    }
-
-
-    // documenttype_response_compound->b_documenttype_isrequired
-    if (!documenttype_response_compound->b_documenttype_isrequired) {
-        goto fail;
-    }
-    if(cJSON_AddBoolToObject(item, "bDocumenttypeIsrequired", *documenttype_response_compound->b_documenttype_isrequired) == NULL) {
     goto fail; //Bool
     }
 
@@ -585,9 +562,6 @@ documenttype_response_compound_t *documenttype_response_compound_parseFromJSON(c
     // define the local variable for documenttype_response_compound->b_documenttype_isactive
     int *b_documenttype_isactive_local_var = NULL;
 
-    // define the local variable for documenttype_response_compound->b_documenttype_isrequired
-    int *b_documenttype_isrequired_local_var = NULL;
-
     // define the local variable for documenttype_response_compound->b_documenttype_sale
     int *b_documenttype_sale_local_var = NULL;
 
@@ -743,27 +717,6 @@ documenttype_response_compound_t *documenttype_response_compound_parseFromJSON(c
         goto end;
     }
     *b_documenttype_isactive_local_var = b_documenttype_isactive->valueint;
-
-    // documenttype_response_compound->b_documenttype_isrequired
-    cJSON *b_documenttype_isrequired = cJSON_GetObjectItemCaseSensitive(documenttype_response_compoundJSON, "bDocumenttypeIsrequired");
-    if (cJSON_IsNull(b_documenttype_isrequired)) {
-        b_documenttype_isrequired = NULL;
-    }
-    if (!b_documenttype_isrequired) {
-        goto end;
-    }
-
-    
-    if(!cJSON_IsBool(b_documenttype_isrequired))
-    {
-    goto end; //Bool
-    }
-    b_documenttype_isrequired_local_var = malloc(sizeof(int));
-    if(!b_documenttype_isrequired_local_var)
-    {
-        goto end;
-    }
-    *b_documenttype_isrequired_local_var = b_documenttype_isrequired->valueint;
 
     // documenttype_response_compound->b_documenttype_sale
     cJSON *b_documenttype_sale = cJSON_GetObjectItemCaseSensitive(documenttype_response_compoundJSON, "bDocumenttypeSale");
@@ -1049,7 +1002,6 @@ documenttype_response_compound_t *documenttype_response_compound_parseFromJSON(c
         s_documenttype_defaultfilename_local_str,
         b_documenttype_showagent_local_var,
         b_documenttype_isactive_local_var,
-        b_documenttype_isrequired_local_var,
         b_documenttype_sale_local_var,
         b_documenttype_rental_local_var,
         b_documenttype_reference_local_var,
@@ -1098,10 +1050,6 @@ end:
     if (b_documenttype_isactive_local_var) {
         free(b_documenttype_isactive_local_var);
         b_documenttype_isactive_local_var = NULL;
-    }
-    if (b_documenttype_isrequired_local_var) {
-        free(b_documenttype_isrequired_local_var);
-        b_documenttype_isrequired_local_var = NULL;
     }
     if (b_documenttype_sale_local_var) {
         free(b_documenttype_sale_local_var);

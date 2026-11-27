@@ -1,7 +1,7 @@
 /*
  * field_e_documenttype_statusdefault.h
  *
- * The statusdefault of the Documenttype
+ * The default status requirement for the document type
  */
 
 #ifndef _field_e_documenttype_statusdefault_H_
@@ -18,7 +18,7 @@ typedef struct field_e_documenttype_statusdefault_t field_e_documenttype_statusd
 
 // Enum  for field_e_documenttype_statusdefault
 
-typedef enum { ezmax_api_definition__full_field_e_documenttype_statusdefault__NULL = 0, ezmax_api_definition__full_field_e_documenttype_statusdefault__Not required, ezmax_api_definition__full_field_e_documenttype_statusdefault__Required } ezmax_api_definition__full_field_e_documenttype_statusdefault__e;
+typedef enum { ezmax_api_definition__full_field_e_documenttype_statusdefault__NULL = 0, ezmax_api_definition__full_field_e_documenttype_statusdefault__Not required, ezmax_api_definition__full_field_e_documenttype_statusdefault__Required, ezmax_api_definition__full_field_e_documenttype_statusdefault__Mandatory } ezmax_api_definition__full_field_e_documenttype_statusdefault__e;
 
 char* field_e_documenttype_statusdefault_field_e_documenttype_statusdefault_ToString(ezmax_api_definition__full_field_e_documenttype_statusdefault__e field_e_documenttype_statusdefault);
 

@@ -1,7 +1,7 @@
 /*
  * field_e_documenttype_transactiontype.h
  *
- * The transactiontype of the Documenttype
+ * The transaction type for which the document is applicable
  */
 
 #ifndef _field_e_documenttype_transactiontype_H_

@@ -1,7 +1,7 @@
 /*
  * field_e_documenttype_salebyowner.h
  *
- * The salebyowner of the Documenttype
+ * Whether the document type applies to sale by owner transactions
  */
 
 #ifndef _field_e_documenttype_salebyowner_H_

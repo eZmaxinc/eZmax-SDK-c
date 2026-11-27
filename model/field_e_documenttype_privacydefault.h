@@ -1,7 +1,7 @@
 /*
  * field_e_documenttype_privacydefault.h
  *
- * The privacydefault of the Documenttype
+ * The default privacy setting for the document type
  */
 
 #ifndef _field_e_documenttype_privacydefault_H_

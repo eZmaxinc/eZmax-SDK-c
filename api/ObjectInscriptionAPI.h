@@ -13,6 +13,7 @@
 #include "../model/inscription_get_communication_list_v1_response.h"
 #include "../model/inscription_get_communicationrecipients_v1_response.h"
 #include "../model/inscription_get_communicationsenders_v1_response.h"
+#include "../model/inscription_get_documenttypechecklist_v1_response.h"
 #include "../model/inscription_get_inscriptionnotauthenticateds_v1_response.h"
 #include "../model/inscription_get_list_v1_response.h"
 #include "../model/inscription_get_object_v2_response.h"
@@ -20,6 +21,7 @@
 #include "../model/inscription_import_into_edm_v1_response.h"
 #include "../model/inscription_prepare_files_transfer_v1_request.h"
 #include "../model/inscription_prepare_files_transfer_v1_response.h"
+#include "../model/inscription_sync_documenttypechecklist_v1_response.h"
 #include "../model/inscription_synchronization_documenttype_v1_response.h"
 #include "../model/object.h"
 
@@ -76,6 +78,12 @@ inscription_get_communicationsenders_v1_response_t*
 ObjectInscriptionAPI_inscriptionGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiInscriptionID);
 
 
+// Retrieve Document type checklist
+//
+inscription_get_documenttypechecklist_v1_response_t*
+ObjectInscriptionAPI_inscriptionGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptionID);
+
+
 // Retrieve Inscription's Inscriptionnotauthenticated
 //
 inscription_get_inscriptionnotauthenticateds_v1_response_t*
@@ -112,6 +120,12 @@ ObjectInscriptionAPI_inscriptionImportIntoEDMV1(apiClient_t *apiClient, int *pki
 //
 inscription_prepare_files_transfer_v1_response_t*
 ObjectInscriptionAPI_inscriptionPrepareFilesTransferV1(apiClient_t *apiClient, int *pkiInscriptionID, inscription_prepare_files_transfer_v1_request_t *inscription_prepare_files_transfer_v1_request);
+
+
+// Synchronize Document type checklist
+//
+inscription_sync_documenttypechecklist_v1_response_t*
+ObjectInscriptionAPI_inscriptionSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInscriptionID, object_t *body);
 
 
 // Synchronization of the Documenttype in the Inscription

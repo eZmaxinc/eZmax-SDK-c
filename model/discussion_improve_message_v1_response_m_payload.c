@@ -6,7 +6,7 @@
 
 
 static discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v1_response_m_payload_create_internal(
-    list_t *a_pki_discussion_id
+    char *t_discussion_message
     ) {
     discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v1_response_m_payload_local_var = malloc(sizeof(discussion_improve_message_v1_response_m_payload_t));
     if (!discussion_improve_message_v1_response_m_payload_local_var) {
@@ -14,15 +14,15 @@ static discussion_improve_message_v1_response_m_payload_t *discussion_improve_me
     }
     memset(discussion_improve_message_v1_response_m_payload_local_var, 0, sizeof(discussion_improve_message_v1_response_m_payload_t));
     discussion_improve_message_v1_response_m_payload_local_var->_library_owned = 1;
-    discussion_improve_message_v1_response_m_payload_local_var->a_pki_discussion_id = a_pki_discussion_id;
+    discussion_improve_message_v1_response_m_payload_local_var->t_discussion_message = t_discussion_message;
     return discussion_improve_message_v1_response_m_payload_local_var;
 }
 
 __attribute__((deprecated)) discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v1_response_m_payload_create(
-    list_t *a_pki_discussion_id
+    char *t_discussion_message
     ) {
     discussion_improve_message_v1_response_m_payload_t *result = discussion_improve_message_v1_response_m_payload_create_internal (
-        a_pki_discussion_id
+        t_discussion_message
         );
     if (!result) {
     }
@@ -38,12 +38,9 @@ void discussion_improve_message_v1_response_m_payload_free(discussion_improve_me
         return ;
     }
     listEntry_t *listEntry;
-    if (discussion_improve_message_v1_response_m_payload->a_pki_discussion_id) {
-        list_ForEach(listEntry, discussion_improve_message_v1_response_m_payload->a_pki_discussion_id) {
-            free(listEntry->data);
-        }
-        list_freeList(discussion_improve_message_v1_response_m_payload->a_pki_discussion_id);
-        discussion_improve_message_v1_response_m_payload->a_pki_discussion_id = NULL;
+    if (discussion_improve_message_v1_response_m_payload->t_discussion_message) {
+        free(discussion_improve_message_v1_response_m_payload->t_discussion_message);
+        discussion_improve_message_v1_response_m_payload->t_discussion_message = NULL;
     }
     free(discussion_improve_message_v1_response_m_payload);
 }
@@ -51,21 +48,12 @@ void discussion_improve_message_v1_response_m_payload_free(discussion_improve_me
 cJSON *discussion_improve_message_v1_response_m_payload_convertToJSON(discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v1_response_m_payload) {
     cJSON *item = cJSON_CreateObject();
 
-    // discussion_improve_message_v1_response_m_payload->a_pki_discussion_id
-    if (!discussion_improve_message_v1_response_m_payload->a_pki_discussion_id) {
+    // discussion_improve_message_v1_response_m_payload->t_discussion_message
+    if (!discussion_improve_message_v1_response_m_payload->t_discussion_message) {
         goto fail;
     }
-    cJSON *a_pki_discussion_id = cJSON_AddArrayToObject(item, "a_pkiDiscussionID");
-    if(a_pki_discussion_id == NULL) {
-        goto fail; //primitive container
-    }
-
-    listEntry_t *a_pki_discussion_idListEntry;
-    list_ForEach(a_pki_discussion_idListEntry, discussion_improve_message_v1_response_m_payload->a_pki_discussion_id) {
-    if(cJSON_AddNumberToObject(a_pki_discussion_id, "", *(double *)a_pki_discussion_idListEntry->data) == NULL)
-    {
-        goto fail;
-    }
+    if(cJSON_AddStringToObject(item, "tDiscussionMessage", discussion_improve_message_v1_response_m_payload->t_discussion_message) == NULL) {
+    goto fail; //String
     }
 
     return item;
@@ -80,44 +68,28 @@ discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v
 
     discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v1_response_m_payload_local_var = NULL;
 
-    // define the local list for discussion_improve_message_v1_response_m_payload->a_pki_discussion_id
-    list_t *a_pki_discussion_idList = NULL;
+    char *t_discussion_message_local_str = NULL;
 
-    // discussion_improve_message_v1_response_m_payload->a_pki_discussion_id
-    cJSON *a_pki_discussion_id = cJSON_GetObjectItemCaseSensitive(discussion_improve_message_v1_response_m_payloadJSON, "a_pkiDiscussionID");
-    if (cJSON_IsNull(a_pki_discussion_id)) {
-        a_pki_discussion_id = NULL;
+    // discussion_improve_message_v1_response_m_payload->t_discussion_message
+    cJSON *t_discussion_message = cJSON_GetObjectItemCaseSensitive(discussion_improve_message_v1_response_m_payloadJSON, "tDiscussionMessage");
+    if (cJSON_IsNull(t_discussion_message)) {
+        t_discussion_message = NULL;
     }
-    if (!a_pki_discussion_id) {
+    if (!t_discussion_message) {
         goto end;
     }
 
     
-    cJSON *a_pki_discussion_id_local = NULL;
-    if(!cJSON_IsArray(a_pki_discussion_id)) {
-        goto end;//primitive container
-    }
-    a_pki_discussion_idList = list_createList();
-
-    cJSON_ArrayForEach(a_pki_discussion_id_local, a_pki_discussion_id)
+    if(!cJSON_IsString(t_discussion_message))
     {
-        if(!cJSON_IsNumber(a_pki_discussion_id_local))
-        {
-            goto end;
-        }
-        double *a_pki_discussion_id_local_value = calloc(1, sizeof(double));
-        if(!a_pki_discussion_id_local_value)
-        {
-            goto end;
-        }
-        *a_pki_discussion_id_local_value = a_pki_discussion_id_local->valuedouble;
-        list_addElement(a_pki_discussion_idList , a_pki_discussion_id_local_value);
+    goto end; //String
     }
 
 
+    if (t_discussion_message && !cJSON_IsNull(t_discussion_message)) t_discussion_message_local_str = strdup(t_discussion_message->valuestring);
 
     discussion_improve_message_v1_response_m_payload_local_var = discussion_improve_message_v1_response_m_payload_create_internal (
-        a_pki_discussion_idList
+        t_discussion_message_local_str
         );
 
     if (!discussion_improve_message_v1_response_m_payload_local_var) {
@@ -126,14 +98,9 @@ discussion_improve_message_v1_response_m_payload_t *discussion_improve_message_v
 
     return discussion_improve_message_v1_response_m_payload_local_var;
 end:
-    if (a_pki_discussion_idList) {
-        listEntry_t *listEntry = NULL;
-        list_ForEach(listEntry, a_pki_discussion_idList) {
-            free(listEntry->data);
-            listEntry->data = NULL;
-        }
-        list_freeList(a_pki_discussion_idList);
-        a_pki_discussion_idList = NULL;
+    if (t_discussion_message_local_str) {
+        free(t_discussion_message_local_str);
+        t_discussion_message_local_str = NULL;
     }
     return NULL;
 

@@ -10,7 +10,9 @@ Method | HTTP request | Description
 [**ObjectExternalbrokerAPI_externalbrokerGetCommunicationListV1**](ObjectExternalbrokerAPI.md#ObjectExternalbrokerAPI_externalbrokerGetCommunicationListV1) | **GET** /1/object/externalbroker/{pkiExternalbrokerID}/getCommunicationList | Retrieve Communication list
 [**ObjectExternalbrokerAPI_externalbrokerGetCommunicationrecipientsV1**](ObjectExternalbrokerAPI.md#ObjectExternalbrokerAPI_externalbrokerGetCommunicationrecipientsV1) | **GET** /1/object/externalbroker/{pkiExternalbrokerID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectExternalbrokerAPI_externalbrokerGetCommunicationsendersV1**](ObjectExternalbrokerAPI.md#ObjectExternalbrokerAPI_externalbrokerGetCommunicationsendersV1) | **GET** /1/object/externalbroker/{pkiExternalbrokerID}/getCommunicationsenders | Retrieve Communication senders
+[**ObjectExternalbrokerAPI_externalbrokerGetDocumenttypechecklistV1**](ObjectExternalbrokerAPI.md#ObjectExternalbrokerAPI_externalbrokerGetDocumenttypechecklistV1) | **GET** /1/object/externalbroker/{pkiExternalbrokerID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectExternalbrokerAPI_externalbrokerImportIntoEDMV1**](ObjectExternalbrokerAPI.md#ObjectExternalbrokerAPI_externalbrokerImportIntoEDMV1) | **POST** /1/object/externalbroker/{pkiExternalbrokerID}/importIntoEDM | Import attachments into the Externalbroker
+[**ObjectExternalbrokerAPI_externalbrokerSyncDocumenttypechecklistV1**](ObjectExternalbrokerAPI.md#ObjectExternalbrokerAPI_externalbrokerSyncDocumenttypechecklistV1) | **POST** /1/object/externalbroker/{pkiExternalbrokerID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectExternalbrokerAPI_externalbrokerBatchDownloadV1**
@@ -189,6 +191,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectExternalbrokerAPI_externalbrokerGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+externalbroker_get_documenttypechecklist_v1_response_t* ObjectExternalbrokerAPI_externalbrokerGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiExternalbrokerID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiExternalbrokerID** | **int \*** |  | 
+
+### Return type
+
+[externalbroker_get_documenttypechecklist_v1_response_t](externalbroker_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectExternalbrokerAPI_externalbrokerImportIntoEDMV1**
 ```c
 // Import attachments into the Externalbroker
@@ -208,6 +239,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [externalbroker_import_into_edm_v1_response_t](externalbroker_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectExternalbrokerAPI_externalbrokerSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+externalbroker_sync_documenttypechecklist_v1_response_t* ObjectExternalbrokerAPI_externalbrokerSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiExternalbrokerID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiExternalbrokerID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[externalbroker_sync_documenttypechecklist_v1_response_t](externalbroker_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

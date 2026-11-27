@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **obj_user** | [**custom_user_name_response_t**](custom_user_name_response.md) \* |  | 
 **dt_attachmentlog_datetime** | **char \*** | The created date | 
 **e_attachmentlog_type** | **field_e_attachmentlog_type_t \*** |  | 
-**s_attachmentlog_detail** | **char \*** | The additionnal detail | [optional] 
+**s_attachmentlog_detail** | **char \*** | The additional detail for the Attachmentlog | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

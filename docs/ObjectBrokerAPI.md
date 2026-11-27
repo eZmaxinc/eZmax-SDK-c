@@ -11,8 +11,10 @@ Method | HTTP request | Description
 [**ObjectBrokerAPI_brokerGetCommunicationListV1**](ObjectBrokerAPI.md#ObjectBrokerAPI_brokerGetCommunicationListV1) | **GET** /1/object/broker/{pkiBrokerID}/getCommunicationList | Retrieve Communication list
 [**ObjectBrokerAPI_brokerGetCommunicationrecipientsV1**](ObjectBrokerAPI.md#ObjectBrokerAPI_brokerGetCommunicationrecipientsV1) | **GET** /1/object/broker/{pkiBrokerID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectBrokerAPI_brokerGetCommunicationsendersV1**](ObjectBrokerAPI.md#ObjectBrokerAPI_brokerGetCommunicationsendersV1) | **GET** /1/object/broker/{pkiBrokerID}/getCommunicationsenders | Retrieve Communication senders
+[**ObjectBrokerAPI_brokerGetDocumenttypechecklistV1**](ObjectBrokerAPI.md#ObjectBrokerAPI_brokerGetDocumenttypechecklistV1) | **GET** /1/object/broker/{pkiBrokerID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectBrokerAPI_brokerGetListV1**](ObjectBrokerAPI.md#ObjectBrokerAPI_brokerGetListV1) | **GET** /1/object/broker/getList | Retrieve Broker list
 [**ObjectBrokerAPI_brokerImportIntoEDMV1**](ObjectBrokerAPI.md#ObjectBrokerAPI_brokerImportIntoEDMV1) | **POST** /1/object/broker/{pkiBrokerID}/importIntoEDM | Import attachments into the Broker
+[**ObjectBrokerAPI_brokerSyncDocumenttypechecklistV1**](ObjectBrokerAPI.md#ObjectBrokerAPI_brokerSyncDocumenttypechecklistV1) | **POST** /1/object/broker/{pkiBrokerID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectBrokerAPI_brokerBatchDownloadV1**
@@ -225,6 +227,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectBrokerAPI_brokerGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+broker_get_documenttypechecklist_v1_response_t* ObjectBrokerAPI_brokerGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBrokerID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiBrokerID** | **int \*** |  | 
+
+### Return type
+
+[broker_get_documenttypechecklist_v1_response_t](broker_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectBrokerAPI_brokerGetListV1**
 ```c
 // Retrieve Broker list
@@ -279,6 +310,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [broker_import_into_edm_v1_response_t](broker_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectBrokerAPI_brokerSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+broker_sync_documenttypechecklist_v1_response_t* ObjectBrokerAPI_brokerSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBrokerID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiBrokerID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[broker_sync_documenttypechecklist_v1_response_t](broker_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

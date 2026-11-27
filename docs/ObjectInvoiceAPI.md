@@ -10,8 +10,10 @@ Method | HTTP request | Description
 [**ObjectInvoiceAPI_invoiceGetCommunicationListV1**](ObjectInvoiceAPI.md#ObjectInvoiceAPI_invoiceGetCommunicationListV1) | **GET** /1/object/invoice/{pkiInvoiceID}/getCommunicationList | Retrieve Communication list
 [**ObjectInvoiceAPI_invoiceGetCommunicationrecipientsV1**](ObjectInvoiceAPI.md#ObjectInvoiceAPI_invoiceGetCommunicationrecipientsV1) | **GET** /1/object/invoice/{pkiInvoiceID}/getCommunicationrecipients | Retrieve Invoice&#39;s Communicationrecipient
 [**ObjectInvoiceAPI_invoiceGetCommunicationsendersV1**](ObjectInvoiceAPI.md#ObjectInvoiceAPI_invoiceGetCommunicationsendersV1) | **GET** /1/object/invoice/{pkiInvoiceID}/getCommunicationsenders | Retrieve Invoice&#39;s Communicationsender
+[**ObjectInvoiceAPI_invoiceGetDocumenttypechecklistV1**](ObjectInvoiceAPI.md#ObjectInvoiceAPI_invoiceGetDocumenttypechecklistV1) | **GET** /1/object/invoice/{pkiInvoiceID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectInvoiceAPI_invoiceGetListV1**](ObjectInvoiceAPI.md#ObjectInvoiceAPI_invoiceGetListV1) | **GET** /1/object/invoice/getList | Retrieve Invoice list
 [**ObjectInvoiceAPI_invoiceImportIntoEDMV1**](ObjectInvoiceAPI.md#ObjectInvoiceAPI_invoiceImportIntoEDMV1) | **POST** /1/object/invoice/{pkiInvoiceID}/importIntoEDM | Import attachments into the Invoice
+[**ObjectInvoiceAPI_invoiceSyncDocumenttypechecklistV1**](ObjectInvoiceAPI.md#ObjectInvoiceAPI_invoiceSyncDocumenttypechecklistV1) | **POST** /1/object/invoice/{pkiInvoiceID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectInvoiceAPI_invoiceBatchDownloadV1**
@@ -200,6 +202,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectInvoiceAPI_invoiceGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+invoice_get_documenttypechecklist_v1_response_t* ObjectInvoiceAPI_invoiceGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInvoiceID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiInvoiceID** | **int \*** |  | 
+
+### Return type
+
+[invoice_get_documenttypechecklist_v1_response_t](invoice_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectInvoiceAPI_invoiceGetListV1**
 ```c
 // Retrieve Invoice list
@@ -254,6 +285,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [invoice_import_into_edm_v1_response_t](invoice_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectInvoiceAPI_invoiceSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+invoice_sync_documenttypechecklist_v1_response_t* ObjectInvoiceAPI_invoiceSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiInvoiceID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiInvoiceID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[invoice_sync_documenttypechecklist_v1_response_t](invoice_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

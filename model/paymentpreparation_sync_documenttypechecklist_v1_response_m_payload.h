@@ -1,0 +1,39 @@
+/*
+ * paymentpreparation_sync_documenttypechecklist_v1_response_m_payload.h
+ *
+ * Response for POST /1/object/paymentpreparation/{pkiPaymentpreparationID}/syncDocumenttypechecklist
+ */
+
+#ifndef _paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_H_
+#define _paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_H_
+
+#include <string.h>
+#include "../external/cJSON.h"
+#include "../include/list.h"
+#include "../include/keyValuePair.h"
+#include "../include/binary.h"
+
+typedef struct paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t;
+
+#include "custom_documenttypechecklist_response.h"
+
+
+
+typedef struct paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t {
+    list_t *a_obj_documenttypechecklist; //nonprimitive container
+
+    int _library_owned; // Is the library responsible for freeing this object?
+} paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t;
+
+__attribute__((deprecated)) paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t *paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_create(
+    list_t *a_obj_documenttypechecklist
+);
+
+void paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_free(paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t *paymentpreparation_sync_documenttypechecklist_v1_response_m_payload);
+
+paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t *paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_parseFromJSON(cJSON *paymentpreparation_sync_documenttypechecklist_v1_response_m_payloadJSON);
+
+cJSON *paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_convertToJSON(paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_t *paymentpreparation_sync_documenttypechecklist_v1_response_m_payload);
+
+#endif /* _paymentpreparation_sync_documenttypechecklist_v1_response_m_payload_H_ */
+

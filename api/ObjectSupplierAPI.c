@@ -637,6 +637,93 @@ end:
 
 }
 
+// Retrieve Document type checklist
+//
+supplier_get_documenttypechecklist_v1_response_t*
+ObjectSupplierAPI_supplierGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiSupplierID)
+{
+    list_t    *localVarQueryParameters = NULL;
+    list_t    *localVarHeaderParameters = NULL;
+    list_t    *localVarFormParameters = NULL;
+    list_t *localVarHeaderType = list_createList();
+    list_t *localVarContentType = NULL;
+    char      *localVarBodyParameters = NULL;
+    size_t     localVarBodyLength = 0;
+
+    // clear the error code from the previous api call
+    apiClient->response_code = 0;
+
+    // create the path
+    char *localVarPath = strdup("/1/object/supplier/{pkiSupplierID}/getDocumenttypechecklist");
+
+
+
+    // Path Params
+    long sizeOfPathParams_pkiSupplierID =  + sizeof("{ pkiSupplierID }") - 1;
+    if(pkiSupplierID == 0){
+        goto end;
+    }
+    char* localVarToReplace_pkiSupplierID = malloc(sizeOfPathParams_pkiSupplierID);
+    snprintf(localVarToReplace_pkiSupplierID, sizeOfPathParams_pkiSupplierID, "{%s}", "pkiSupplierID");
+
+    char localVarBuff_pkiSupplierID[256];
+    snprintf(localVarBuff_pkiSupplierID, sizeof localVarBuff_pkiSupplierID, "%ld", (long)*pkiSupplierID);
+
+    localVarPath = strReplace(localVarPath, localVarToReplace_pkiSupplierID, localVarBuff_pkiSupplierID);
+
+
+
+    list_addElement(localVarHeaderType,"application/json"); //produces
+    apiClient_invoke(apiClient,
+                    localVarPath,
+                    localVarQueryParameters,
+                    localVarHeaderParameters,
+                    localVarFormParameters,
+                    localVarHeaderType,
+                    localVarContentType,
+                    localVarBodyParameters,
+                    localVarBodyLength,
+                    "GET");
+
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 200) {
+    //    printf("%s\n","Successful response");
+    //}
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 404) {
+    //    printf("%s\n","The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body.");
+    //}
+    //nonprimitive not container
+    supplier_get_documenttypechecklist_v1_response_t *elementToReturn = NULL;
+    if(apiClient->response_code >= 200 && apiClient->response_code < 300) {
+        cJSON *ObjectSupplierAPIlocalVarJSON = cJSON_Parse(apiClient->dataReceived);
+        elementToReturn = supplier_get_documenttypechecklist_v1_response_parseFromJSON(ObjectSupplierAPIlocalVarJSON);
+        cJSON_Delete(ObjectSupplierAPIlocalVarJSON);
+        if(elementToReturn == NULL) {
+            // return 0;
+        }
+    }
+
+    //return type
+    if (apiClient->dataReceived) {
+        free(apiClient->dataReceived);
+        apiClient->dataReceived = NULL;
+        apiClient->dataReceivedLen = 0;
+    }
+    
+    
+    
+    list_freeList(localVarHeaderType);
+    
+    free(localVarPath);
+    free(localVarToReplace_pkiSupplierID);
+    return elementToReturn;
+end:
+    free(localVarPath);
+    return NULL;
+
+}
+
 // Retrieve Supplier list
 //
 // 
@@ -920,6 +1007,109 @@ ObjectSupplierAPI_supplierImportIntoEDMV1(apiClient_t *apiClient, int *pkiSuppli
     if (localVarSingleItemJSON_supplier_import_into_edm_v1_request) {
         cJSON_Delete(localVarSingleItemJSON_supplier_import_into_edm_v1_request);
         localVarSingleItemJSON_supplier_import_into_edm_v1_request = NULL;
+    }
+    free(localVarBodyParameters);
+    return elementToReturn;
+end:
+    free(localVarPath);
+    return NULL;
+
+}
+
+// Synchronize Document type checklist
+//
+supplier_sync_documenttypechecklist_v1_response_t*
+ObjectSupplierAPI_supplierSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiSupplierID, object_t *body)
+{
+    list_t    *localVarQueryParameters = NULL;
+    list_t    *localVarHeaderParameters = NULL;
+    list_t    *localVarFormParameters = NULL;
+    list_t *localVarHeaderType = list_createList();
+    list_t *localVarContentType = list_createList();
+    char      *localVarBodyParameters = NULL;
+    size_t     localVarBodyLength = 0;
+
+    // clear the error code from the previous api call
+    apiClient->response_code = 0;
+
+    // create the path
+    char *localVarPath = strdup("/1/object/supplier/{pkiSupplierID}/syncDocumenttypechecklist");
+
+
+
+    // Path Params
+    long sizeOfPathParams_pkiSupplierID =  + sizeof("{ pkiSupplierID }") - 1;
+    if(pkiSupplierID == 0){
+        goto end;
+    }
+    char* localVarToReplace_pkiSupplierID = malloc(sizeOfPathParams_pkiSupplierID);
+    snprintf(localVarToReplace_pkiSupplierID, sizeOfPathParams_pkiSupplierID, "{%s}", "pkiSupplierID");
+
+    char localVarBuff_pkiSupplierID[256];
+    snprintf(localVarBuff_pkiSupplierID, sizeof localVarBuff_pkiSupplierID, "%ld", (long)*pkiSupplierID);
+
+    localVarPath = strReplace(localVarPath, localVarToReplace_pkiSupplierID, localVarBuff_pkiSupplierID);
+
+
+
+
+    // Body Param
+    cJSON *localVarSingleItemJSON_body = NULL;
+    if (body != NULL)
+    {
+        //not string, not binary
+        localVarSingleItemJSON_body = object_convertToJSON(body);
+        localVarBodyParameters = cJSON_Print(localVarSingleItemJSON_body);
+        localVarBodyLength = strlen(localVarBodyParameters);
+    }
+    list_addElement(localVarHeaderType,"application/json"); //produces
+    list_addElement(localVarContentType,"application/json"); //consumes
+    apiClient_invoke(apiClient,
+                    localVarPath,
+                    localVarQueryParameters,
+                    localVarHeaderParameters,
+                    localVarFormParameters,
+                    localVarHeaderType,
+                    localVarContentType,
+                    localVarBodyParameters,
+                    localVarBodyLength,
+                    "POST");
+
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 200) {
+    //    printf("%s\n","Successful response");
+    //}
+    // uncomment below to debug the error response
+    //if (apiClient->response_code == 404) {
+    //    printf("%s\n","The request failed. The element on which you were trying to work does not exists. Look for detail about the error in the body.");
+    //}
+    //nonprimitive not container
+    supplier_sync_documenttypechecklist_v1_response_t *elementToReturn = NULL;
+    if(apiClient->response_code >= 200 && apiClient->response_code < 300) {
+        cJSON *ObjectSupplierAPIlocalVarJSON = cJSON_Parse(apiClient->dataReceived);
+        elementToReturn = supplier_sync_documenttypechecklist_v1_response_parseFromJSON(ObjectSupplierAPIlocalVarJSON);
+        cJSON_Delete(ObjectSupplierAPIlocalVarJSON);
+        if(elementToReturn == NULL) {
+            // return 0;
+        }
+    }
+
+    //return type
+    if (apiClient->dataReceived) {
+        free(apiClient->dataReceived);
+        apiClient->dataReceived = NULL;
+        apiClient->dataReceivedLen = 0;
+    }
+    
+    
+    
+    list_freeList(localVarHeaderType);
+    list_freeList(localVarContentType);
+    free(localVarPath);
+    free(localVarToReplace_pkiSupplierID);
+    if (localVarSingleItemJSON_body) {
+        cJSON_Delete(localVarSingleItemJSON_body);
+        localVarSingleItemJSON_body = NULL;
     }
     free(localVarBodyParameters);
     return elementToReturn;

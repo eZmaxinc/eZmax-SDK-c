@@ -1,7 +1,7 @@
 /*
  * field_e_documenttype_ezcom.h
  *
- * The ezcom of the Documenttype
+ * The ezcom document type category
  */
 
 #ifndef _field_e_documenttype_ezcom_H_

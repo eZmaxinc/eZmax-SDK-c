@@ -1,7 +1,7 @@
 /*
  * field_e_documenttype_saledisplaybyrole.h
  *
- * The saledisplaybyrole of the Documenttype
+ * The role that determines document display in sale transactions
  */
 
 #ifndef _field_e_documenttype_saledisplaybyrole_H_

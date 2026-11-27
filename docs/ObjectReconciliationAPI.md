@@ -10,7 +10,9 @@ Method | HTTP request | Description
 [**ObjectReconciliationAPI_reconciliationGetCommunicationListV1**](ObjectReconciliationAPI.md#ObjectReconciliationAPI_reconciliationGetCommunicationListV1) | **GET** /1/object/reconciliation/{pkiReconciliationID}/getCommunicationList | Retrieve Communication list
 [**ObjectReconciliationAPI_reconciliationGetCommunicationrecipientsV1**](ObjectReconciliationAPI.md#ObjectReconciliationAPI_reconciliationGetCommunicationrecipientsV1) | **GET** /1/object/reconciliation/{pkiReconciliationID}/getCommunicationrecipients | Retrieve Communication recipients
 [**ObjectReconciliationAPI_reconciliationGetCommunicationsendersV1**](ObjectReconciliationAPI.md#ObjectReconciliationAPI_reconciliationGetCommunicationsendersV1) | **GET** /1/object/reconciliation/{pkiReconciliationID}/getCommunicationsenders | Retrieve Communication senders
+[**ObjectReconciliationAPI_reconciliationGetDocumenttypechecklistV1**](ObjectReconciliationAPI.md#ObjectReconciliationAPI_reconciliationGetDocumenttypechecklistV1) | **GET** /1/object/reconciliation/{pkiReconciliationID}/getDocumenttypechecklist | Retrieve Document type checklist
 [**ObjectReconciliationAPI_reconciliationImportIntoEDMV1**](ObjectReconciliationAPI.md#ObjectReconciliationAPI_reconciliationImportIntoEDMV1) | **POST** /1/object/reconciliation/{pkiReconciliationID}/importIntoEDM | Import attachments into the Reconciliation
+[**ObjectReconciliationAPI_reconciliationSyncDocumenttypechecklistV1**](ObjectReconciliationAPI.md#ObjectReconciliationAPI_reconciliationSyncDocumenttypechecklistV1) | **POST** /1/object/reconciliation/{pkiReconciliationID}/syncDocumenttypechecklist | Synchronize Document type checklist
 
 
 # **ObjectReconciliationAPI_reconciliationBatchDownloadV1**
@@ -189,6 +191,35 @@ Name | Type | Description  | Notes
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
+# **ObjectReconciliationAPI_reconciliationGetDocumenttypechecklistV1**
+```c
+// Retrieve Document type checklist
+//
+reconciliation_get_documenttypechecklist_v1_response_t* ObjectReconciliationAPI_reconciliationGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiReconciliationID);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiReconciliationID** | **int \*** |  | 
+
+### Return type
+
+[reconciliation_get_documenttypechecklist_v1_response_t](reconciliation_get_documenttypechecklist_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
 # **ObjectReconciliationAPI_reconciliationImportIntoEDMV1**
 ```c
 // Import attachments into the Reconciliation
@@ -206,6 +237,36 @@ Name | Type | Description  | Notes
 ### Return type
 
 [reconciliation_import_into_edm_v1_response_t](reconciliation_import_into_edm_v1_response.md) *
+
+
+### Authorization
+
+[Authorization](../README.md#Authorization)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **ObjectReconciliationAPI_reconciliationSyncDocumenttypechecklistV1**
+```c
+// Synchronize Document type checklist
+//
+reconciliation_sync_documenttypechecklist_v1_response_t* ObjectReconciliationAPI_reconciliationSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiReconciliationID, object_t *body);
+```
+
+### Parameters
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+**apiClient** | **apiClient_t \*** | context containing the client configuration |
+**pkiReconciliationID** | **int \*** |  | 
+**body** | **[object_t](object.md) \*** |  | [optional] 
+
+### Return type
+
+[reconciliation_sync_documenttypechecklist_v1_response_t](reconciliation_sync_documenttypechecklist_v1_response.md) *
 
 
 ### Authorization

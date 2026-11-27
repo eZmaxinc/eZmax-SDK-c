@@ -1,0 +1,39 @@
+/*
+ * inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload.h
+ *
+ * Response for POST /1/object/inscriptionnotauthenticated/{pkiInscriptionnotauthenticatedID}/syncDocumenttypechecklist
+ */
+
+#ifndef _inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_H_
+#define _inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_H_
+
+#include <string.h>
+#include "../external/cJSON.h"
+#include "../include/list.h"
+#include "../include/keyValuePair.h"
+#include "../include/binary.h"
+
+typedef struct inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t;
+
+#include "custom_documenttypechecklist_response.h"
+
+
+
+typedef struct inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t {
+    list_t *a_obj_documenttypechecklist; //nonprimitive container
+
+    int _library_owned; // Is the library responsible for freeing this object?
+} inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t;
+
+__attribute__((deprecated)) inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t *inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_create(
+    list_t *a_obj_documenttypechecklist
+);
+
+void inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_free(inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t *inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload);
+
+inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t *inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_parseFromJSON(cJSON *inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payloadJSON);
+
+cJSON *inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_convertToJSON(inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_t *inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload);
+
+#endif /* _inscriptionnotauthenticated_sync_documenttypechecklist_v1_response_m_payload_H_ */
+

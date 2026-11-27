@@ -5,13 +5,13 @@
 
 
 char* field_e_documenttypechecklist_status_field_e_documenttypechecklist_status_ToString(ezmax_api_definition__full_field_e_documenttypechecklist_status__e field_e_documenttypechecklist_status) {
-    char *field_e_documenttypechecklist_statusArray[] =  { "NULL", "Not required", "Required", "Filed", "Justified" };
+    char *field_e_documenttypechecklist_statusArray[] =  { "NULL", "Not required", "Required", "Filed", "Justified", "Mandatory" };
     return field_e_documenttypechecklist_statusArray[field_e_documenttypechecklist_status];
 }
 
 ezmax_api_definition__full_field_e_documenttypechecklist_status__e field_e_documenttypechecklist_status_field_e_documenttypechecklist_status_FromString(char* field_e_documenttypechecklist_status) {
     int stringToReturn = 0;
-    char *field_e_documenttypechecklist_statusArray[] =  { "NULL", "Not required", "Required", "Filed", "Justified" };
+    char *field_e_documenttypechecklist_statusArray[] =  { "NULL", "Not required", "Required", "Filed", "Justified", "Mandatory" };
     size_t sizeofArray = sizeof(field_e_documenttypechecklist_statusArray) / sizeof(field_e_documenttypechecklist_statusArray[0]);
     while(stringToReturn < sizeofArray) {
         if(strcmp(field_e_documenttypechecklist_status, field_e_documenttypechecklist_statusArray[stringToReturn]) == 0) {

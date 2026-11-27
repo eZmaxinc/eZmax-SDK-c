@@ -1,7 +1,7 @@
 /*
  * field_e_attachment_verified.h
  *
- * The verified of the Attachment
+ * The verification status of the Attachment
  */
 
 #ifndef _field_e_attachment_verified_H_

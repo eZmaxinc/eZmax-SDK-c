@@ -11,7 +11,6 @@ static documenttype_list_element_t *documenttype_list_element_create_internal(
     char *s_documenttype_defaultfilename,
     int *b_documenttype_showagent,
     int *b_documenttype_isactive,
-    int *b_documenttype_isrequired,
     int *b_documenttype_sale,
     int *b_documenttype_rental,
     int *b_documenttype_reference,
@@ -41,7 +40,6 @@ static documenttype_list_element_t *documenttype_list_element_create_internal(
     documenttype_list_element_local_var->s_documenttype_defaultfilename = s_documenttype_defaultfilename;
     documenttype_list_element_local_var->b_documenttype_showagent = b_documenttype_showagent;
     documenttype_list_element_local_var->b_documenttype_isactive = b_documenttype_isactive;
-    documenttype_list_element_local_var->b_documenttype_isrequired = b_documenttype_isrequired;
     documenttype_list_element_local_var->b_documenttype_sale = b_documenttype_sale;
     documenttype_list_element_local_var->b_documenttype_rental = b_documenttype_rental;
     documenttype_list_element_local_var->b_documenttype_reference = b_documenttype_reference;
@@ -68,7 +66,6 @@ __attribute__((deprecated)) documenttype_list_element_t *documenttype_list_eleme
     char *s_documenttype_defaultfilename,
     int *b_documenttype_showagent,
     int *b_documenttype_isactive,
-    int *b_documenttype_isrequired,
     int *b_documenttype_sale,
     int *b_documenttype_rental,
     int *b_documenttype_reference,
@@ -101,11 +98,6 @@ __attribute__((deprecated)) documenttype_list_element_t *documenttype_list_eleme
     if (b_documenttype_isactive) {
         b_documenttype_isactive_copy = malloc(sizeof(int));
         if (b_documenttype_isactive_copy) *b_documenttype_isactive_copy = *b_documenttype_isactive;
-    }
-    int *b_documenttype_isrequired_copy = NULL;
-    if (b_documenttype_isrequired) {
-        b_documenttype_isrequired_copy = malloc(sizeof(int));
-        if (b_documenttype_isrequired_copy) *b_documenttype_isrequired_copy = *b_documenttype_isrequired;
     }
     int *b_documenttype_sale_copy = NULL;
     if (b_documenttype_sale) {
@@ -163,7 +155,6 @@ __attribute__((deprecated)) documenttype_list_element_t *documenttype_list_eleme
         s_documenttype_defaultfilename,
         b_documenttype_showagent_copy,
         b_documenttype_isactive_copy,
-        b_documenttype_isrequired_copy,
         b_documenttype_sale_copy,
         b_documenttype_rental_copy,
         b_documenttype_reference_copy,
@@ -186,7 +177,6 @@ __attribute__((deprecated)) documenttype_list_element_t *documenttype_list_eleme
         free(pki_documenttype_id_copy);
         free(b_documenttype_showagent_copy);
         free(b_documenttype_isactive_copy);
-        free(b_documenttype_isrequired_copy);
         free(b_documenttype_sale_copy);
         free(b_documenttype_rental_copy);
         free(b_documenttype_reference_copy);
@@ -229,10 +219,6 @@ void documenttype_list_element_free(documenttype_list_element_t *documenttype_li
     if (documenttype_list_element->b_documenttype_isactive) {
         free(documenttype_list_element->b_documenttype_isactive);
         documenttype_list_element->b_documenttype_isactive = NULL;
-    }
-    if (documenttype_list_element->b_documenttype_isrequired) {
-        free(documenttype_list_element->b_documenttype_isrequired);
-        documenttype_list_element->b_documenttype_isrequired = NULL;
     }
     if (documenttype_list_element->b_documenttype_sale) {
         free(documenttype_list_element->b_documenttype_sale);
@@ -321,15 +307,6 @@ cJSON *documenttype_list_element_convertToJSON(documenttype_list_element_t *docu
         goto fail;
     }
     if(cJSON_AddBoolToObject(item, "bDocumenttypeIsactive", *documenttype_list_element->b_documenttype_isactive) == NULL) {
-    goto fail; //Bool
-    }
-
-
-    // documenttype_list_element->b_documenttype_isrequired
-    if (!documenttype_list_element->b_documenttype_isrequired) {
-        goto fail;
-    }
-    if(cJSON_AddBoolToObject(item, "bDocumenttypeIsrequired", *documenttype_list_element->b_documenttype_isrequired) == NULL) {
     goto fail; //Bool
     }
 
@@ -545,9 +522,6 @@ documenttype_list_element_t *documenttype_list_element_parseFromJSON(cJSON *docu
     // define the local variable for documenttype_list_element->b_documenttype_isactive
     int *b_documenttype_isactive_local_var = NULL;
 
-    // define the local variable for documenttype_list_element->b_documenttype_isrequired
-    int *b_documenttype_isrequired_local_var = NULL;
-
     // define the local variable for documenttype_list_element->b_documenttype_sale
     int *b_documenttype_sale_local_var = NULL;
 
@@ -691,27 +665,6 @@ documenttype_list_element_t *documenttype_list_element_parseFromJSON(cJSON *docu
         goto end;
     }
     *b_documenttype_isactive_local_var = b_documenttype_isactive->valueint;
-
-    // documenttype_list_element->b_documenttype_isrequired
-    cJSON *b_documenttype_isrequired = cJSON_GetObjectItemCaseSensitive(documenttype_list_elementJSON, "bDocumenttypeIsrequired");
-    if (cJSON_IsNull(b_documenttype_isrequired)) {
-        b_documenttype_isrequired = NULL;
-    }
-    if (!b_documenttype_isrequired) {
-        goto end;
-    }
-
-    
-    if(!cJSON_IsBool(b_documenttype_isrequired))
-    {
-    goto end; //Bool
-    }
-    b_documenttype_isrequired_local_var = malloc(sizeof(int));
-    if(!b_documenttype_isrequired_local_var)
-    {
-        goto end;
-    }
-    *b_documenttype_isrequired_local_var = b_documenttype_isrequired->valueint;
 
     // documenttype_list_element->b_documenttype_sale
     cJSON *b_documenttype_sale = cJSON_GetObjectItemCaseSensitive(documenttype_list_elementJSON, "bDocumenttypeSale");
@@ -1014,7 +967,6 @@ documenttype_list_element_t *documenttype_list_element_parseFromJSON(cJSON *docu
         s_documenttype_defaultfilename_local_str,
         b_documenttype_showagent_local_var,
         b_documenttype_isactive_local_var,
-        b_documenttype_isrequired_local_var,
         b_documenttype_sale_local_var,
         b_documenttype_rental_local_var,
         b_documenttype_reference_local_var,
@@ -1059,10 +1011,6 @@ end:
     if (b_documenttype_isactive_local_var) {
         free(b_documenttype_isactive_local_var);
         b_documenttype_isactive_local_var = NULL;
-    }
-    if (b_documenttype_isrequired_local_var) {
-        free(b_documenttype_isrequired_local_var);
-        b_documenttype_isrequired_local_var = NULL;
     }
     if (b_documenttype_sale_local_var) {
         free(b_documenttype_sale_local_var);

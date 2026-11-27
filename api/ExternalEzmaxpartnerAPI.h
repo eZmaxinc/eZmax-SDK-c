@@ -10,9 +10,9 @@
 #include "../model/ezmaxpartner_subscribe_v1_response.h"
 
 
-// Subscribe to an Ezmaxparnerproductstage
+// Subscribe to an Ezmaxpartnerproductstage
 //
-// Subscribe to an Ezmaxparnerproductstage
+// Subscribe to an Ezmaxpartnerproductstage
 //
 ezmaxpartner_subscribe_v1_response_t*
 ExternalEzmaxpartnerAPI_ezmaxpartnerSubscribeV1(apiClient_t *apiClient, ezmaxpartner_subscribe_v1_request_t *ezmaxpartner_subscribe_v1_request);

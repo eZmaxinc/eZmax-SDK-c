@@ -1,7 +1,7 @@
 /*
  * discussion_improve_message_v1_response.h
  *
- * Response for POST /1/object/discussion
+ * Response for POST /1/object/discussion/improveMessage
  */
 
 #ifndef _discussion_improve_message_v1_response_H_

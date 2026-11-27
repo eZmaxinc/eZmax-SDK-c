@@ -361,7 +361,7 @@ end:
 
 // Improve a message using the AI
 //
-// Improve a message using the AI.
+// The endpoint allows to improve a discussion message using the AI.
 //
 discussion_improve_message_v1_response_t*
 ObjectDiscussionAPI_discussionImproveMessageV1(apiClient_t *apiClient, discussion_improve_message_v1_request_t *discussion_improve_message_v1_request)

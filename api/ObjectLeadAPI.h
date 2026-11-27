@@ -13,9 +13,12 @@
 #include "../model/lead_get_communication_list_v1_response.h"
 #include "../model/lead_get_communicationrecipients_v1_response.h"
 #include "../model/lead_get_communicationsenders_v1_response.h"
+#include "../model/lead_get_documenttypechecklist_v1_response.h"
 #include "../model/lead_get_list_v1_response.h"
 #include "../model/lead_import_into_edm_v1_request.h"
 #include "../model/lead_import_into_edm_v1_response.h"
+#include "../model/lead_sync_documenttypechecklist_v1_response.h"
+#include "../model/object.h"
 
 // Enum EORDERBY for ObjectLeadAPI_leadGetListV1
 typedef enum  { ezmax_api_definition__full_leadGetListV1_EORDERBY_NULL = 0, ezmax_api_definition__full_leadGetListV1_EORDERBY_pkiLeadID_ASC, ezmax_api_definition__full_leadGetListV1_EORDERBY_pkiLeadID_DESC, ezmax_api_definition__full_leadGetListV1_EORDERBY_fkiLeadsourceID_ASC, ezmax_api_definition__full_leadGetListV1_EORDERBY_fkiLeadsourceID_DESC, ezmax_api_definition__full_leadGetListV1_EORDERBY_sLeadsourceNameX_ASC, ezmax_api_definition__full_leadGetListV1_EORDERBY_sLeadsourceNameX_DESC, ezmax_api_definition__full_leadGetListV1_EORDERBY_eLeadStatus_ASC, ezmax_api_definition__full_leadGetListV1_EORDERBY_eLeadStatus_DESC, ezmax_api_definition__full_leadGetListV1_EORDERBY_dtLeadExpiration_ASC, ezmax_api_definition__full_leadGetListV1_EORDERBY_dtLeadExpiration_DESC, ezmax_api_definition__full_leadGetListV1_EORDERBY_bLeadIsactive_ASC, ezmax_api_definition__full_leadGetListV1_EORDERBY_bLeadIsactive_DESC, ezmax_api_definition__full_leadGetListV1_EORDERBY_sLeadCode_ASC, ezmax_api_definition__full_leadGetListV1_EORDERBY_sLeadCode_DESC } ezmax_api_definition__full_leadGetListV1_eOrderBy_e;
@@ -60,6 +63,12 @@ lead_get_communicationsenders_v1_response_t*
 ObjectLeadAPI_leadGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiLeadID);
 
 
+// Retrieve Document type checklist
+//
+lead_get_documenttypechecklist_v1_response_t*
+ObjectLeadAPI_leadGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiLeadID);
+
+
 // Retrieve Lead list
 //
 // Enum values that can be filtered in query parameter *sFilter*:  | Variable | Valid values | |---|---| | eLeadStatus | New<br>Dispatching<br>Assigned<br>Lost<br>Won |
@@ -74,5 +83,11 @@ ObjectLeadAPI_leadGetListV1(apiClient_t *apiClient, ezmax_api_definition__full_l
 //
 lead_import_into_edm_v1_response_t*
 ObjectLeadAPI_leadImportIntoEDMV1(apiClient_t *apiClient, int *pkiLeadID, lead_import_into_edm_v1_request_t *lead_import_into_edm_v1_request);
+
+
+// Synchronize Document type checklist
+//
+lead_sync_documenttypechecklist_v1_response_t*
+ObjectLeadAPI_leadSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiLeadID, object_t *body);
 
 

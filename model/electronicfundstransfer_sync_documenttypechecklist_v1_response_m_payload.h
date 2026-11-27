@@ -1,0 +1,39 @@
+/*
+ * electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload.h
+ *
+ * Response for POST /1/object/electronicfundstransfer/{pkiElectronicfundstransferID}/syncDocumenttypechecklist
+ */
+
+#ifndef _electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_H_
+#define _electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_H_
+
+#include <string.h>
+#include "../external/cJSON.h"
+#include "../include/list.h"
+#include "../include/keyValuePair.h"
+#include "../include/binary.h"
+
+typedef struct electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t;
+
+#include "custom_documenttypechecklist_response.h"
+
+
+
+typedef struct electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t {
+    list_t *a_obj_documenttypechecklist; //nonprimitive container
+
+    int _library_owned; // Is the library responsible for freeing this object?
+} electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t;
+
+__attribute__((deprecated)) electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t *electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_create(
+    list_t *a_obj_documenttypechecklist
+);
+
+void electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_free(electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t *electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload);
+
+electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t *electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_parseFromJSON(cJSON *electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payloadJSON);
+
+cJSON *electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_convertToJSON(electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_t *electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload);
+
+#endif /* _electronicfundstransfer_sync_documenttypechecklist_v1_response_m_payload_H_ */
+

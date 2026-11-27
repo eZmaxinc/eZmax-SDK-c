@@ -5,13 +5,13 @@
 
 
 char* field_e_documenttype_statusdefault_field_e_documenttype_statusdefault_ToString(ezmax_api_definition__full_field_e_documenttype_statusdefault__e field_e_documenttype_statusdefault) {
-    char *field_e_documenttype_statusdefaultArray[] =  { "NULL", "Not required", "Required" };
+    char *field_e_documenttype_statusdefaultArray[] =  { "NULL", "Not required", "Required", "Mandatory" };
     return field_e_documenttype_statusdefaultArray[field_e_documenttype_statusdefault];
 }
 
 ezmax_api_definition__full_field_e_documenttype_statusdefault__e field_e_documenttype_statusdefault_field_e_documenttype_statusdefault_FromString(char* field_e_documenttype_statusdefault) {
     int stringToReturn = 0;
-    char *field_e_documenttype_statusdefaultArray[] =  { "NULL", "Not required", "Required" };
+    char *field_e_documenttype_statusdefaultArray[] =  { "NULL", "Not required", "Required", "Mandatory" };
     size_t sizeofArray = sizeof(field_e_documenttype_statusdefaultArray) / sizeof(field_e_documenttype_statusdefaultArray[0]);
     while(stringToReturn < sizeofArray) {
         if(strcmp(field_e_documenttype_statusdefault, field_e_documenttype_statusdefaultArray[stringToReturn]) == 0) {

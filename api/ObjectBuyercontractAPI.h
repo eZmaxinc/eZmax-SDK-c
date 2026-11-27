@@ -11,11 +11,14 @@
 #include "../model/buyercontract_get_communication_list_v1_response.h"
 #include "../model/buyercontract_get_communicationrecipients_v1_response.h"
 #include "../model/buyercontract_get_communicationsenders_v1_response.h"
+#include "../model/buyercontract_get_documenttypechecklist_v1_response.h"
 #include "../model/buyercontract_get_list_v1_response.h"
 #include "../model/buyercontract_import_into_edm_v1_request.h"
 #include "../model/buyercontract_import_into_edm_v1_response.h"
+#include "../model/buyercontract_sync_documenttypechecklist_v1_response.h"
 #include "../model/common_response_error.h"
 #include "../model/header_accept_language.h"
+#include "../model/object.h"
 
 // Enum EORDERBY for ObjectBuyercontractAPI_buyercontractGetListV1
 typedef enum  { ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_NULL = 0, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_pkiBuyercontractID_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_pkiBuyercontractID_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_fkiInscriptiontypeID_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_fkiInscriptiontypeID_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_sInscriptiontypeNameX_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_sInscriptiontypeNameX_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_eBuyercontractStep_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_eBuyercontractStep_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dBuyercontractMinimumprice_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dBuyercontractMinimumprice_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dBuyercontractMaximumprice_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dBuyercontractMaximumprice_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_eBuyercontractType_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_eBuyercontractType_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dtBuyercontractDate_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dtBuyercontractDate_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dtBuyercontractExpirationdate_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_dtBuyercontractExpirationdate_DESC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_bBuyercontractIsactive_ASC, ezmax_api_definition__full_buyercontractGetListV1_EORDERBY_bBuyercontractIsactive_DESC } ezmax_api_definition__full_buyercontractGetListV1_eOrderBy_e;
@@ -68,6 +71,12 @@ buyercontract_get_communicationsenders_v1_response_t*
 ObjectBuyercontractAPI_buyercontractGetCommunicationsendersV1(apiClient_t *apiClient, int *pkiBuyercontractID);
 
 
+// Retrieve Document type checklist
+//
+buyercontract_get_documenttypechecklist_v1_response_t*
+ObjectBuyercontractAPI_buyercontractGetDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBuyercontractID);
+
+
 // Retrieve Buyercontract list
 //
 // Enum values that can be filtered in query parameter *sFilter*:  | Variable | Valid values | |---|---| | eBuyercontractStep | Imported<br>Active<br>Modified<br>ContractEnded<br>ExpiredContract<br>Bought | | eBuyercontractType | Rent<br>Sale<br>RentOrSale |
@@ -82,5 +91,11 @@ ObjectBuyercontractAPI_buyercontractGetListV1(apiClient_t *apiClient, ezmax_api_
 //
 buyercontract_import_into_edm_v1_response_t*
 ObjectBuyercontractAPI_buyercontractImportIntoEDMV1(apiClient_t *apiClient, int *pkiBuyercontractID, buyercontract_import_into_edm_v1_request_t *buyercontract_import_into_edm_v1_request);
+
+
+// Synchronize Document type checklist
+//
+buyercontract_sync_documenttypechecklist_v1_response_t*
+ObjectBuyercontractAPI_buyercontractSyncDocumenttypechecklistV1(apiClient_t *apiClient, int *pkiBuyercontractID, object_t *body);
 
 
