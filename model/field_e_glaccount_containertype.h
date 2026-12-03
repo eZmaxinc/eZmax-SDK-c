@@ -1,0 +1,32 @@
+/*
+ * field_e_glaccount_containertype.h
+ *
+ * Container type
+ */
+
+#ifndef _field_e_glaccount_containertype_H_
+#define _field_e_glaccount_containertype_H_
+
+#include <string.h>
+#include "../external/cJSON.h"
+#include "../include/list.h"
+#include "../include/keyValuePair.h"
+#include "../include/binary.h"
+
+typedef struct field_e_glaccount_containertype_t field_e_glaccount_containertype_t;
+
+
+// Enum  for field_e_glaccount_containertype
+
+typedef enum { ezmax_api_definition__full_field_e_glaccount_containertype__NULL = 0, ezmax_api_definition__full_field_e_glaccount_containertype__None, ezmax_api_definition__full_field_e_glaccount_containertype__Manual, ezmax_api_definition__full_field_e_glaccount_containertype__AutoDepartments, ezmax_api_definition__full_field_e_glaccount_containertype__AutoAgentsBrokers, ezmax_api_definition__full_field_e_glaccount_containertype__AutoCustomers, ezmax_api_definition__full_field_e_glaccount_containertype__AutoEmployees, ezmax_api_definition__full_field_e_glaccount_containertype__BankAccount, ezmax_api_definition__full_field_e_glaccount_containertype__Creditcard, ezmax_api_definition__full_field_e_glaccount_containertype__HST, ezmax_api_definition__full_field_e_glaccount_containertype__Tax } ezmax_api_definition__full_field_e_glaccount_containertype__e;
+
+char* field_e_glaccount_containertype_field_e_glaccount_containertype_ToString(ezmax_api_definition__full_field_e_glaccount_containertype__e field_e_glaccount_containertype);
+
+ezmax_api_definition__full_field_e_glaccount_containertype__e field_e_glaccount_containertype_field_e_glaccount_containertype_FromString(char* field_e_glaccount_containertype);
+
+cJSON *field_e_glaccount_containertype_convertToJSON(ezmax_api_definition__full_field_e_glaccount_containertype__e field_e_glaccount_containertype);
+
+ezmax_api_definition__full_field_e_glaccount_containertype__e field_e_glaccount_containertype_parseFromJSON(cJSON *field_e_glaccount_containertypeJSON);
+
+#endif /* _field_e_glaccount_containertype_H_ */
+

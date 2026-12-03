@@ -1733,6 +1733,7 @@ set(SRCS
     model/field_e_ezsigntemplatesignaturepaymentdetail_taxable.c
     model/field_e_ezsigntemplatesigner_mapping.c
     model/field_e_ezsigntemplatesigner_role.c
+    model/field_e_glaccount_containertype.c
     model/field_e_inscription_remunerationinscriptorsellertype.c
     model/field_e_inscription_remunerationreferencetype.c
     model/field_e_inscription_remunerationtotaltype.c
@@ -4373,6 +4374,7 @@ set(HDRS
     model/field_e_ezsigntemplatesignaturepaymentdetail_taxable.h
     model/field_e_ezsigntemplatesigner_mapping.h
     model/field_e_ezsigntemplatesigner_role.h
+    model/field_e_glaccount_containertype.h
     model/field_e_inscription_remunerationinscriptorsellertype.h
     model/field_e_inscription_remunerationreferencetype.h
     model/field_e_inscription_remunerationtotaltype.h

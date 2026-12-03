@@ -15,6 +15,7 @@
 
 typedef struct glaccount_autocomplete_element_response_t glaccount_autocomplete_element_response_t;
 
+#include "field_e_glaccount_containertype.h"
 
 
 
@@ -22,6 +23,7 @@ typedef struct glaccount_autocomplete_element_response_t {
     int *pki_glaccount_id; //numeric
     int *i_glaccount_code; //numeric
     char *s_glaccount_description_x; // string
+    ezmax_api_definition__full_field_e_glaccount_containertype__e e_glaccount_containertype; //referenced enum
     int *b_glaccount_isactive; //boolean
 
     int _library_owned; // Is the library responsible for freeing this object?
@@ -31,6 +33,7 @@ __attribute__((deprecated)) glaccount_autocomplete_element_response_t *glaccount
     int *pki_glaccount_id,
     int *i_glaccount_code,
     char *s_glaccount_description_x,
+    ezmax_api_definition__full_field_e_glaccount_containertype__e e_glaccount_containertype,
     int *b_glaccount_isactive
 );
 

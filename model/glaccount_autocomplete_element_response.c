@@ -9,6 +9,7 @@ static glaccount_autocomplete_element_response_t *glaccount_autocomplete_element
     int *pki_glaccount_id,
     int *i_glaccount_code,
     char *s_glaccount_description_x,
+    ezmax_api_definition__full_field_e_glaccount_containertype__e e_glaccount_containertype,
     int *b_glaccount_isactive
     ) {
     glaccount_autocomplete_element_response_t *glaccount_autocomplete_element_response_local_var = malloc(sizeof(glaccount_autocomplete_element_response_t));
@@ -20,6 +21,7 @@ static glaccount_autocomplete_element_response_t *glaccount_autocomplete_element
     glaccount_autocomplete_element_response_local_var->pki_glaccount_id = pki_glaccount_id;
     glaccount_autocomplete_element_response_local_var->i_glaccount_code = i_glaccount_code;
     glaccount_autocomplete_element_response_local_var->s_glaccount_description_x = s_glaccount_description_x;
+    glaccount_autocomplete_element_response_local_var->e_glaccount_containertype = e_glaccount_containertype;
     glaccount_autocomplete_element_response_local_var->b_glaccount_isactive = b_glaccount_isactive;
     return glaccount_autocomplete_element_response_local_var;
 }
@@ -28,6 +30,7 @@ __attribute__((deprecated)) glaccount_autocomplete_element_response_t *glaccount
     int *pki_glaccount_id,
     int *i_glaccount_code,
     char *s_glaccount_description_x,
+    ezmax_api_definition__full_field_e_glaccount_containertype__e e_glaccount_containertype,
     int *b_glaccount_isactive
     ) {
     int *pki_glaccount_id_copy = NULL;
@@ -49,6 +52,7 @@ __attribute__((deprecated)) glaccount_autocomplete_element_response_t *glaccount
         pki_glaccount_id_copy,
         i_glaccount_code_copy,
         s_glaccount_description_x,
+        e_glaccount_containertype,
         b_glaccount_isactive_copy
         );
     if (!result) {
@@ -117,6 +121,20 @@ cJSON *glaccount_autocomplete_element_response_convertToJSON(glaccount_autocompl
     }
 
 
+    // glaccount_autocomplete_element_response->e_glaccount_containertype
+    if (ezmax_api_definition__full_field_e_glaccount_containertype__NULL == glaccount_autocomplete_element_response->e_glaccount_containertype) {
+        goto fail;
+    }
+    cJSON *e_glaccount_containertype_local_JSON = field_e_glaccount_containertype_convertToJSON(glaccount_autocomplete_element_response->e_glaccount_containertype);
+    if(e_glaccount_containertype_local_JSON == NULL) {
+        goto fail; // custom
+    }
+    cJSON_AddItemToObject(item, "eGlaccountContainertype", e_glaccount_containertype_local_JSON);
+    if(item->child == NULL) {
+        goto fail;
+    }
+
+
     // glaccount_autocomplete_element_response->b_glaccount_isactive
     if (!glaccount_autocomplete_element_response->b_glaccount_isactive) {
         goto fail;
@@ -144,6 +162,9 @@ glaccount_autocomplete_element_response_t *glaccount_autocomplete_element_respon
     int *i_glaccount_code_local_var = NULL;
 
     char *s_glaccount_description_x_local_str = NULL;
+
+    // define the local variable for glaccount_autocomplete_element_response->e_glaccount_containertype
+    ezmax_api_definition__full_field_e_glaccount_containertype__e e_glaccount_containertype_local_nonprim = 0;
 
     // define the local variable for glaccount_autocomplete_element_response->b_glaccount_isactive
     int *b_glaccount_isactive_local_var = NULL;
@@ -205,6 +226,18 @@ glaccount_autocomplete_element_response_t *glaccount_autocomplete_element_respon
     goto end; //String
     }
 
+    // glaccount_autocomplete_element_response->e_glaccount_containertype
+    cJSON *e_glaccount_containertype = cJSON_GetObjectItemCaseSensitive(glaccount_autocomplete_element_responseJSON, "eGlaccountContainertype");
+    if (cJSON_IsNull(e_glaccount_containertype)) {
+        e_glaccount_containertype = NULL;
+    }
+    if (!e_glaccount_containertype) {
+        goto end;
+    }
+
+    
+    e_glaccount_containertype_local_nonprim = field_e_glaccount_containertype_parseFromJSON(e_glaccount_containertype); //custom
+
     // glaccount_autocomplete_element_response->b_glaccount_isactive
     cJSON *b_glaccount_isactive = cJSON_GetObjectItemCaseSensitive(glaccount_autocomplete_element_responseJSON, "bGlaccountIsactive");
     if (cJSON_IsNull(b_glaccount_isactive)) {
@@ -233,6 +266,7 @@ glaccount_autocomplete_element_response_t *glaccount_autocomplete_element_respon
         pki_glaccount_id_local_var,
         i_glaccount_code_local_var,
         s_glaccount_description_x_local_str,
+        e_glaccount_containertype_local_nonprim,
         b_glaccount_isactive_local_var
         );
 
@@ -253,6 +287,9 @@ end:
     if (s_glaccount_description_x_local_str) {
         free(s_glaccount_description_x_local_str);
         s_glaccount_description_x_local_str = NULL;
+    }
+    if (e_glaccount_containertype_local_nonprim) {
+        e_glaccount_containertype_local_nonprim = 0;
     }
     if (b_glaccount_isactive_local_var) {
         free(b_glaccount_isactive_local_var);
