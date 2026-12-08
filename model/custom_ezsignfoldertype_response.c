@@ -23,7 +23,8 @@ static custom_ezsignfoldertype_response_t *custom_ezsignfoldertype_response_crea
     int *i_ezsignfoldertype_deadlinedays,
     int *i_ezsignfoldertype_fontsizeannotation,
     int *i_ezsignfoldertype_fontsizeformfield,
-    ezmax_api_definition__full_field_e_ezsignfoldertype_documentmerge__e e_ezsignfoldertype_documentmerge
+    ezmax_api_definition__full_field_e_ezsignfoldertype_documentmerge__e e_ezsignfoldertype_documentmerge,
+    ezmax_api_definition__full_field_e_ezsignfoldertype_disposal__e e_ezsignfoldertype_disposal
     ) {
     custom_ezsignfoldertype_response_t *custom_ezsignfoldertype_response_local_var = malloc(sizeof(custom_ezsignfoldertype_response_t));
     if (!custom_ezsignfoldertype_response_local_var) {
@@ -49,6 +50,7 @@ static custom_ezsignfoldertype_response_t *custom_ezsignfoldertype_response_crea
     custom_ezsignfoldertype_response_local_var->i_ezsignfoldertype_fontsizeannotation = i_ezsignfoldertype_fontsizeannotation;
     custom_ezsignfoldertype_response_local_var->i_ezsignfoldertype_fontsizeformfield = i_ezsignfoldertype_fontsizeformfield;
     custom_ezsignfoldertype_response_local_var->e_ezsignfoldertype_documentmerge = e_ezsignfoldertype_documentmerge;
+    custom_ezsignfoldertype_response_local_var->e_ezsignfoldertype_disposal = e_ezsignfoldertype_disposal;
     return custom_ezsignfoldertype_response_local_var;
 }
 
@@ -70,7 +72,8 @@ __attribute__((deprecated)) custom_ezsignfoldertype_response_t *custom_ezsignfol
     int *i_ezsignfoldertype_deadlinedays,
     int *i_ezsignfoldertype_fontsizeannotation,
     int *i_ezsignfoldertype_fontsizeformfield,
-    ezmax_api_definition__full_field_e_ezsignfoldertype_documentmerge__e e_ezsignfoldertype_documentmerge
+    ezmax_api_definition__full_field_e_ezsignfoldertype_documentmerge__e e_ezsignfoldertype_documentmerge,
+    ezmax_api_definition__full_field_e_ezsignfoldertype_disposal__e e_ezsignfoldertype_disposal
     ) {
     int *pki_ezsignfoldertype_id_copy = NULL;
     if (pki_ezsignfoldertype_id) {
@@ -170,7 +173,8 @@ __attribute__((deprecated)) custom_ezsignfoldertype_response_t *custom_ezsignfol
         i_ezsignfoldertype_deadlinedays_copy,
         i_ezsignfoldertype_fontsizeannotation_copy,
         i_ezsignfoldertype_fontsizeformfield_copy,
-        e_ezsignfoldertype_documentmerge
+        e_ezsignfoldertype_documentmerge,
+        e_ezsignfoldertype_disposal
         );
     if (!result) {
         free(pki_ezsignfoldertype_id_copy);
@@ -425,6 +429,19 @@ cJSON *custom_ezsignfoldertype_response_convertToJSON(custom_ezsignfoldertype_re
     }
     }
 
+
+    // custom_ezsignfoldertype_response->e_ezsignfoldertype_disposal
+    if(custom_ezsignfoldertype_response->e_ezsignfoldertype_disposal != ezmax_api_definition__full_field_e_ezsignfoldertype_disposal__NULL) {
+    cJSON *e_ezsignfoldertype_disposal_local_JSON = field_e_ezsignfoldertype_disposal_convertToJSON(custom_ezsignfoldertype_response->e_ezsignfoldertype_disposal);
+    if(e_ezsignfoldertype_disposal_local_JSON == NULL) {
+        goto fail; // custom
+    }
+    cJSON_AddItemToObject(item, "eEzsignfoldertypeDisposal", e_ezsignfoldertype_disposal_local_JSON);
+    if(item->child == NULL) {
+        goto fail;
+    }
+    }
+
     return item;
 fail:
     if (item) {
@@ -489,6 +506,9 @@ custom_ezsignfoldertype_response_t *custom_ezsignfoldertype_response_parseFromJS
 
     // define the local variable for custom_ezsignfoldertype_response->e_ezsignfoldertype_documentmerge
     ezmax_api_definition__full_field_e_ezsignfoldertype_documentmerge__e e_ezsignfoldertype_documentmerge_local_nonprim = 0;
+
+    // define the local variable for custom_ezsignfoldertype_response->e_ezsignfoldertype_disposal
+    ezmax_api_definition__full_field_e_ezsignfoldertype_disposal__e e_ezsignfoldertype_disposal_local_nonprim = 0;
 
     // custom_ezsignfoldertype_response->pki_ezsignfoldertype_id
     cJSON *pki_ezsignfoldertype_id = cJSON_GetObjectItemCaseSensitive(custom_ezsignfoldertype_responseJSON, "pkiEzsignfoldertypeID");
@@ -802,6 +822,15 @@ custom_ezsignfoldertype_response_t *custom_ezsignfoldertype_response_parseFromJS
     e_ezsignfoldertype_documentmerge_local_nonprim = field_e_ezsignfoldertype_documentmerge_parseFromJSON(e_ezsignfoldertype_documentmerge); //custom
     }
 
+    // custom_ezsignfoldertype_response->e_ezsignfoldertype_disposal
+    cJSON *e_ezsignfoldertype_disposal = cJSON_GetObjectItemCaseSensitive(custom_ezsignfoldertype_responseJSON, "eEzsignfoldertypeDisposal");
+    if (cJSON_IsNull(e_ezsignfoldertype_disposal)) {
+        e_ezsignfoldertype_disposal = NULL;
+    }
+    if (e_ezsignfoldertype_disposal) { 
+    e_ezsignfoldertype_disposal_local_nonprim = field_e_ezsignfoldertype_disposal_parseFromJSON(e_ezsignfoldertype_disposal); //custom
+    }
+
 
     if (s_ezsignfoldertype_name_x && !cJSON_IsNull(s_ezsignfoldertype_name_x)) s_ezsignfoldertype_name_x_local_str = strdup(s_ezsignfoldertype_name_x->valuestring);
 
@@ -823,7 +852,8 @@ custom_ezsignfoldertype_response_t *custom_ezsignfoldertype_response_parseFromJS
         i_ezsignfoldertype_deadlinedays_local_var,
         i_ezsignfoldertype_fontsizeannotation_local_var,
         i_ezsignfoldertype_fontsizeformfield_local_var,
-        e_ezsignfoldertype_documentmerge ? e_ezsignfoldertype_documentmerge_local_nonprim : 0
+        e_ezsignfoldertype_documentmerge ? e_ezsignfoldertype_documentmerge_local_nonprim : 0,
+        e_ezsignfoldertype_disposal ? e_ezsignfoldertype_disposal_local_nonprim : 0
         );
 
     if (!custom_ezsignfoldertype_response_local_var) {
@@ -902,6 +932,9 @@ end:
     }
     if (e_ezsignfoldertype_documentmerge_local_nonprim) {
         e_ezsignfoldertype_documentmerge_local_nonprim = 0;
+    }
+    if (e_ezsignfoldertype_disposal_local_nonprim) {
+        e_ezsignfoldertype_disposal_local_nonprim = 0;
     }
     return NULL;
 

@@ -9,6 +9,8 @@ static ezsigndocument_get_object_v1_response_m_payload_t *ezsigndocument_get_obj
     int *pki_ezsigndocument_id,
     int *fki_ezsignfolder_id,
     int *fki_ezsignfoldersignerassociation_id_declinedtosign,
+    int *fki_ezsigntemplate_id,
+    char *s_ezsigntemplate_description,
     char *dt_ezsigndocument_duedate,
     char *dt_ezsignform_completed,
     int *fki_language_id,
@@ -48,6 +50,8 @@ static ezsigndocument_get_object_v1_response_m_payload_t *ezsigndocument_get_obj
     ezsigndocument_get_object_v1_response_m_payload_local_var->pki_ezsigndocument_id = pki_ezsigndocument_id;
     ezsigndocument_get_object_v1_response_m_payload_local_var->fki_ezsignfolder_id = fki_ezsignfolder_id;
     ezsigndocument_get_object_v1_response_m_payload_local_var->fki_ezsignfoldersignerassociation_id_declinedtosign = fki_ezsignfoldersignerassociation_id_declinedtosign;
+    ezsigndocument_get_object_v1_response_m_payload_local_var->fki_ezsigntemplate_id = fki_ezsigntemplate_id;
+    ezsigndocument_get_object_v1_response_m_payload_local_var->s_ezsigntemplate_description = s_ezsigntemplate_description;
     ezsigndocument_get_object_v1_response_m_payload_local_var->dt_ezsigndocument_duedate = dt_ezsigndocument_duedate;
     ezsigndocument_get_object_v1_response_m_payload_local_var->dt_ezsignform_completed = dt_ezsignform_completed;
     ezsigndocument_get_object_v1_response_m_payload_local_var->fki_language_id = fki_language_id;
@@ -84,6 +88,8 @@ __attribute__((deprecated)) ezsigndocument_get_object_v1_response_m_payload_t *e
     int *pki_ezsigndocument_id,
     int *fki_ezsignfolder_id,
     int *fki_ezsignfoldersignerassociation_id_declinedtosign,
+    int *fki_ezsigntemplate_id,
+    char *s_ezsigntemplate_description,
     char *dt_ezsigndocument_duedate,
     char *dt_ezsignform_completed,
     int *fki_language_id,
@@ -128,6 +134,11 @@ __attribute__((deprecated)) ezsigndocument_get_object_v1_response_m_payload_t *e
     if (fki_ezsignfoldersignerassociation_id_declinedtosign) {
         fki_ezsignfoldersignerassociation_id_declinedtosign_copy = malloc(sizeof(int));
         if (fki_ezsignfoldersignerassociation_id_declinedtosign_copy) *fki_ezsignfoldersignerassociation_id_declinedtosign_copy = *fki_ezsignfoldersignerassociation_id_declinedtosign;
+    }
+    int *fki_ezsigntemplate_id_copy = NULL;
+    if (fki_ezsigntemplate_id) {
+        fki_ezsigntemplate_id_copy = malloc(sizeof(int));
+        if (fki_ezsigntemplate_id_copy) *fki_ezsigntemplate_id_copy = *fki_ezsigntemplate_id;
     }
     int *fki_language_id_copy = NULL;
     if (fki_language_id) {
@@ -208,6 +219,8 @@ __attribute__((deprecated)) ezsigndocument_get_object_v1_response_m_payload_t *e
         pki_ezsigndocument_id_copy,
         fki_ezsignfolder_id_copy,
         fki_ezsignfoldersignerassociation_id_declinedtosign_copy,
+        fki_ezsigntemplate_id_copy,
+        s_ezsigntemplate_description,
         dt_ezsigndocument_duedate,
         dt_ezsignform_completed,
         fki_language_id_copy,
@@ -242,6 +255,7 @@ __attribute__((deprecated)) ezsigndocument_get_object_v1_response_m_payload_t *e
         free(pki_ezsigndocument_id_copy);
         free(fki_ezsignfolder_id_copy);
         free(fki_ezsignfoldersignerassociation_id_declinedtosign_copy);
+        free(fki_ezsigntemplate_id_copy);
         free(fki_language_id_copy);
         free(i_ezsigndocument_order_copy);
         free(i_ezsigndocument_pagetotal_copy);
@@ -281,6 +295,14 @@ void ezsigndocument_get_object_v1_response_m_payload_free(ezsigndocument_get_obj
     if (ezsigndocument_get_object_v1_response_m_payload->fki_ezsignfoldersignerassociation_id_declinedtosign) {
         free(ezsigndocument_get_object_v1_response_m_payload->fki_ezsignfoldersignerassociation_id_declinedtosign);
         ezsigndocument_get_object_v1_response_m_payload->fki_ezsignfoldersignerassociation_id_declinedtosign = NULL;
+    }
+    if (ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id) {
+        free(ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id);
+        ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id = NULL;
+    }
+    if (ezsigndocument_get_object_v1_response_m_payload->s_ezsigntemplate_description) {
+        free(ezsigndocument_get_object_v1_response_m_payload->s_ezsigntemplate_description);
+        ezsigndocument_get_object_v1_response_m_payload->s_ezsigntemplate_description = NULL;
     }
     if (ezsigndocument_get_object_v1_response_m_payload->dt_ezsigndocument_duedate) {
         free(ezsigndocument_get_object_v1_response_m_payload->dt_ezsigndocument_duedate);
@@ -424,6 +446,22 @@ cJSON *ezsigndocument_get_object_v1_response_m_payload_convertToJSON(ezsigndocum
     if(ezsigndocument_get_object_v1_response_m_payload->fki_ezsignfoldersignerassociation_id_declinedtosign) {
     if(cJSON_AddNumberToObject(item, "fkiEzsignfoldersignerassociationIDDeclinedtosign", *ezsigndocument_get_object_v1_response_m_payload->fki_ezsignfoldersignerassociation_id_declinedtosign) == NULL) {
     goto fail; //Numeric
+    }
+    }
+
+
+    // ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id
+    if(ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id) {
+    if(cJSON_AddNumberToObject(item, "fkiEzsigntemplateID", *ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id) == NULL) {
+    goto fail; //Numeric
+    }
+    }
+
+
+    // ezsigndocument_get_object_v1_response_m_payload->s_ezsigntemplate_description
+    if(ezsigndocument_get_object_v1_response_m_payload->s_ezsigntemplate_description) {
+    if(cJSON_AddStringToObject(item, "sEzsigntemplateDescription", ezsigndocument_get_object_v1_response_m_payload->s_ezsigntemplate_description) == NULL) {
+    goto fail; //String
     }
     }
 
@@ -735,6 +773,11 @@ ezsigndocument_get_object_v1_response_m_payload_t *ezsigndocument_get_object_v1_
     // define the local variable for ezsigndocument_get_object_v1_response_m_payload->fki_ezsignfoldersignerassociation_id_declinedtosign
     int *fki_ezsignfoldersignerassociation_id_declinedtosign_local_var = NULL;
 
+    // define the local variable for ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id
+    int *fki_ezsigntemplate_id_local_var = NULL;
+
+    char *s_ezsigntemplate_description_local_str = NULL;
+
     char *dt_ezsigndocument_duedate_local_str = NULL;
 
     char *dt_ezsignform_completed_local_str = NULL;
@@ -871,6 +914,36 @@ ezsigndocument_get_object_v1_response_m_payload_t *ezsigndocument_get_object_v1_
         goto end;
     }
     *fki_ezsignfoldersignerassociation_id_declinedtosign_local_var = fki_ezsignfoldersignerassociation_id_declinedtosign->valuedouble;
+    }
+
+    // ezsigndocument_get_object_v1_response_m_payload->fki_ezsigntemplate_id
+    cJSON *fki_ezsigntemplate_id = cJSON_GetObjectItemCaseSensitive(ezsigndocument_get_object_v1_response_m_payloadJSON, "fkiEzsigntemplateID");
+    if (cJSON_IsNull(fki_ezsigntemplate_id)) {
+        fki_ezsigntemplate_id = NULL;
+    }
+    if (fki_ezsigntemplate_id) { 
+    if(!cJSON_IsNumber(fki_ezsigntemplate_id))
+    {
+    goto end; //Numeric
+    }
+    fki_ezsigntemplate_id_local_var = malloc(sizeof(int));
+    if(!fki_ezsigntemplate_id_local_var)
+    {
+        goto end;
+    }
+    *fki_ezsigntemplate_id_local_var = fki_ezsigntemplate_id->valuedouble;
+    }
+
+    // ezsigndocument_get_object_v1_response_m_payload->s_ezsigntemplate_description
+    cJSON *s_ezsigntemplate_description = cJSON_GetObjectItemCaseSensitive(ezsigndocument_get_object_v1_response_m_payloadJSON, "sEzsigntemplateDescription");
+    if (cJSON_IsNull(s_ezsigntemplate_description)) {
+        s_ezsigntemplate_description = NULL;
+    }
+    if (s_ezsigntemplate_description) { 
+    if(!cJSON_IsString(s_ezsigntemplate_description) && !cJSON_IsNull(s_ezsigntemplate_description))
+    {
+    goto end; //String
+    }
     }
 
     // ezsigndocument_get_object_v1_response_m_payload->dt_ezsigndocument_duedate
@@ -1375,6 +1448,7 @@ ezsigndocument_get_object_v1_response_m_payload_t *ezsigndocument_get_object_v1_
     }
 
 
+    if (s_ezsigntemplate_description && !cJSON_IsNull(s_ezsigntemplate_description)) s_ezsigntemplate_description_local_str = strdup(s_ezsigntemplate_description->valuestring);
     if (dt_ezsigndocument_duedate && !cJSON_IsNull(dt_ezsigndocument_duedate)) dt_ezsigndocument_duedate_local_str = strdup(dt_ezsigndocument_duedate->valuestring);
     if (dt_ezsignform_completed && !cJSON_IsNull(dt_ezsignform_completed)) dt_ezsignform_completed_local_str = strdup(dt_ezsignform_completed->valuestring);
     if (s_ezsigndocument_name && !cJSON_IsNull(s_ezsigndocument_name)) s_ezsigndocument_name_local_str = strdup(s_ezsigndocument_name->valuestring);
@@ -1389,6 +1463,8 @@ ezsigndocument_get_object_v1_response_m_payload_t *ezsigndocument_get_object_v1_
         pki_ezsigndocument_id_local_var,
         fki_ezsignfolder_id_local_var,
         fki_ezsignfoldersignerassociation_id_declinedtosign_local_var,
+        fki_ezsigntemplate_id_local_var,
+        s_ezsigntemplate_description_local_str,
         dt_ezsigndocument_duedate_local_str,
         dt_ezsignform_completed_local_str,
         fki_language_id_local_var,
@@ -1437,6 +1513,14 @@ end:
     if (fki_ezsignfoldersignerassociation_id_declinedtosign_local_var) {
         free(fki_ezsignfoldersignerassociation_id_declinedtosign_local_var);
         fki_ezsignfoldersignerassociation_id_declinedtosign_local_var = NULL;
+    }
+    if (fki_ezsigntemplate_id_local_var) {
+        free(fki_ezsigntemplate_id_local_var);
+        fki_ezsigntemplate_id_local_var = NULL;
+    }
+    if (s_ezsigntemplate_description_local_str) {
+        free(s_ezsigntemplate_description_local_str);
+        s_ezsigntemplate_description_local_str = NULL;
     }
     if (dt_ezsigndocument_duedate_local_str) {
         free(dt_ezsigndocument_duedate_local_str);

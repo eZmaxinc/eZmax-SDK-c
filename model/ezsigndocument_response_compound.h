@@ -27,6 +27,8 @@ typedef struct ezsigndocument_response_compound_t {
     int *pki_ezsigndocument_id; //numeric
     int *fki_ezsignfolder_id; //numeric
     int *fki_ezsignfoldersignerassociation_id_declinedtosign; //numeric
+    int *fki_ezsigntemplate_id; //numeric
+    char *s_ezsigntemplate_description; // string
     char *dt_ezsigndocument_duedate; // string
     char *dt_ezsignform_completed; // string
     int *fki_language_id; //numeric
@@ -64,6 +66,8 @@ __attribute__((deprecated)) ezsigndocument_response_compound_t *ezsigndocument_r
     int *pki_ezsigndocument_id,
     int *fki_ezsignfolder_id,
     int *fki_ezsignfoldersignerassociation_id_declinedtosign,
+    int *fki_ezsigntemplate_id,
+    char *s_ezsigntemplate_description,
     char *dt_ezsigndocument_duedate,
     char *dt_ezsignform_completed,
     int *fki_language_id,

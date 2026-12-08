@@ -9,6 +9,8 @@ static ezsignbulksendsignermapping_response_compound_v3_t *ezsignbulksendsignerm
     int *pki_ezsignbulksendsignermapping_id,
     int *fki_ezsignbulksend_id,
     int *fki_user_id,
+    char *s_user_lastname,
+    char *s_user_firstname,
     ezmax_api_definition__full_field_e_ezsignbulksendsignermapping_role__e e_ezsignbulksendsignermapping_role,
     char *s_ezsignbulksendsignermapping_description
     ) {
@@ -21,6 +23,8 @@ static ezsignbulksendsignermapping_response_compound_v3_t *ezsignbulksendsignerm
     ezsignbulksendsignermapping_response_compound_v3_local_var->pki_ezsignbulksendsignermapping_id = pki_ezsignbulksendsignermapping_id;
     ezsignbulksendsignermapping_response_compound_v3_local_var->fki_ezsignbulksend_id = fki_ezsignbulksend_id;
     ezsignbulksendsignermapping_response_compound_v3_local_var->fki_user_id = fki_user_id;
+    ezsignbulksendsignermapping_response_compound_v3_local_var->s_user_lastname = s_user_lastname;
+    ezsignbulksendsignermapping_response_compound_v3_local_var->s_user_firstname = s_user_firstname;
     ezsignbulksendsignermapping_response_compound_v3_local_var->e_ezsignbulksendsignermapping_role = e_ezsignbulksendsignermapping_role;
     ezsignbulksendsignermapping_response_compound_v3_local_var->s_ezsignbulksendsignermapping_description = s_ezsignbulksendsignermapping_description;
     return ezsignbulksendsignermapping_response_compound_v3_local_var;
@@ -30,6 +34,8 @@ __attribute__((deprecated)) ezsignbulksendsignermapping_response_compound_v3_t *
     int *pki_ezsignbulksendsignermapping_id,
     int *fki_ezsignbulksend_id,
     int *fki_user_id,
+    char *s_user_lastname,
+    char *s_user_firstname,
     ezmax_api_definition__full_field_e_ezsignbulksendsignermapping_role__e e_ezsignbulksendsignermapping_role,
     char *s_ezsignbulksendsignermapping_description
     ) {
@@ -52,6 +58,8 @@ __attribute__((deprecated)) ezsignbulksendsignermapping_response_compound_v3_t *
         pki_ezsignbulksendsignermapping_id_copy,
         fki_ezsignbulksend_id_copy,
         fki_user_id_copy,
+        s_user_lastname,
+        s_user_firstname,
         e_ezsignbulksendsignermapping_role,
         s_ezsignbulksendsignermapping_description
         );
@@ -83,6 +91,14 @@ void ezsignbulksendsignermapping_response_compound_v3_free(ezsignbulksendsignerm
     if (ezsignbulksendsignermapping_response_compound_v3->fki_user_id) {
         free(ezsignbulksendsignermapping_response_compound_v3->fki_user_id);
         ezsignbulksendsignermapping_response_compound_v3->fki_user_id = NULL;
+    }
+    if (ezsignbulksendsignermapping_response_compound_v3->s_user_lastname) {
+        free(ezsignbulksendsignermapping_response_compound_v3->s_user_lastname);
+        ezsignbulksendsignermapping_response_compound_v3->s_user_lastname = NULL;
+    }
+    if (ezsignbulksendsignermapping_response_compound_v3->s_user_firstname) {
+        free(ezsignbulksendsignermapping_response_compound_v3->s_user_firstname);
+        ezsignbulksendsignermapping_response_compound_v3->s_user_firstname = NULL;
     }
     if (ezsignbulksendsignermapping_response_compound_v3->s_ezsignbulksendsignermapping_description) {
         free(ezsignbulksendsignermapping_response_compound_v3->s_ezsignbulksendsignermapping_description);
@@ -116,6 +132,22 @@ cJSON *ezsignbulksendsignermapping_response_compound_v3_convertToJSON(ezsignbulk
     if(ezsignbulksendsignermapping_response_compound_v3->fki_user_id) {
     if(cJSON_AddNumberToObject(item, "fkiUserID", *ezsignbulksendsignermapping_response_compound_v3->fki_user_id) == NULL) {
     goto fail; //Numeric
+    }
+    }
+
+
+    // ezsignbulksendsignermapping_response_compound_v3->s_user_lastname
+    if(ezsignbulksendsignermapping_response_compound_v3->s_user_lastname) {
+    if(cJSON_AddStringToObject(item, "sUserLastname", ezsignbulksendsignermapping_response_compound_v3->s_user_lastname) == NULL) {
+    goto fail; //String
+    }
+    }
+
+
+    // ezsignbulksendsignermapping_response_compound_v3->s_user_firstname
+    if(ezsignbulksendsignermapping_response_compound_v3->s_user_firstname) {
+    if(cJSON_AddStringToObject(item, "sUserFirstname", ezsignbulksendsignermapping_response_compound_v3->s_user_firstname) == NULL) {
+    goto fail; //String
     }
     }
 
@@ -161,6 +193,10 @@ ezsignbulksendsignermapping_response_compound_v3_t *ezsignbulksendsignermapping_
 
     // define the local variable for ezsignbulksendsignermapping_response_compound_v3->fki_user_id
     int *fki_user_id_local_var = NULL;
+
+    char *s_user_lastname_local_str = NULL;
+
+    char *s_user_firstname_local_str = NULL;
 
     // define the local variable for ezsignbulksendsignermapping_response_compound_v3->e_ezsignbulksendsignermapping_role
     ezmax_api_definition__full_field_e_ezsignbulksendsignermapping_role__e e_ezsignbulksendsignermapping_role_local_nonprim = 0;
@@ -227,6 +263,30 @@ ezsignbulksendsignermapping_response_compound_v3_t *ezsignbulksendsignermapping_
     *fki_user_id_local_var = fki_user_id->valuedouble;
     }
 
+    // ezsignbulksendsignermapping_response_compound_v3->s_user_lastname
+    cJSON *s_user_lastname = cJSON_GetObjectItemCaseSensitive(ezsignbulksendsignermapping_response_compound_v3JSON, "sUserLastname");
+    if (cJSON_IsNull(s_user_lastname)) {
+        s_user_lastname = NULL;
+    }
+    if (s_user_lastname) { 
+    if(!cJSON_IsString(s_user_lastname) && !cJSON_IsNull(s_user_lastname))
+    {
+    goto end; //String
+    }
+    }
+
+    // ezsignbulksendsignermapping_response_compound_v3->s_user_firstname
+    cJSON *s_user_firstname = cJSON_GetObjectItemCaseSensitive(ezsignbulksendsignermapping_response_compound_v3JSON, "sUserFirstname");
+    if (cJSON_IsNull(s_user_firstname)) {
+        s_user_firstname = NULL;
+    }
+    if (s_user_firstname) { 
+    if(!cJSON_IsString(s_user_firstname) && !cJSON_IsNull(s_user_firstname))
+    {
+    goto end; //String
+    }
+    }
+
     // ezsignbulksendsignermapping_response_compound_v3->e_ezsignbulksendsignermapping_role
     cJSON *e_ezsignbulksendsignermapping_role = cJSON_GetObjectItemCaseSensitive(ezsignbulksendsignermapping_response_compound_v3JSON, "eEzsignbulksendsignermappingRole");
     if (cJSON_IsNull(e_ezsignbulksendsignermapping_role)) {
@@ -252,12 +312,16 @@ ezsignbulksendsignermapping_response_compound_v3_t *ezsignbulksendsignermapping_
     }
 
 
+    if (s_user_lastname && !cJSON_IsNull(s_user_lastname)) s_user_lastname_local_str = strdup(s_user_lastname->valuestring);
+    if (s_user_firstname && !cJSON_IsNull(s_user_firstname)) s_user_firstname_local_str = strdup(s_user_firstname->valuestring);
     if (s_ezsignbulksendsignermapping_description && !cJSON_IsNull(s_ezsignbulksendsignermapping_description)) s_ezsignbulksendsignermapping_description_local_str = strdup(s_ezsignbulksendsignermapping_description->valuestring);
 
     ezsignbulksendsignermapping_response_compound_v3_local_var = ezsignbulksendsignermapping_response_compound_v3_create_internal (
         pki_ezsignbulksendsignermapping_id_local_var,
         fki_ezsignbulksend_id_local_var,
         fki_user_id_local_var,
+        s_user_lastname_local_str,
+        s_user_firstname_local_str,
         e_ezsignbulksendsignermapping_role ? e_ezsignbulksendsignermapping_role_local_nonprim : 0,
         s_ezsignbulksendsignermapping_description_local_str
         );
@@ -279,6 +343,14 @@ end:
     if (fki_user_id_local_var) {
         free(fki_user_id_local_var);
         fki_user_id_local_var = NULL;
+    }
+    if (s_user_lastname_local_str) {
+        free(s_user_lastname_local_str);
+        s_user_lastname_local_str = NULL;
+    }
+    if (s_user_firstname_local_str) {
+        free(s_user_firstname_local_str);
+        s_user_firstname_local_str = NULL;
     }
     if (e_ezsignbulksendsignermapping_role_local_nonprim) {
         e_ezsignbulksendsignermapping_role_local_nonprim = 0;

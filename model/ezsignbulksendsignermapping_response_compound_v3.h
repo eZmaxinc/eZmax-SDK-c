@@ -23,6 +23,8 @@ typedef struct ezsignbulksendsignermapping_response_compound_v3_t {
     int *pki_ezsignbulksendsignermapping_id; //numeric
     int *fki_ezsignbulksend_id; //numeric
     int *fki_user_id; //numeric
+    char *s_user_lastname; // string
+    char *s_user_firstname; // string
     ezmax_api_definition__full_field_e_ezsignbulksendsignermapping_role__e e_ezsignbulksendsignermapping_role; //referenced enum
     char *s_ezsignbulksendsignermapping_description; // string
 
@@ -33,6 +35,8 @@ __attribute__((deprecated)) ezsignbulksendsignermapping_response_compound_v3_t *
     int *pki_ezsignbulksendsignermapping_id,
     int *fki_ezsignbulksend_id,
     int *fki_user_id,
+    char *s_user_lastname,
+    char *s_user_firstname,
     ezmax_api_definition__full_field_e_ezsignbulksendsignermapping_role__e e_ezsignbulksendsignermapping_role,
     char *s_ezsignbulksendsignermapping_description
 );
